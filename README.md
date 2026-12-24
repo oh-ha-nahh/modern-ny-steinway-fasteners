@@ -74,7 +74,7 @@ This repository documents fastener dimensions, thread standards, drive types, an
 
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **#10** | Keyblock Adjustment (Bass / Treble) | [M6x1.0](./images/M6x1.0.pdf) | 3mm long reach hex key | headless socket set screw |
+| [**#10**](./images/Ref10.png) | Keyblock Adjustment (Bass / Treble) | [M6x1.0](./images/M6x1.0.pdf) | 3mm long reach hex key | headless socket set screw |
 
 ### Leg and Lyre bolts
 
