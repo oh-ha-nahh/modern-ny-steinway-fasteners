@@ -67,7 +67,7 @@ This repository documents fastener dimensions, thread standards, drive types, an
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | [**#6**](./images/Ref6.png) | Sostenuto rail to the mounting bracket | [#8-32](./images/%238-32.pdf) | 9/64" hex key | |
-| [**#7**](./images/Ref7.png)| Sostenuto foot bracket adjustment bolts which go into the cast iron plate | [M5x0.8](./images/M5x0.8.pdf) | 4mm Hex key | Mounting & regulation. Service manual calls for 5/32", but 4mm is the exact metric fit (avoids rounding) |
+| [**#7**](./images/Ref7.png)| Sostenuto foot bracket adjustment bolts which go into the cast iron plate | [M5x0.8](./images/M5x0.8.pdf) | 4mm Hex key | Mounting & regulation. Service manual calls for 5/32", but **4mm** is the exact metric fit (avoids rounding) |
 | [**#8**](./images/Ref8.9.png) | Upper linkage locknut & turnbuckle | SAE | 3/8" open-end (std + thin) | Up/down adjustment flats *Ref#8 pic points to the adjustment nut, the upper thin nut is the locknut |
 | [**#9**](./images/Ref8.9.png) | Lower linkage locknut & lift rod | SAE | 7/16" open-end (x2) | Rotational adjustment flats *upper nut is the locknut |
 
@@ -81,7 +81,7 @@ This repository documents fastener dimensions, thread standards, drive types, an
 
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **#11** | Leg and Lyre bolt | [M10x1.5](./images/M10x1.5.pdf) | 8mm hex key | Service manual lists either 5/16" or 8mm, but 8mm is the exact metric fit (avoids rounding) *Grade 12.9 Black Oxide bolt |
+| **#11** | Leg and Lyre bolt | [M10x1.5](./images/M10x1.5.pdf) | 8mm hex key | Service manual lists either 5/16" or 8mm, but **8mm** is the exact metric fit (avoids rounding) *Grade 12.9 Black Oxide bolt |
 
 ### Underlever & Action Hardware *(Unconfirmed Transition)*
 
