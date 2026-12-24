@@ -27,13 +27,13 @@ This repository documents fastener dimensions, thread standards, drive types, an
 
 ### Phase 2 (8mm Hex Leg/Lyre Bolts + Case-Mounted Sostenuto)
 - [ ] **Pozidriv PZ2 screwdriver** (`#1`–`#5`) - [Wera 05009317001](https://www.amazon.com/dp/B0001P17ME)
-- [ ] **Imperial (SAE) `9/64"` hex key** (`#6`) - [McMaster 8526A65](https://www.mcmaster.com/8526A65/)
-- [ ] **Metric `4mm` hex key** (`#7`) - [McMaster 7389A24](https://www.mcmaster.com/7389A24/)
-- [ ] **Metric `3mm` long-reach hex key** (`#10`) - [Wera 05023110001](https://www.amazon.com/dp/B00365EYK8)
-- [ ] **Metric `8mm` hex key** (`#11`) - [McMaster 7389A27](https://www.mcmaster.com/7389A27/)
+- [ ] **Imperial (SAE) `9/64"` hex bit** (`#6`) - [McMaster 8526A65](https://www.mcmaster.com/8526A65/)
+- [ ] **Metric `4mm` hex bit** (`#7`) - [McMaster 7389A24](https://www.mcmaster.com/7389A24/)
+- [ ] **Metric `3mm` long-reach hex screwdriver** (`#10`) - [Wera 05023110001](https://www.amazon.com/dp/B00365EYK8)
+- [ ] **Metric `8mm` hex bit** (`#11`) - [McMaster 7389A27](https://www.mcmaster.com/7389A27/) with a 1/4" hex bit driver if torque is enough to tighten/loosen them reasonably; otherwise get [McMaster 6958A17](https://www.mcmaster.com/6958A17/)
 - [ ] **Open-end `3/8"` wrenches** — standard (x1) + thin-walled (x1) (`#8`) - [Capri thin 3/8x7/16](https://www.amazon.com/dp/B07FS3W6P9?lv=shuf&channelId=500&plpRedirect=mhFallback&th=1) + adjustable wrench
 - [ ] **Open-end `7/16"` wrenches** — standard (x2) (`#9`) - <small>*Above covers this as well*
-- [ ] **Phillips `PH3` bit/driver** (`#12`)
+- [ ] **Phillips `PH3` bit/screwdriver** (`#12`)
 
 ---
 
