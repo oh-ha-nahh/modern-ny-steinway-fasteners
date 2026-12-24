@@ -43,6 +43,7 @@ This repository documents fastener dimensions, thread standards, drive types, an
 - **SAE vs. Metric Hex Keys:** Always match the exact metric or inch hex key to the socket so you do not round out internal corners or socket walls from a sloppy fit.
 
 ![Phillips vs. Pozidriv Screw Head Comparison](./images/pozidrivV1.png)
+
 ---
 
 ## 🎹 Fastener & Screw Chart
@@ -61,11 +62,11 @@ This repository documents fastener dimensions, thread standards, drive types, an
 | [**#4**](./images/Ref2.3.4.png) | Damper tray mounting block screws (R/L) | PZ2 | Pozidriv PZ2 screwdriver | |
 | [**#5**](./images/Ref5.png) | Fallboard brackets to keyblock screws (R/L) | PZ2 | Pozidriv PZ2 screwdriver | |
 
-### Sostenuto & Hex Hardware
+### Sostenuto & Linkage Hardware
 
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| [**#6**](./images/Ref6.png) | Sostenuto rail to the mounting bracket | [#8-32](./images/%238-32.pdf) | 9/64 hex key | |
+| [**#6**](./images/Ref6.png) | Sostenuto rail to the mounting bracket | [#8-32](./images/%238-32.pdf) | 9/64" hex key | |
 | [**#7**](./images/Ref7.png)| Sostenuto foot bracket adjustment bolts which go into the cast iron plate | [M5x0.8](./images/M5x0.8.pdf) | 4mm Hex key | Mounting & regulation. Service manual calls for 5/32", but 4mm is the exact metric fit (avoids rounding) |
 | [**#8**](./images/Ref8.9.png) | Upper linkage locknut & turnbuckle | SAE | 3/8" open-end (std + thin) | Up/down adjustment flats *Ref#8 pic points to the adjustment nut, the upper thin nut is the locknut |
 | [**#9**](./images/Ref8.9.png) | Lower linkage locknut & lift rod | SAE | 7/16" open-end (x2) | Rotational adjustment flats *upper nut is the locknut |
