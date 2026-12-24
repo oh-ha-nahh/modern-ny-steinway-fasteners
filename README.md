@@ -31,8 +31,8 @@ This repository documents fastener dimensions, thread standards, drive types, an
 - [ ] **Metric `4mm` hex key** (`#7`) - [McMaster 7389A24](https://www.mcmaster.com/7389A24/)
 - [ ] **Metric `3mm` long-reach hex key** (`#10`) - [Wera 05023110001](https://www.amazon.com/dp/B00365EYK8)
 - [ ] **Metric `8mm` hex key** (`#11`) - [McMaster 7389A27](https://www.mcmaster.com/7389A27/)
-- [ ] **Open-end `3/8"` wrenches** — standard (x1) + thin-walled (x1) (`#8`)
-- [ ] **Open-end `7/16"` wrenches** — standard (x2) (`#9`)
+- [ ] **Open-end `3/8"` wrenches** — standard (x1) + thin-walled (x1) (`#8`) [Capri thin 3/8x7/16](https://www.amazon.com/dp/B07FS3W6P9?lv=shuf&channelId=500&plpRedirect=mhFallback&th=1) + adjustable wrench
+- [ ] **Open-end `7/16"` wrenches** — standard (x2) (`#9`) *Above covers this as well (Capri thin 3/8x7/16 + adjustable wrench)*
 - [ ] **Phillips `PH3` bit/driver** (`#12`)
 
 ---
