@@ -1,6 +1,6 @@
 # Close Enough?: Modern NY Steinway Fasteners
 
-Independent screw maps, fastener specs, and bench notes for recent-production New York Steinway & Sons grand pianos by **oh-ha-nahh**—written from real bench work by someone still learning every day.
+Screw maps, fastener specs, and bench notes for recent-production New York Steinway & Sons grand pianos by **oh-ha-nahh**—written from real bench work by someone still learning every day.
 
 > **Scope:** Covers two hardware eras:
 > - **Phase 1 (~2012–2013+, 8mm hex leg bolts + action-mounted sostenuto):** Replaced wedge legs with **8mm hex leg/lyre bolts** (`#11`) while keeping legacy screws elsewhere.
