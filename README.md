@@ -26,10 +26,10 @@ This repository documents fastener dimensions, thread standards, drive types, an
 - [ ] **Metric `8mm` hex key** (`#11`) — *only extra tool needed*
 
 ### Phase 2 (8mm Hex Leg/Lyre Bolts + Case-Mounted Sostenuto)
-- [ ] **Pozidriv PZ2 screwdriver / bit** (`#1`–`#5`)
+- [ ] **Pozidriv PZ2 screwdriver / bit** (`#1`–`#5`) - [Wera 05009317001](https://www.amazon.com/dp/B0001P17ME)
 - [ ] **Imperial (SAE) `9/64"` hex key** (`#6`)
 - [ ] **Metric `4mm` hex key** (`#7`)
-- [ ] **Metric `3mm` long-reach hex key** (`#10`)
+- [ ] **Metric `3mm` long-reach hex key** (`#10`) - [Wera 05023110001](https://www.amazon.com/dp/B00365EYK8)
 - [ ] **Metric `8mm` hex key** (`#11`)
 - [ ] **Open-end `3/8"` wrenches** — standard (x1) + thin-walled (x1) (`#8`)
 - [ ] **Open-end `7/16"` wrenches** — standard (x2) (`#9`)
