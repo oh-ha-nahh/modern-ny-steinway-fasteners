@@ -81,7 +81,7 @@ This repository documents fastener dimensions, thread standards, drive types, an
 
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **#11** | Leg and Lyre bolt | [M10x1.5](./images/M10x1.5.pdf) | 8mm hex key | Service manual lists either 5/16" or 8mm, but 8mm is the exact metric <br>fit (avoids rounding) <br> *Grade 12.9 Black Oxide bolt |
+| **#11** | Leg and Lyre bolt | [M10x1.5](./images/M10x1.5.pdf) | 8mm hex key | Service manual lists either 5/16" or 8mm, but 8mm is the exact metric fit (avoids rounding) *Grade 12.9 Black Oxide bolt |
 
 ### Underlever & Action Hardware *(Unconfirmed Transition)*
 
