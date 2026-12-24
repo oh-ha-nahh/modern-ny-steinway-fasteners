@@ -3,8 +3,8 @@
 Screw maps, fastener specs, and bench notes for recent-production New York Steinway & Sons grand pianos by **oh-ha-nahh**—written from real bench work by someone still learning every day.
 
 > **Scope:** Covers two hardware eras:
-> - **Phase 1 (~2012–2013+, 8mm hex leg/lyre bolts + action-mounted sostenuto):** Replaced wedge legs with **8mm hex leg/lyre bolts** (`#11`) while keeping legacy screws elsewhere.
-> - **Phase 2 (post-2013, 8mm hex leg/lyre bolts + case-mounted sostenuto):** Kept the **8mm leg/lyre bolts** and added up to **5 Pozidriv (`PZ2`) spots** (`#1`–`#5`) plus mixed **SAE/metric hex hardware** (`#6`–`#10`). *(Transition year unconfirmed—share sightings in Discussions!)*
+> - **Phase 1 (8mm hex leg/lyre bolts + action-mounted sostenuto):** Replaced wedge legs with **8mm hex leg/lyre bolts** (`#11`) while keeping legacy screws elsewhere.
+> - **Phase 2 (8mm hex leg/lyre bolts + case-mounted sostenuto):** Kept the **8mm leg/lyre bolts** and added up to **5 Pozidriv (`PZ2`) spots** (`#1`–`#5`) plus mixed **SAE/metric hex hardware** (`#6`–`#10`). *(Transition year unconfirmed—share sightings in Discussions!)*
 >
 > **Disclaimer:** Unofficial community technician bench documentation—not affiliated with Steinway & Sons.
 >
@@ -23,17 +23,17 @@ This repository documents fastener dimensions, thread standards, drive types, an
 ## 🛠 Additional Tools Needed for Modern NY Steinway Grands
 
 ### Phase 1 (8mm Hex Leg/Lyre Bolts + Action-Mounted Sostenuto)
-- [ ] **Metric `8mm` hex key** (`#11`) — *only extra tool needed*
+- **Metric `8mm` hex key** (`#11`) — *only extra tool needed*
 
 ### Phase 2 (8mm Hex Leg/Lyre Bolts + Case-Mounted Sostenuto)
-- [ ] **Pozidriv PZ2 screwdriver** (`#1`–`#5`) - [Wera 05009317001](https://www.amazon.com/dp/B0001P17ME)
-- [ ] **Imperial (SAE) `9/64"` hex bit** (`#6`) - [McMaster 8526A65](https://www.mcmaster.com/8526A65/)
-- [ ] **Metric `4mm` hex bit** (`#7`) - [McMaster 7389A24](https://www.mcmaster.com/7389A24/)
-- [ ] **Metric `3mm` long-reach hex screwdriver** (`#10`) - [Wera 05023110001](https://www.amazon.com/dp/B00365EYK8)
-- [ ] **Metric `8mm` hex bit** (`#11`) - [McMaster 7389A27](https://www.mcmaster.com/7389A27/) with a 1/4" hex bit driver if torque is enough to tighten/loosen them reasonably; otherwise get [McMaster 6958A17](https://www.mcmaster.com/6958A17/)
-- [ ] **Open-end `3/8"` wrenches** — standard (x1) + thin-walled (x1) (`#8`) - [Capri thin 3/8x7/16](https://www.amazon.com/dp/B07FS3W6P9?lv=shuf&channelId=500&plpRedirect=mhFallback&th=1) + adjustable wrench
-- [ ] **Open-end `7/16"` wrenches** — standard (x2) (`#9`) - <small>*Above covers this as well*
-- [ ] **Phillips `PH3` bit/screwdriver** (`#12`)
+- **Pozidriv PZ2 screwdriver** (`#1`–`#5`) - [Wera 05009317001](https://www.amazon.com/dp/B0001P17ME)
+- **Imperial (SAE) `9/64"` hex bit** (`#6`) - [McMaster 8526A65](https://www.mcmaster.com/8526A65/)
+- **Metric `4mm` hex bit** (`#7`) - [McMaster 7389A24](https://www.mcmaster.com/7389A24/)
+- **Metric `3mm` long-reach hex screwdriver** (`#10`) - [Wera 05023110001](https://www.amazon.com/dp/B00365EYK8)
+- **Metric `8mm` hex bit** (`#11`) - [McMaster 7389A27](https://www.mcmaster.com/7389A27/) with a 1/4" hex bit driver if torque is enough to tighten/loosen them reasonably; otherwise get [McMaster 6958A17](https://www.mcmaster.com/6958A17/)
+- **Open-end `3/8"` wrenches** — standard (x1) + thin-walled (x1) (`#8`) - [Capri thin 3/8x7/16](https://www.amazon.com/dp/B07FS3W6P9?lv=shuf&channelId=500&plpRedirect=mhFallback&th=1) + adjustable wrench
+- **Open-end `7/16"` wrenches** — standard (x2) (`#9`) - <small>*Above covers this as well*
+- **Phillips `PH3` bit/screwdriver** (`#12`)
 
 ---
 
@@ -87,7 +87,7 @@ This repository documents fastener dimensions, thread standards, drive types, an
 
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **#12** | Underlever mounts *(replaces classic slotted flatheads)* | SAE | PH3 | Observed on case-mounted sostenuto grands; unconfirmed whether early ~2012–2013+ action-mounted sostenuto builds use PH3 or classic slotted screws. |
+| **#12** | Underlever mounts | SAE | PH3 | Observed on case-mounted sostenuto grands; earlier action-mounted sostenuto builds still use classic slotted screws. |
 
 ---
 
