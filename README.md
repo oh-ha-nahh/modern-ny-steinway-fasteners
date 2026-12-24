@@ -23,7 +23,7 @@ This repository documents fastener dimensions, thread standards, drive types, an
 ## 🛠 Additional Tools Needed for Modern NY Steinway Grands
 
 ### Phase 1 (8mm Hex Leg/Lyre Bolts + Action-Mounted Sostenuto)
-- **Metric `8mm` hex key** (`#11`) — *only extra tool needed*
+- **Metric `8mm` hex key** (`#11`) — *only extra tool needed* [McMaster 6958A17](https://www.mcmaster.com/6958A17/)
 
 ### Phase 2 (8mm Hex Leg/Lyre Bolts + Case-Mounted Sostenuto)
 - **Pozidriv PZ2 screwdriver** (`#1`–`#5`) - [Wera 05009317001](https://www.amazon.com/dp/B0001P17ME)
