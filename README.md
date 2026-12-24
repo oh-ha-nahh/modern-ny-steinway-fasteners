@@ -55,11 +55,11 @@ This repository documents fastener dimensions, thread standards, drive types, an
 
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **#1** | Action stack screws | PZ2 | Pozidriv PZ2 screwdriver | |
+| [**#1**](./images/Ref1.png) | Action stack screws | PZ2 | Pozidriv PZ2 screwdriver | |
 | [**#2**](./images/Ref2.3.4.png) | Key frame rest block screws | PZ2 | Pozidriv PZ2 screwdriver | |
-| **#3** | Una corda return spring screws | PZ2 | Pozidriv PZ2 screwdriver | |
-| **#4** | Damper tray mounting block screws (R/L) | PZ2 | Pozidriv PZ2 screwdriver | |
-| **#5** | Fallboard brackets to keyblock screws (R/L) | PZ2 | Pozidriv PZ2 screwdriver | |
+| [**#3**](./images/Ref2.3.4.png) | Una corda return spring screws | PZ2 | Pozidriv PZ2 screwdriver | |
+| [**#4**](./images/Ref2.3.4.png) | Damper tray mounting block screws (R/L) | PZ2 | Pozidriv PZ2 screwdriver | |
+| [**#5**](./images/Ref5.png) | Fallboard brackets to keyblock screws (R/L) | PZ2 | Pozidriv PZ2 screwdriver | |
 
 ### Sostenuto & Hex Hardware
 
