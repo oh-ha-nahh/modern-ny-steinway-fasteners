@@ -1,6 +1,6 @@
-# The Modern NY Steinway Fastener Survival Guide
+# Close Enough?: Modern NY Steinway Fasteners
 
-Independent screw maps, fastener specs, and bench notes for recent-production New York Steinway & Sons grand pianos by **oh-ha-nahh**.
+Independent screw maps, fastener specs, and bench notes for recent-production New York Steinway & Sons grand pianos by **oh-ha-nahh**—written from real bench work by someone still learning every day.
 
 > **Scope:** Covers modern New York Steinway grands across two hardware eras:
 > - **Phase 1 (~2012–2013+, 8mm hex leg bolts + action-mounted sostenuto):** Replaced wedge legs with **8mm hex leg/lyre bolts** (`#11`) while keeping legacy screws elsewhere.
@@ -10,17 +10,13 @@ Independent screw maps, fastener specs, and bench notes for recent-production Ne
 >
 > Licensed under the MIT License. If you reference or share these fastener charts elsewhere, please link back to this repository and credit **oh-ha-nahh**.
 
-<br>
-
 ---
 
-## 🔧 Why "NY Steinway Screw Hell" Exists
+## 🔧 Why "Close Enough?" Matters on Modern NY Steinways
 
-Working on a recent New York Steinway grand means navigating a hybrid hardware ecosystem: traditional American imperial (SAE) screws, European Pozidriv (PZ) recesses, and a mix of **SAE and metric** Allen/Hex socket bolts. Using a standard Phillips bit on a Pozidriv head—or the wrong SAE vs. metric hex key—quickly strips or rounds out fastener heads.
+Working on a recent New York Steinway grand means navigating a hybrid hardware ecosystem: traditional American imperial (SAE) screws, European Pozidriv (PZ) recesses, and a mix of **SAE and metric** Allen/Hex socket bolts. Treating mixed standards or mismatched wrench fits as "close enough"—using a standard Phillips bit on a Pozidriv head, or reaching for the wrong SAE vs. metric hex key—quickly strips or rounds out fastener heads and creates headaches down the road.
 
 This repository documents fastener dimensions, thread standards, drive types, and locations.
-
-<br>
 
 ---
 
@@ -39,17 +35,12 @@ This repository documents fastener dimensions, thread standards, drive types, an
 - [ ] **Open-end `7/16"` wrenches** — standard (x2) (`#9`)
 - [ ] **Phillips `PH3` bit/driver** (`#12`)
 
-<br>
-
 ---
-
 
 ## ⚠️ Before You Turn a Wrench
 
-* **Pozidriv vs. Phillips:** Never use a standard Phillips bit on a Pozidriv screw head. Look closely at the screw head under good light: **Pozidriv** has four smaller diagonal tick marks positioned between the main cross slots, whereas **Phillips** has only the main cross slots.
-* **SAE vs. Metric Hex Keys:** Always match the exact metric or inch hex key to the socket so you do not round out internal corners or undersized socket walls.
-
-<br>
+- **Pozidriv vs. Phillips:** Never use a standard Phillips bit on a Pozidriv screw head. Look closely at the screw head under good light: **Pozidriv** has four smaller diagonal tick marks positioned between the main cross slots, whereas **Phillips** has only the main cross slots.
+- **SAE vs. Metric Hex Keys:** Always match the exact metric or inch hex key to the socket so you do not round out internal corners or socket walls from a sloppy fit.
 
 ---
 
@@ -96,18 +87,14 @@ This repository documents fastener dimensions, thread standards, drive types, an
 | :--- | :--- | :--- | :--- | :--- |
 | **#12** | Underlever mounts *(replaces classic slotted flatheads)* | SAE | PH3 | Observed on case-mounted sostenuto grands; unconfirmed whether early ~2012–2013+ action-mounted sostenuto builds use PH3 or classic slotted screws. |
 
-<br>
-
 ---
 
 ## 🗓️ Weekly Bench Notes & Updates
 
-* **2026-12-18:** Initialized `NY-Steinway-screw-hell` fastener archive for recent-production New York Steinway & Sons grand pianos.
-
-<br>
+- **2026-12-18:** Initialized `modern-ny-steinway-fasteners` fastener archive for recent-production New York Steinway & Sons grand pianos.
 
 ---
 
 ## 💬 Contribute a Screw Measurement
 
-Have a verified thread gauge reading, caliper length, or PH/PZ/Allen revision note for a recent NY Steinway grand? Drop it in the [**Discussions**](https://github.com/oh-ha-nahh/The-Modern-NY-Steinway-Fastener-Survival-Guide/discussions) tab!
+Have a verified thread gauge reading, caliper length, or PH/PZ/Allen revision note for a recent NY Steinway grand? Drop it in the [**Discussions**](https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners/discussions) tab!
