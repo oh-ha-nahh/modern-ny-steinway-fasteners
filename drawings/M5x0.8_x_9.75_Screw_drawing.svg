@@ -1,0 +1,181 @@
+<svg xmlns="http://w3.org" viewBox="0 0 1100 850" width="100%" height="100%">
+    <style>
+        .bg { fill: #ffffff; }
+        .border { fill: none; stroke: #222222; stroke-width: 1.5; }
+        .thin { fill: none; stroke: #444444; stroke-width: 1; }
+        .centerline { fill: none; stroke: #d32f2f; stroke-width: 0.9; stroke-dasharray: 8,3,2,3; }
+        .hidden { fill: none; stroke: #555555; stroke-width: 1.1; stroke-dasharray: 4,3; }
+        .part { fill: #eef2f5; stroke: #111111; stroke-width: 1.8; stroke-linejoin: round; }
+        .dim-line { fill: none; stroke: #222222; stroke-width: 1; }
+        .title { font-family: Arial, Helvetica, sans-serif; font-size: 15.5px; font-weight: bold; fill: #111111; }
+        .subtitle { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #444444; }
+        .label-sm { font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: bold; fill: #555555; }
+        .val-md { font-family: Arial, Helvetica, sans-serif; font-size: 11.5px; font-weight: bold; fill: #111111; }
+        .view-hdr { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #333333; text-anchor: middle; }
+        .dim-txt { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; font-weight: bold; fill: #111111; text-anchor: middle; }
+        .dim-sub { font-family: Arial, Helvetica, sans-serif; font-size: 9px; fill: #444444; text-anchor: middle; }
+        .note-txt { font-family: Arial, Helvetica, sans-serif; font-size: 9.5px; fill: #333333; }
+        .tbl-hdr { fill: #f1f3f5; }
+        .tbl-th { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #111111; }
+        .tbl-td { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #222222; }
+    </style>
+
+    <!-- Background -->
+    <rect class="bg" width="1100" height="850"/>
+
+    <!-- Top Header Block -->
+    <rect class="border" x="30" y="25" width="1040" height="65"/>
+    <line class="thin" x1="585" y1="25" x2="585" y2="90"/>
+    <line class="thin" x1="755" y1="25" x2="755" y2="90"/>
+    <line class="thin" x1="915" y1="25" x2="915" y2="90"/>
+
+    <text class="title" x="45" y="52">SOCKET HEAD CAP SCREW &amp; LOCK WASHER — M5 × 0.8 × 9.75 MM</text>
+    <text class="subtitle" x="45" y="73">ISO 4762 Socket Cap Screw (4.0 mm Hex Drive) with Captive DIN 127B Split Lock Washer</text>
+
+    <text class="label-sm" x="597" y="45">THREAD SPEC</text>
+    <text class="val-md" x="597" y="68">M5 × 0.8 (Metric)</text>
+
+    <text class="label-sm" x="767" y="45">DRIVE / KEY</text>
+    <text class="val-md" x="767" y="68">4.0 mm Hex (Allen)</text>
+
+    <text class="label-sm" x="927" y="45">UNITS</text>
+    <text class="val-md" x="927" y="68">mm (in)</text>
+
+    <!-- Main Drawing Frame -->
+    <rect class="border" x="45" y="105" width="1010" height="440"/>
+    <line class="thin" x1="560" y1="105" x2="560" y2="515"/>
+    <line class="thin" x1="805" y1="105" x2="805" y2="515"/>
+    <line class="thin" x1="45" y1="515" x2="1055" y2="515"/>
+
+    <text class="view-hdr" x="302" y="130">SIDE VIEW (WITH SPLIT LOCK WASHER)</text>
+    <text class="view-hdr" x="682" y="130">TOP / HEAD VIEW</text>
+    <text class="view-hdr" x="930" y="130">SPLIT LOCK WASHER</text>
+
+    <!-- SIDE VIEW -->
+    <g id="side-view">
+        <rect class="part" x="190" y="251.9" width="75" height="126.2"/>
+        <polyline class="hidden" points="190,285 230.5,285 236,315 230.5,345 190,345"/>
+        <line class="hidden" x1="230.5" y1="285" x2="230.5" y2="345"/>
+
+        <rect class="part" x="265" y="250.5" width="18.9" height="129"/>
+        <line class="thin" x1="265" y1="305" x2="283.9" y2="325"/>
+
+        <rect class="part" x="283.9" y="278.6" width="127.35" height="72.8"/>
+
+        <line class="centerline" x1="165" y1="315" x2="440" y2="315"/>
+
+        <line class="dim-line" x1="190" y1="247" x2="190" y2="195"/>
+        <line class="dim-line" x1="265" y1="247" x2="265" y2="195"/>
+        <line class="dim-line" x1="411.25" y1="274" x2="411.25" y2="195"/>
+        <line class="dim-line" x1="190" y1="205" x2="411.25" y2="205"/>
+
+        <text class="dim-txt" x="227.5" y="198">5.00 mm</text>
+        <text class="dim-sub" x="227.5" y="218">(0.197 in)</text>
+
+        <text class="dim-txt" x="338" y="198">9.75 mm</text>
+        <text class="dim-sub" x="338" y="218">(UNDER HEAD)</text>
+
+        <line class="dim-line" x1="190" y1="383" x2="190" y2="445"/>
+        <line class="dim-line" x1="411.25" y1="356" x2="411.25" y2="445"/>
+        <line class="dim-line" x1="190" y1="435" x2="411.25" y2="435"/>
+        <text class="dim-txt" x="300.6" y="428">14.75 mm (OVERALL LENGTH)</text>
+
+        <line class="dim-line" x1="185" y1="251.9" x2="145" y2="251.9"/>
+        <line class="dim-line" x1="185" y1="378.1" x2="145" y2="378.1"/>
+        <line class="dim-line" x1="153" y1="251.9" x2="153" y2="378.1"/>
+        <text class="dim-txt" x="115" y="312">Ø 8.41 mm</text>
+        <text class="dim-sub" x="115" y="325">(0.331 in)</text>
+
+        <line class="dim-line" x1="416" y1="278.6" x2="450" y2="278.6"/>
+        <line class="dim-line" x1="416" y1="351.4" x2="450" y2="351.4"/>
+        <line class="dim-line" x1="442" y1="278.6" x2="442" y2="351.4"/>
+        <text class="dim-txt" x="492" y="312">Ø 4.85 mm</text>
+        <text class="dim-sub" x="492" y="325">(M5 × 0.8)</text>
+
+        <text class="dim-txt" x="300" y="405" style="font-size:9.5px;">WASHER: Ø 8.60 mm OD × Ø 5.30 mm ID × 1.26 mm T</text>
+    </g>
+
+    <!-- TOP / HEAD VIEW -->
+    <g id="top-view">
+        <circle class="part" cx="682" cy="315" r="54"/>
+        <circle class="thin" cx="682" cy="315" r="48"/>
+        <polygon fill="#ffffff" stroke="#111111" stroke-width="1.5" points="682,285 708,300 708,330 682,345 656,330 656,300"/>
+        <line class="centerline" x1="612" y1="315" x2="752" y2="315"/>
+        <line class="centerline" x1="682" y1="245" x2="682" y2="385"/>
+
+        <line class="dim-line" x1="628" y1="315" x2="628" y2="215"/>
+        <line class="dim-line" x1="736" y1="315" x2="736" y2="215"/>
+        <line class="dim-line" x1="628" y1="225" x2="736" y2="225"/>
+        <text class="dim-txt" x="682" y="205">Ø 8.41 mm (0.331 in)</text>
+
+        <line class="dim-line" x1="656" y1="335" x2="656" y2="405"/>
+        <line class="dim-line" x1="708" y1="335" x2="708" y2="405"/>
+        <line class="dim-line" x1="656" y1="395" x2="708" y2="395"/>
+        <text class="dim-txt" x="682" y="418">4.0 mm HEX</text>
+        <text class="dim-sub" x="682" y="432">(0.157 in ALLEN)</text>
+    </g>
+
+    <!-- SPLIT LOCK WASHER VIEW -->
+    <g id="washer-view">
+        <circle class="part" cx="930" cy="315" r="55"/>
+        <circle fill="#ffffff" stroke="#111111" stroke-width="1.6" cx="930" cy="315" r="33.9"/>
+        <polygon fill="#ffffff" stroke="none" points="958,288 978,272 985,281 965,297"/>
+        <line class="thin" x1="958" y1="288" x2="978" y2="272"/>
+        <line class="thin" x1="965" y1="297" x2="985" y2="281"/>
+
+        <line class="centerline" x1="855" y1="315" x2="1005" y2="315"/>
+        <line class="centerline" x1="930" y1="240" x2="930" y2="390"/>
+
+        <line class="dim-line" x1="875" y1="315" x2="875" y2="215"/>
+        <line class="dim-line" x1="985" y1="315" x2="985" y2="215"/>
+        <line class="dim-line" x1="875" y1="225" x2="985" y2="225"/>
+        <text class="dim-txt" x="930" y="205">Ø 8.60 mm OD</text>
+
+        <text class="dim-txt" x="930" y="410">Ø 5.30 mm ID</text>
+        <text class="dim-txt" x="930" y="432">T = 1.26 mm</text>
+    </g>
+
+    <!-- Notes Strip -->
+    <text class="note-txt" x="60" y="534">NOTES: 1. THIRD ANGLE PROJECTION. 2. ALL DIMENSIONS IN MILLIMETERS (INCHES IN PARENTHESES). 3. CAPTIVE DIN 127B SPLIT LOCK WASHER.</text>
+
+    <!-- Bottom Spec Table -->
+    <rect class="border" x="30" y="565" width="1040" height="190"/>
+    <rect class="tbl-hdr" x="31" y="566" width="1038" height="32"/>
+    <line class="thin" x1="30" y1="598" x2="1070" y2="598"/>
+    <line class="thin" x1="30" y1="637" x2="1070" y2="637"/>
+    <line class="thin" x1="30" y1="676" x2="1070" y2="676"/>
+    <line class="thin" x1="30" y1="715" x2="1070" y2="715"/>
+
+    <line class="thin" x1="210" y1="565" x2="210" y2="755"/>
+    <line class="thin" x1="420" y1="565" x2="420" y2="755"/>
+    <line class="thin" x1="630" y1="565" x2="630" y2="755"/>
+
+    <text class="tbl-th" x="42" y="587">Feature</text>
+    <text class="tbl-th" x="222" y="587">Metric (mm)</text>
+    <text class="tbl-th" x="432" y="587">Imperial (in)</text>
+    <text class="tbl-th" x="642" y="587">Notes</text>
+
+    <!-- Row 1 -->
+    <text class="tbl-td" font-weight="bold" x="42" y="622">Head Outer Diameter</text>
+    <text class="tbl-td" x="222" y="622">Ø 8.41 mm</text>
+    <text class="tbl-td" x="432" y="622">Ø 0.331 in</text>
+    <text class="tbl-td" x="642" y="622">Cylindrical Socket Cap Head (ISO 4762 M5; takes 4.0 mm Allen key)</text>
+
+    <!-- Row 2 -->
+    <text class="tbl-td" font-weight="bold" x="42" y="661">Head Thickness (Height)</text>
+    <text class="tbl-td" x="222" y="661">5.00 mm</text>
+    <text class="tbl-td" x="432" y="661">0.197 in</text>
+    <text class="tbl-td" x="642" y="661">Standard ISO 4762 M5 head height (14.75 mm overall screw length)</text>
+
+    <!-- Row 3 -->
+    <text class="tbl-td" font-weight="bold" x="42" y="700">Threaded Shaft Section</text>
+    <text class="tbl-td" x="222" y="700">9.75 mm length × Ø 4.85 mm</text>
+    <text class="tbl-td" x="432" y="700">0.384 in length × Ø 0.191 in</text>
+    <text class="tbl-td" x="642" y="700">M5 × 0.8 coarse metric thread (8.49 mm exposed thread below washer)</text>
+
+    <!-- Row 4 -->
+    <text class="tbl-td" font-weight="bold" x="42" y="739">Split Lock Washer</text>
+    <text class="tbl-td" x="222" y="739">Ø 8.60 × Ø 5.30 × 1.26 mm</text>
+    <text class="tbl-td" x="432" y="739">Ø 0.339 × Ø 0.209 × 0.050 in</text>
+    <text class="tbl-td" x="642" y="739">DIN 127B helical spring split lock washer seated under head</text>
+</svg>

@@ -1,0 +1,177 @@
+<svg xmlns="http://w3.org" viewBox="0 0 1100 850" width="100%" height="100%">
+  <style>
+    .bg { fill: #ffffff; }
+    .border { fill: none; stroke: #222222; stroke-width: 1.5; }
+    .thin { fill: none; stroke: #444444; stroke-width: 1; }
+    .centerline { fill: none; stroke: #d32f2f; stroke-width: 0.9; stroke-dasharray: 8,3,2,3; }
+    .hidden { fill: none; stroke: #555555; stroke-width: 1.1; stroke-dasharray: 4,3; }
+    .part { fill: #eef2f5; stroke: #111111; stroke-width: 1.8; stroke-linejoin: round; }
+    .dim-line { fill: none; stroke: #222222; stroke-width: 1; }
+    .title { font-family: Arial, Helvetica, sans-serif; font-size: 15.5px; font-weight: bold; fill: #111111; }
+    .subtitle { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #444444; }
+    .label-sm { font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: bold; fill: #555555; }
+    .val-md { font-family: Arial, Helvetica, sans-serif; font-size: 11.5px; font-weight: bold; fill: #111111; }
+    .view-hdr { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #333333; text-anchor: middle; }
+    .dim-txt { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; font-weight: bold; fill: #111111; text-anchor: middle; }
+    .dim-sub { font-family: Arial, Helvetica, sans-serif; font-size: 9px; fill: #444444; text-anchor: middle; }
+    .note-txt { font-family: Arial, Helvetica, sans-serif; font-size: 9.5px; fill: #333333; }
+    .tbl-hdr { fill: #f1f3f5; }
+    .tbl-th { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #111111; }
+    .tbl-td { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #222222; }
+  </style>
+
+  <!-- Background -->
+  <rect class="bg" width="1100" height="850"/>
+
+  <!-- Top Header Block -->
+  <rect class="border" x="30" y="25" width="1040" height="65"/>
+  <line class="thin" x1="585" y1="25" x2="585" y2="90"/>
+  <line class="thin" x1="755" y1="25" x2="755" y2="90"/>
+  <line class="thin" x1="915" y1="25" x2="915" y2="90"/>
+
+  <text class="title" x="45" y="52">SOCKET HEAD CAP SCREW &amp; WASHER — #8-32 × 0.421 IN (SAE)</text>
+  <text class="subtitle" x="45" y="73">ASME B18.3 Socket Cap Screw (9/64 in SAE Hex Key) with Oversized Flat Washer — Clearance Verified</text>
+
+  <text class="label-sm" x="597" y="45">THREAD SPEC</text>
+  <text class="val-md" x="597" y="68">#8-32 UNC - 2A</text>
+
+  <text class="label-sm" x="767" y="45">WRENCH / KEY (SAE)</text>
+  <text class="val-md" x="767" y="68">9/64 in Hex (0.1406")</text>
+
+  <text class="label-sm" x="927" y="45">UNITS</text>
+  <text class="val-md" x="927" y="68">in (mm)</text>
+
+  <!-- Main Drawing Frame -->
+  <rect class="border" x="45" y="105" width="1010" height="440"/>
+  <line class="thin" x1="560" y1="105" x2="560" y2="515"/>
+  <line class="thin" x1="805" y1="105" x2="805" y2="515"/>
+  <line class="thin" x1="45" y1="515" x2="1055" y2="515"/>
+
+  <text class="view-hdr" x="302" y="130">SIDE VIEW (WITH FLAT WASHER)</text>
+  <text class="view-hdr" x="682" y="130">TOP / HEAD VIEW</text>
+  <text class="view-hdr" x="930" y="130">FLAT WASHER</text>
+
+  <!-- SIDE VIEW -->
+  <g id="side-view">
+    <rect class="part" x="190" y="264.5" width="62.3" height="101"/>
+    <polyline class="hidden" points="190,288 224,288 229,315 224,342 190,342"/>
+    <line class="hidden" x1="224" y1="288" x2="224" y2="342"/>
+
+    <rect class="part" x="252.3" y="243.2" width="12.9" height="143.6"/>
+    <rect class="part" x="265.2" y="284.3" width="147.2" height="61.4"/>
+
+    <line class="centerline" x1="165" y1="315" x2="440" y2="315"/>
+
+    <line class="dim-line" x1="190" y1="260" x2="190" y2="195"/>
+    <line class="dim-line" x1="252.3" y1="238" x2="252.3" y2="195"/>
+    <line class="dim-line" x1="412.4" y1="280" x2="412.4" y2="195"/>
+    <line class="dim-line" x1="190" y1="205" x2="412.4" y2="205"/>
+
+    <text class="dim-txt" x="221.1" y="198">0.1640 in</text>
+    <text class="dim-sub" x="221.1" y="218">(4.17 mm REF)</text>
+
+    <text class="dim-txt" x="332.3" y="198">0.4213 in</text>
+    <text class="dim-sub" x="332.3" y="218">(10.70 mm THREADED)</text>
+
+    <line class="dim-line" x1="190" y1="370" x2="190" y2="455"/>
+    <line class="dim-line" x1="412.4" y1="350" x2="412.4" y2="455"/>
+    <line class="dim-line" x1="190" y1="445" x2="412.4" y2="445"/>
+    <text class="dim-txt" x="301.2" y="438">0.5853 in (14.87 mm OVERALL REF)</text>
+
+    <line class="dim-line" x1="185" y1="264.5" x2="145" y2="264.5"/>
+    <line class="dim-line" x1="185" y1="365.5" x2="145" y2="365.5"/>
+    <line class="dim-line" x1="153" y1="264.5" x2="153" y2="365.5"/>
+    <text class="dim-txt" x="112" y="312">Ø 0.2658 in</text>
+    <text class="dim-sub" x="112" y="325">(6.75 mm)</text>
+
+    <line class="dim-line" x1="417" y1="284.3" x2="450" y2="284.3"/>
+    <line class="dim-line" x1="417" y1="345.7" x2="450" y2="345.7"/>
+    <line class="dim-line" x1="442" y1="284.3" x2="442" y2="345.7"/>
+    <text class="dim-txt" x="495" y="312">Ø 0.1616 in</text>
+    <text class="dim-sub" x="495" y="325">(4.10 mm)</text>
+
+    <text class="dim-txt" x="345" y="268" style="font-size:10px;">#8-32 UNC - 2A THREAD</text>
+    <text class="dim-txt" x="285" y="405" style="font-size:9.5px;">WASHER: 0.0340 in (0.86 mm) THICK</text>
+    <text class="dim-txt" x="285" y="420" style="font-size:9px; fill:#1b5e20;">FIT CHECK: +0.0077 in (+0.20 mm) CLEARANCE — PASS</text>
+  </g>
+
+  <!-- TOP / HEAD VIEW -->
+  <g id="top-view">
+    <circle class="part" cx="682" cy="315" r="52"/>
+    <circle class="thin" cx="682" cy="315" r="46"/>
+    <polygon fill="#ffffff" stroke="#111111" stroke-width="1.5" points="682,285 708,300 708,330 682,345 656,330 656,300"/>
+    <line class="centerline" x1="612" y1="315" x2="752" y2="315"/>
+    <line class="centerline" x1="682" y1="245" x2="682" y2="385"/>
+
+    <line class="dim-line" x1="630" y1="315" x2="630" y2="215"/>
+    <line class="dim-line" x1="734" y1="315" x2="734" y2="215"/>
+    <line class="dim-line" x1="630" y1="225" x2="734" y2="225"/>
+    <text class="dim-txt" x="682" y="205">Ø 0.2658 in (6.75 mm)</text>
+
+    <line class="dim-line" x1="656" y1="335" x2="656" y2="405"/>
+    <line class="dim-line" x1="708" y1="335" x2="708" y2="405"/>
+    <line class="dim-line" x1="656" y1="395" x2="708" y2="395"/>
+    <text class="dim-txt" x="682" y="418">9/64 in SAE HEX</text>
+    <text class="dim-sub" x="682" y="432">(0.1406 in / 3.57 mm)</text>
+  </g>
+
+  <!-- FLAT WASHER VIEW -->
+  <g id="washer-view">
+    <circle class="part" cx="930" cy="315" r="65"/>
+    <circle fill="#ffffff" stroke="#111111" stroke-width="1.6" cx="930" cy="315" r="29.1"/>
+    <line class="centerline" x1="850" y1="315" x2="1010" y2="315"/>
+    <line class="centerline" x1="930" y1="235" x2="930" y2="395"/>
+
+    <line class="dim-line" x1="865" y1="315" x2="865" y2="215"/>
+    <line class="dim-line" x1="995" y1="315" x2="995" y2="215"/>
+    <line class="dim-line" x1="865" y1="225" x2="995" y2="225"/>
+    <text class="dim-txt" x="930" y="205">Ø 0.3780 in (9.60 mm)</text>
+
+    <text class="dim-txt" x="930" y="410">Ø 0.1693 in (4.30 mm) ID</text>
+    <text class="dim-txt" x="930" y="432">T = 0.0340 in (0.86 mm)</text>
+  </g>
+
+  <!-- Notes Strip -->
+  <text class="note-txt" x="60" y="534">NOTES: 1. THIRD ANGLE PROJECTION. 2. SAE FASTENER — DIMENSIONS IN INCHES (MM IN PARENTHESES). 3. REQUIRES 9/64 IN SAE ALLEN KEY (DO NOT USE 3.5 MM).</text>
+
+  <!-- Bottom Spec Table -->
+  <rect class="border" x="30" y="565" width="1040" height="190"/>
+  <rect class="tbl-hdr" x="31" y="566" width="1038" height="32"/>
+  <line class="thin" x1="30" y1="598" x2="1070" y2="598"/>
+  <line class="thin" x1="30" y1="637" x2="1070" y2="637"/>
+  <line class="thin" x1="30" y1="676" x2="1070" y2="676"/>
+  <line class="thin" x1="30" y1="715" x2="1070" y2="715"/>
+
+  <line class="thin" x1="210" y1="565" x2="210" y2="755"/>
+  <line class="thin" x1="420" y1="565" x2="420" y2="755"/>
+  <line class="thin" x1="630" y1="565" x2="630" y2="755"/>
+
+  <text class="tbl-th" x="42" y="587">Feature</text>
+  <text class="tbl-th" x="222" y="587">Imperial (SAE)</text>
+  <text class="tbl-th" x="432" y="587">Metric (mm)</text>
+  <text class="tbl-th" x="642" y="587">Notes</text>
+
+  <!-- Row 1 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="622">Head Outer Diameter</text>
+  <text class="tbl-td" x="222" y="622">Ø 0.2658 in</text>
+  <text class="tbl-td" x="432" y="622">Ø 6.75 mm</text>
+  <text class="tbl-td" x="642" y="622">ASME B18.3 #8 Socket Head; requires 9/64 in (0.1406 in) SAE Allen wrench</text>
+
+  <!-- Row 2 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="661">Head Thickness (Height)</text>
+  <text class="tbl-td" x="222" y="661">0.1640 in (Ref)</text>
+  <text class="tbl-td" x="432" y="661">4.17 mm (Ref)</text>
+  <text class="tbl-td" x="642" y="661">Standard ASME B18.3 #8 head height (0.5853 in / 14.87 mm overall length)</text>
+
+  <!-- Row 3 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="700">Threaded Shaft Section</text>
+  <text class="tbl-td" x="222" y="700">0.4213 in × Ø 0.1616 in</text>
+  <text class="tbl-td" x="432" y="700">10.70 mm × Ø 4.10 mm</text>
+  <text class="tbl-td" x="642" y="700">#8-32 UNC-2A fully threaded under head (0.3873 in / 9.84 mm exposed thread)</text>
+
+  <!-- Row 4 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="739">Flat Washer &amp; Fit Check</text>
+  <text class="tbl-td" x="222" y="739">Ø 0.3780 × Ø 0.1693 × 0.0340 in</text>
+  <text class="tbl-td" x="432" y="739">Ø 9.60 × Ø 4.30 × 0.86 mm</text>
+  <text class="tbl-td" x="642" y="739">Snug sliding fit verified (+0.0077 in / +0.20 mm clearance over major Ø)</text>
+</svg>

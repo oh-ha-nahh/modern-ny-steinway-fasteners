@@ -1,0 +1,170 @@
+<svg xmlns="http://w3.org" viewBox="0 0 1100 850" width="100%" height="100%">
+  <style>
+    .bg { fill: #ffffff; }
+    .border { fill: none; stroke: #222222; stroke-width: 1.5; }
+    .thin { fill: none; stroke: #444444; stroke-width: 1; }
+    .centerline { fill: none; stroke: #d32f2f; stroke-width: 0.9; stroke-dasharray: 8,3,2,3; }
+    .hidden { fill: none; stroke: #555555; stroke-width: 1.1; stroke-dasharray: 4,3; }
+    .part { fill: #eef2f5; stroke: #111111; stroke-width: 1.8; stroke-linejoin: round; }
+    .dim-line { fill: none; stroke: #222222; stroke-width: 1; }
+    .title { font-family: Arial, Helvetica, sans-serif; font-size: 15px; font-weight: bold; fill: #111111; }
+    .subtitle { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #444444; }
+    .label-sm { font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: bold; fill: #555555; }
+    .val-md { font-family: Arial, Helvetica, sans-serif; font-size: 11.5px; font-weight: bold; fill: #111111; }
+    .view-hdr { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #333333; text-anchor: middle; }
+    .dim-txt { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; font-weight: bold; fill: #111111; text-anchor: middle; }
+    .dim-sub { font-family: Arial, Helvetica, sans-serif; font-size: 9px; fill: #444444; text-anchor: middle; }
+    .note-txt { font-family: Arial, Helvetica, sans-serif; font-size: 9.5px; fill: #333333; }
+    .tbl-hdr { fill: #f1f3f5; }
+    .tbl-th { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #111111; }
+    .tbl-td { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #222222; }
+  </style>
+
+  <!-- Background -->
+  <rect class="bg" width="1100" height="850"/>
+
+  <!-- Top Header Block -->
+  <rect class="border" x="30" y="25" width="1040" height="65"/>
+  <line class="thin" x1="585" y1="25" x2="585" y2="90"/>
+  <line class="thin" x1="755" y1="25" x2="755" y2="90"/>
+  <line class="thin" x1="915" y1="25" x2="915" y2="90"/>
+
+  <text class="title" x="45" y="52">SLOTTED FILLISTER SCREW &amp; WASHER — 5/16-18 × 2.00 IN (SAE)</text>
+  <text class="subtitle" x="45" y="73">Domed Slotted Head (Ø 0.484 × 0.256 in), 1.744 in Thread &amp; Oversized Flat Washer (Ø 0.858 in)</text>
+
+  <text class="label-sm" x="597" y="45">THREAD SPEC</text>
+  <text class="val-md" x="597" y="68">5/16-18 UNC - 2A</text>
+
+  <text class="label-sm" x="767" y="45">DRIVER / TOOL</text>
+  <text class="val-md" x="767" y="68">Slotted Screwdriver</text>
+
+  <text class="label-sm" x="927" y="45">UNITS</text>
+  <text class="val-md" x="927" y="68">in (mm)</text>
+
+  <!-- Main Drawing Frame -->
+  <rect class="border" x="45" y="105" width="1010" height="440"/>
+  <line class="thin" x1="560" y1="105" x2="560" y2="515"/>
+  <line class="thin" x1="805" y1="105" x2="805" y2="515"/>
+  <line class="thin" x1="45" y1="515" x2="1055" y2="515"/>
+
+  <text class="view-hdr" x="302" y="130">SIDE VIEW (WITH FLAT WASHER)</text>
+  <text class="view-hdr" x="682" y="130">TOP / HEAD VIEW</text>
+  <text class="view-hdr" x="930" y="130">FLAT WASHER</text>
+
+  <!-- SIDE VIEW -->
+  <g id="side-view">
+    <path class="part" d="M 176.25,281.2 Q 165.5,315 176.25,348.8 L 203.75,348.8 L 203.75,281.2 Z"/>
+    <polyline class="hidden" points="168,309.5 185.6,309.5 185.6,320.5 168,320.5"/>
+
+    <rect class="part" x="203.75" y="255" width="9.9" height="120"/>
+    <rect class="part" x="213.65" y="293.9" width="233.75" height="42.2"/>
+
+    <line class="centerline" x1="145" y1="315" x2="480" y2="315"/>
+
+    <line class="dim-line" x1="168" y1="280" x2="168" y2="205"/>
+    <line class="dim-line" x1="203.75" y1="250" x2="203.75" y2="205"/>
+    <line class="dim-line" x1="447.4" y1="289" x2="447.4" y2="205"/>
+    <line class="dim-line" x1="168" y1="215" x2="447.4" y2="215"/>
+
+    <text class="dim-txt" x="185.8" y="198">0.256 in</text>
+    <text class="dim-sub" x="185.8" y="227">(6.50 mm)</text>
+
+    <text class="dim-txt" x="325.5" y="198">1.744 in (44.30 mm)</text>
+    <text class="dim-sub" x="325.5" y="218">(5/16-18 UNC FULLY THREADED)</text>
+
+    <line class="dim-line" x1="168" y1="350" x2="168" y2="435"/>
+    <line class="dim-line" x1="447.4" y1="341" x2="447.4" y2="435"/>
+    <line class="dim-line" x1="168" y1="425" x2="447.4" y2="425"/>
+    <text class="dim-txt" x="307.7" y="418">2.000 in (50.80 mm FULL OVERALL LENGTH)</text>
+
+    <line class="dim-line" x1="163" y1="281.2" x2="128" y2="281.2"/>
+    <line class="dim-line" x1="163" y1="348.8" x2="128" y2="348.8"/>
+    <line class="dim-line" x1="136" y1="281.2" x2="136" y2="348.8"/>
+    <text class="dim-txt" x="102" y="312" style="font-size:10px;">Ø 0.484 in</text>
+    <text class="dim-sub" x="102" y="325">(12.30 mm)</text>
+
+    <line class="dim-line" x1="452" y1="293.9" x2="482" y2="293.9"/>
+    <line class="dim-line" x1="452" y1="336.1" x2="482" y2="336.1"/>
+    <line class="dim-line" x1="474" y1="293.9" x2="474" y2="336.1"/>
+    <text class="dim-txt" x="515" y="312" style="font-size:10px;">Ø 0.302 in</text>
+    <text class="dim-sub" x="515" y="325">(7.67 mm)</text>
+
+    <text class="dim-txt" x="285" y="390" style="font-size:9.5px;">WASHER: Ø 0.858" (21.8 mm) OD × Ø 0.378" (9.6 mm) ID × 0.071" (1.8 mm) T</text>
+  </g>
+
+  <!-- TOP / HEAD VIEW -->
+  <g id="top-view">
+    <circle class="part" cx="682" cy="315" r="52"/>
+    <rect fill="#ffffff" stroke="#111111" stroke-width="1.5" x="630.5" y="308.5" width="103" height="13"/>
+    <line class="centerline" x1="612" y1="315" x2="752" y2="315"/>
+    <line class="centerline" x1="682" y1="245" x2="682" y2="385"/>
+
+    <line class="dim-line" x1="630" y1="315" x2="630" y2="215"/>
+    <line class="dim-line" x1="734" y1="315" x2="734" y2="215"/>
+    <line class="dim-line" x1="630" y1="225" x2="734" y2="225"/>
+    <text class="dim-txt" x="682" y="205">Ø 0.484 in (12.30 mm)</text>
+
+    <text class="dim-txt" x="682" y="418">SLOTTED DRIVE</text>
+    <text class="dim-sub" x="682" y="432">(0.197" RIM + 0.059" DOME)</text>
+  </g>
+
+  <!-- FLAT WASHER VIEW -->
+  <g id="washer-view">
+    <circle class="part" cx="930" cy="315" r="65"/>
+    <circle fill="#ffffff" stroke="#111111" stroke-width="1.6" cx="930" cy="315" r="28.6"/>
+    <line class="centerline" x1="850" y1="315" x2="1010" y2="315"/>
+    <line class="centerline" x1="930" y1="235" x2="930" y2="395"/>
+
+    <line class="dim-line" x1="865" y1="315" x2="865" y2="215"/>
+    <line class="dim-line" x1="995" y1="315" x2="995" y2="215"/>
+    <line class="dim-line" x1="865" y1="225" x2="995" y2="225"/>
+    <text class="dim-txt" x="930" y="205">Ø 0.858 in (21.8 mm)</text>
+
+    <text class="dim-txt" x="930" y="410">Ø 0.378 in (9.6 mm) ID</text>
+    <text class="dim-txt" x="930" y="432">T = 0.071 in (1.8 mm)</text>
+  </g>
+
+  <!-- Notes Strip -->
+  <text class="note-txt" x="60" y="534">NOTES: 1. THIRD ANGLE PROJECTION. 2. SAE FASTENER — DIMENSIONS IN INCHES (MM IN PARENTHESES). 3. HEAD: 0.197" (5.0 MM) WALL + 0.059" (1.5 MM) DOME.</text>
+
+  <!-- Bottom Spec Table -->
+  <rect class="border" x="30" y="565" width="1040" height="190"/>
+  <rect class="tbl-hdr" x="31" y="566" width="1038" height="32"/>
+  <line class="thin" x1="30" y1="598" x2="1070" y2="598"/>
+  <line class="thin" x1="30" y1="637" x2="1070" y2="637"/>
+  <line class="thin" x1="30" y1="676" x2="1070" y2="676"/>
+  <line class="thin" x1="30" y1="715" x2="1070" y2="715"/>
+
+  <line class="thin" x1="210" y1="565" x2="210" y2="755"/>
+  <line class="thin" x1="420" y1="565" x2="420" y2="755"/>
+  <line class="thin" x1="630" y1="565" x2="630" y2="755"/>
+
+  <text class="tbl-th" x="42" y="587">Feature</text>
+  <text class="tbl-th" x="222" y="587">Imperial (SAE)</text>
+  <text class="tbl-th" x="432" y="587">Metric (mm)</text>
+  <text class="tbl-th" x="642" y="587">Notes</text>
+
+  <!-- Row 1 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="622">Slotted Fillister Head</text>
+  <text class="tbl-td" x="222" y="622">Ø 0.484 in × 0.256 in H</text>
+  <text class="tbl-td" x="432" y="622">Ø 12.30 mm × 6.50 mm H</text>
+  <text class="tbl-td" x="642" y="622">5.00 mm straight cylindrical wall + 1.50 mm shallow dome; slotted drive</text>
+
+  <!-- Row 2 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="661">Threaded Shaft Section</text>
+  <text class="tbl-td" x="222" y="661">1.744 in × Ø 0.302 in major</text>
+  <text class="tbl-td" x="432" y="661">44.30 mm × Ø 7.67 mm major</text>
+  <text class="tbl-td" x="642" y="661">5/16-18 UNC-2A fully threaded right up to underside of head</text>
+
+  <!-- Row 3 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="700">Full Overall Length</text>
+  <text class="tbl-td" x="222" y="700">2.000 in (Nominal 2")</text>
+  <text class="tbl-td" x="432" y="700">50.80 mm</text>
+  <text class="tbl-td" x="642" y="700">Measured end-to-end from crown of domed head to tip</text>
+
+  <!-- Row 4 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="739">Oversized Flat Washer</text>
+  <text class="tbl-td" x="222" y="739">Ø 0.858 × Ø 0.378 × 0.071 in</text>
+  <text class="tbl-td" x="432" y="739">Ø 21.80 × Ø 9.60 × 1.80 mm</text>
+  <text class="tbl-td" x="642" y="739">Wide-OD flat washer (+0.076 in / +1.93 mm clearance over major Ø)</text>
+</svg>

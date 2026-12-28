@@ -1,0 +1,159 @@
+<svg xmlns="http://w3.org" viewBox="0 0 1100 850" width="100%" height="100%">
+    <style>
+        .bg { fill: #ffffff; }
+        .border { fill: none; stroke: #222222; stroke-width: 1.5; }
+        .thin { fill: none; stroke: #444444; stroke-width: 1; }
+        .centerline { fill: none; stroke: #d32f2f; stroke-width: 0.9; stroke-dasharray: 8,3,2,3; }
+        .hidden { fill: none; stroke: #555555; stroke-width: 1.1; stroke-dasharray: 4,3; }
+        .part { fill: #eef2f5; stroke: #111111; stroke-width: 1.8; stroke-linejoin: round; }
+        .dim-line { fill: none; stroke: #222222; stroke-width: 1; }
+        .title { font-family: Arial, Helvetica, sans-serif; font-size: 15.5px; font-weight: bold; fill: #111111; }
+        .subtitle { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #444444; }
+        .label-sm { font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: bold; fill: #555555; }
+        .val-md { font-family: Arial, Helvetica, sans-serif; font-size: 11.5px; font-weight: bold; fill: #111111; }
+        .view-hdr { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #333333; text-anchor: middle; }
+        .dim-txt { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; font-weight: bold; fill: #111111; text-anchor: middle; }
+        .dim-sub { font-family: Arial, Helvetica, sans-serif; font-size: 9px; fill: #444444; text-anchor: middle; }
+        .note-txt { font-family: Arial, Helvetica, sans-serif; font-size: 9.5px; fill: #333333; }
+        .tbl-hdr { fill: #f1f3f5; }
+        .tbl-th { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #111111; }
+        .tbl-td { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #222222; }
+    </style>
+
+    <!-- Background -->
+    <rect class="bg" width="1100" height="850"/>
+
+    <!-- Top Header Block -->
+    <rect class="border" x="30" y="25" width="1040" height="65"/>
+    <line class="thin" x1="585" y1="25" x2="585" y2="90"/>
+    <line class="thin" x1="755" y1="25" x2="755" y2="90"/>
+    <line class="thin" x1="915" y1="25" x2="915" y2="90"/>
+
+    <text class="title" x="45" y="52">#12 × 3" FLAT HEAD WOOD SCREW — 0.264 × 2.963 IN (SAE)</text>
+    <text class="subtitle" x="45" y="73">ASME B18.6.1 82° Countersunk Wood Screw (PH3 Drive) with Tapered Neck &amp; 2.004 in Full-Tip Thread</text>
+
+    <text class="label-sm" x="597" y="45">SCREW / THREAD</text>
+    <text class="val-md" x="597" y="68">#12 Wood (Ø 0.264")</text>
+
+    <text class="label-sm" x="767" y="45">DRIVER BIT</text>
+    <text class="val-md" x="767" y="68">PH3 (#3 Phillips)</text>
+
+    <text class="label-sm" x="927" y="45">UNITS</text>
+    <text class="val-md" x="927" y="68">in (mm)</text>
+
+    <!-- Main Drawing Frame -->
+    <rect class="border" x="95" y="105" width="910" height="440"/>
+    <line class="thin" x1="630" y1="105" x2="630" y2="515"/>
+    <line class="thin" x1="95" y1="515" x2="1005" y2="515"/>
+
+    <text class="view-hdr" x="362" y="130">SIDE VIEW (PROFILE)</text>
+    <text class="view-hdr" x="817" y="130">TOP / DRIVE VIEW</text>
+
+    <!-- SIDE VIEW -->
+    <g id="side-view">
+        <polygon class="part" points="178,284.7 200.1,298.9 200.1,331.1 178,345.3"/>
+        <polyline class="hidden" points="178,305 189,305 192,315 189,325 178,325"/>
+
+        <polygon class="part" points="200.1,298.9 294.9,304.4 493.6,304.4 539.2,315 493.6,325.6 294.9,325.6 200.1,331.1"/>
+        <line class="thin" x1="294.9" y1="304.4" x2="294.9" y2="325.6"/>
+
+        <polyline class="hidden" points="294.9,304.4 303,298.9 493.6,298.9 539.2,315"/>
+        <polyline class="hidden" points="294.9,325.6 303,331.1 493.6,331.1 539.2,315"/>
+
+        <line class="centerline" x1="160" y1="315" x2="565" y2="315"/>
+
+        <!-- Top Dimensions -->
+        <line class="dim-line" x1="178" y1="280" x2="178" y2="205"/>
+        <line class="dim-line" x1="200.1" y1="294" x2="200.1" y2="205"/>
+        <line class="dim-line" x1="294.9" y1="299" x2="294.9" y2="205"/>
+        <line class="dim-line" x1="539.2" y1="310" x2="539.2" y2="205"/>
+        <line class="dim-line" x1="178" y1="215" x2="539.2" y2="215"/>
+
+        <text class="dim-txt" x="189" y="196" style="font-size:9px;">0.181"</text>
+        <text class="dim-sub" x="189" y="227" style="font-size:8px;">(4.60 mm)</text>
+
+        <text class="dim-txt" x="247.5" y="198">0.778 in</text>
+        <text class="dim-sub" x="247.5" y="218">(19.75 mm NECK)</text>
+
+        <text class="dim-txt" x="417" y="198">2.004 in</text>
+        <text class="dim-sub" x="417" y="218">(50.90 mm THREADED)</text>
+
+        <!-- Bottom Dimension -->
+        <line class="dim-line" x1="178" y1="350" x2="178" y2="435"/>
+        <line class="dim-line" x1="539.2" y1="320" x2="539.2" y2="435"/>
+        <line class="dim-line" x1="178" y1="425" x2="539.2" y2="425"/>
+        <text class="dim-txt" x="358.6" y="418">2.963 in — NOMINAL 3" (75.25 mm OVERALL)</text>
+
+        <!-- Left Head Diameter -->
+        <line class="dim-line" x1="173" y1="284.7" x2="140" y2="284.7"/>
+        <line class="dim-line" x1="173" y1="345.3" x2="140" y2="345.3"/>
+        <line class="dim-line" x1="148" y1="284.7" x2="148" y2="345.3"/>
+        <text class="dim-txt" x="118" y="312" style="font-size:10px;">Ø 0.496 in</text>
+        <text class="dim-sub" x="118" y="325">(12.60 mm)</text>
+
+        <!-- Thread Major Diameter Callout -->
+        <line class="dim-line" x1="380" y1="298.9" x2="380" y2="331.1"/>
+        <text class="dim-txt" x="417" y="284" style="font-size:10px;">Ø 0.264 in (6.71 mm) MAJOR (#12 WOOD THREAD)</text>
+    </g>
+
+    <!-- TOP / DRIVE VIEW -->
+    <g id="top-view">
+        <circle class="part" cx="817" cy="315" r="56"/>
+        <polygon fill="#ffffff" stroke="#111111" stroke-width="1.5"
+                 points="810,285 824,285 824,308 847,308 847,322 824,322 824,345 810,345 810,322 787,322 787,308 810,308"/>
+        <line class="centerline" x1="735" y1="315" x2="900" y2="315"/>
+        <line class="centerline" x1="817" y1="235" x2="817" y2="395"/>
+
+        <line class="dim-line" x1="761" y1="315" x2="761" y2="215"/>
+        <line class="dim-line" x1="873" y1="315" x2="873" y2="215"/>
+        <line class="dim-line" x1="761" y1="225" x2="873" y2="225"/>
+        <text class="dim-txt" x="817" y="205">Ø 0.496 in (12.60 mm)</text>
+
+        <text class="dim-txt" x="817" y="420">PH3 PHILLIPS DRIVE</text>
+        <text class="dim-sub" x="817" y="434">(#3 RECESS — 82° FLAT HEAD)</text>
+    </g>
+
+    <!-- Notes Strip -->
+    <text class="note-txt" x="108" y="534">NOTES: 1. THIRD ANGLE PROJECTION. 2. SAE FASTENER — DIMENSIONS IN INCHES (MM IN PARENTHESES). 3. #12 × 3" WOOD SCREW; TAKES PH3 BIT.</text>
+
+    <!-- Bottom Spec Table -->
+    <rect class="border" x="30" y="565" width="1040" height="190"/>
+    <rect class="tbl-hdr" x="31" y="566" width="1038" height="32"/>
+    <line class="thin" x1="30" y1="598" x2="1070" y2="598"/>
+    <line class="thin" x1="30" y1="637" x2="1070" y2="637"/>
+    <line class="thin" x1="30" y1="676" x2="1070" y2="676"/>
+    <line class="thin" x1="30" y1="715" x2="1070" y2="715"/>
+
+    <line class="thin" x1="210" y1="565" x2="210" y2="755"/>
+    <line class="thin" x1="420" y1="565" x2="420" y2="755"/>
+    <line class="thin" x1="630" y1="565" x2="630" y2="755"/>
+
+    <text class="tbl-th" x="42" y="587">Feature</text>
+    <text class="tbl-th" x="222" y="587">Imperial (SAE)</text>
+    <text class="tbl-th" x="432" y="587">Metric (mm)</text>
+    <text class="tbl-th" x="642" y="587">Notes</text>
+
+    <!-- Row 1 -->
+    <text class="tbl-td" font-weight="bold" x="42" y="622">Flat Countersunk Head</text>
+    <text class="tbl-td" x="222" y="622">Ø 0.496 in × 0.181 in H</text>
+    <text class="tbl-td" x="432" y="622">Ø 12.60 mm × 4.60 mm H</text>
+    <text class="tbl-td" x="642" y="622">ASME B18.6.1 #12 82° flat head; takes PH3 (#3 Phillips) driver</text>
+
+    <!-- Row 2 -->
+    <text class="tbl-td" font-weight="bold" x="42" y="661">Tapered Unthreaded Neck</text>
+    <text class="tbl-td" x="222" y="661">0.778 in (Ø 0.264 → 0.173")</text>
+    <text class="tbl-td" x="432" y="661">19.75 mm (Ø 6.71 → 4.40 mm)</text>
+    <text class="tbl-td" x="642" y="661">Wide-to-narrow tapered unthreaded shoulder directly below head</text>
+
+    <!-- Row 3 -->
+    <text class="tbl-td" font-weight="bold" x="42" y="700">Full-Tip Threaded Section</text>
+    <text class="tbl-td" x="222" y="700">2.004 in × Ø 0.264 in major</text>
+    <text class="tbl-td" x="432" y="700">50.90 mm × Ø 6.71 mm major</text>
+    <text class="tbl-td" x="642" y="700">#12 coarse wood thread running continuously all the way to sharp tip</text>
+
+    <!-- Row 4 -->
+    <text class="tbl-td" font-weight="bold" x="42" y="739">Full Overall Length</text>
+    <text class="tbl-td" x="222" y="739">2.963 in (Nominal 3")</text>
+    <text class="tbl-td" x="432" y="739">75.25 mm</text>
+    <text class="tbl-td" x="642" y="739">Measured end-to-end from flat top of head to sharp gimlet point</text>
+</svg>

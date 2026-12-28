@@ -1,0 +1,166 @@
+<svg xmlns="http://w3.org" viewBox="0 0 1100 850" width="100%" height="100%">
+  <style>
+    .bg { fill: #ffffff; }
+    .border { fill: none; stroke: #222222; stroke-width: 1.5; }
+    .thin { fill: none; stroke: #444444; stroke-width: 1; }
+    .centerline { fill: none; stroke: #d32f2f; stroke-width: 0.9; stroke-dasharray: 8,3,2,3; }
+    .hidden { fill: none; stroke: #555555; stroke-width: 1.1; stroke-dasharray: 4,3; }
+    .part { fill: #eef2f5; stroke: #111111; stroke-width: 1.8; stroke-linejoin: round; }
+    .dim-line { fill: none; stroke: #222222; stroke-width: 1; }
+    .title { font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: bold; fill: #111111; }
+    .subtitle { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #444444; }
+    .label-sm { font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: bold; fill: #555555; }
+    .val-md { font-family: Arial, Helvetica, sans-serif; font-size: 11.5px; font-weight: bold; fill: #111111; }
+    .view-hdr { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #333333; text-anchor: middle; }
+    .dim-txt { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #111111; text-anchor: middle; }
+    .dim-sub { font-family: Arial, Helvetica, sans-serif; font-size: 9.5px; fill: #444444; text-anchor: middle; }
+    .note-txt { font-family: Arial, Helvetica, sans-serif; font-size: 9px; fill: #333333; }
+    .tbl-hdr { fill: #f1f3f5; }
+    .tbl-th { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #111111; }
+    .tbl-td { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #222222; }
+  </style>
+
+  <!-- Background -->
+  <rect class="bg" width="1100" height="850"/>
+
+  <!-- Top Header Block -->
+  <rect class="border" x="30" y="25" width="1040" height="65"/>
+  <line class="thin" x1="560" y1="25" x2="560" y2="90"/>
+  <line class="thin" x1="720" y1="25" x2="720" y2="90"/>
+  <line class="thin" x1="880" y1="25" x2="880" y2="90"/>
+  <line class="thin" x1="975" y1="25" x2="975" y2="90"/>
+
+  <text class="title" x="45" y="52">CUSTOM SOCKET HEAD CAP SCREW — M10 × 1.5 × 49.5 MM</text>
+  <text class="subtitle" x="45" y="73">Grade 12.9 Alloy Steel Socket Cap Screw with 42.0 mm Threaded Shaft &amp; 7.5 mm Bell-Tapered Tip</text>
+
+  <text class="label-sm" x="572" y="45">THREAD SPEC</text>
+  <text class="val-md" x="572" y="68">M10 × 1.5 (Metric)</text>
+
+  <text class="label-sm" x="732" y="45">DRIVE / KEY</text>
+  <text class="val-md" x="732" y="68">8.0 mm Hex (Allen)</text>
+
+  <text class="label-sm" x="892" y="45">GRADE</text>
+  <text class="val-md" x="892" y="68">12.9 Steel</text>
+
+  <text class="label-sm" x="987" y="45">UNITS</text>
+  <text class="val-md" x="987" y="68">mm (in)</text>
+
+  <!-- Main Drawing Frame -->
+  <rect class="border" x="95" y="105" width="910" height="440"/>
+  <line class="thin" x1="630" y1="105" x2="630" y2="515"/>
+  <line class="thin" x1="95" y1="515" x2="1005" y2="515"/>
+
+  <text class="view-hdr" x="362" y="130">SIDE VIEW (PROFILE)</text>
+  <text class="view-hdr" x="817" y="130">TOP / HEAD VIEW</text>
+
+  <!-- SIDE VIEW -->
+  <g id="side-view">
+    <rect class="part" x="190" y="271" width="55" height="88"/>
+    <polyline class="hidden" points="190,293 220,293 225,315 220,337 190,337"/>
+    <line class="hidden" x1="220" y1="293" x2="220" y2="337"/>
+    <rect class="part" x="245" y="288" width="231" height="54"/>
+    <path class="part" d="M 476,292.5 C 492,292.5 504,299.6 517.25,299.6 L 517.25,330.4 C 504,330.4 492,337.5 476,337.5 Z"/>
+    <line class="centerline" x1="170" y1="315" x2="545" y2="315"/>
+
+    <line class="dim-line" x1="190" y1="266" x2="190" y2="205"/>
+    <line class="dim-line" x1="245" y1="266" x2="245" y2="205"/>
+    <line class="dim-line" x1="476" y1="283" x2="476" y2="205"/>
+    <line class="dim-line" x1="517.25" y1="295" x2="517.25" y2="205"/>
+    <line class="dim-line" x1="190" y1="215" x2="517.25" y2="215"/>
+
+    <text class="dim-txt" x="217.5" y="206">10.0 mm</text>
+    <text class="dim-sub" x="217.5" y="227">(0.394 in REF)</text>
+    <text class="dim-txt" x="360.5" y="206">42.0 mm</text>
+    <text class="dim-sub" x="360.5" y="227">(THREADED)</text>
+    <text class="dim-txt" x="497" y="206">7.5 mm</text>
+    <text class="dim-sub" x="497" y="227">(BELL TIP)</text>
+
+    <line class="dim-line" x1="190" y1="364" x2="190" y2="465"/>
+    <line class="dim-line" x1="245" y1="364" x2="245" y2="425"/>
+    <line class="dim-line" x1="517.25" y1="335" x2="517.25" y2="465"/>
+
+    <line class="dim-line" x1="245" y1="415" x2="517.25" y2="415"/>
+    <text class="dim-txt" x="381" y="408">49.5 mm (UNDER HEAD LENGTH)</text>
+
+    <line class="dim-line" x1="190" y1="455" x2="517.25" y2="455"/>
+    <text class="dim-txt" x="353.5" y="448">59.5 mm (OVERALL LENGTH REF)</text>
+
+    <line class="dim-line" x1="185" y1="271" x2="145" y2="271"/>
+    <line class="dim-line" x1="185" y1="359" x2="145" y2="359"/>
+    <line class="dim-line" x1="155" y1="271" x2="155" y2="359"/>
+    <text class="dim-txt" x="125" y="312" style="font-size:10px;">Ø 16.03 mm</text>
+    <text class="dim-sub" x="125" y="325">(0.631 in)</text>
+
+    <line class="dim-line" x1="522" y1="299.6" x2="555" y2="299.6"/>
+    <line class="dim-line" x1="522" y1="330.4" x2="555" y2="330.4"/>
+    <line class="dim-line" x1="548" y1="299.6" x2="548" y2="330.4"/>
+    <text class="dim-txt" x="585" y="318" style="font-size:10px;">Ø 5.6 mm</text>
+
+    <text class="dim-txt" x="360" y="274" style="font-size:10px;">M10 × 1.5 - 6g THREAD (Ø 9.84 mm MAJOR)</text>
+    <text class="dim-txt" x="495" y="365" style="font-size:9px;">UNTHREADED BELL TIP (Ø 8.2 → Ø 5.6 mm)</text>
+  </g>
+
+  <!-- TOP / HEAD VIEW -->
+  <g id="top-view">
+    <circle class="part" cx="817" cy="315" r="56"/>
+    <circle class="thin" cx="817" cy="315" r="50"/>
+    <polygon fill="#ffffff" stroke="#111111" stroke-width="1.5" points="817,283 844.7,299 844.7,331 817,347 789.3,331 789.3,299"/>
+    <line class="centerline" x1="735" y1="315" x2="900" y2="315"/>
+    <line class="centerline" x1="817" y1="235" x2="817" y2="395"/>
+
+    <line class="dim-line" x1="761" y1="315" x2="761" y2="215"/>
+    <line class="dim-line" x1="873" y1="315" x2="873" y2="215"/>
+    <line class="dim-line" x1="761" y1="225" x2="873" y2="225"/>
+    <text class="dim-txt" x="817" y="205">Ø 16.03 mm (0.631 in)</text>
+
+    <line class="dim-line" x1="789.3" y1="335" x2="789.3" y2="415"/>
+    <line class="dim-line" x1="844.7" y1="335" x2="844.7" y2="415"/>
+    <line class="dim-line" x1="789.3" y1="405" x2="844.7" y2="405"/>
+    <text class="dim-txt" x="817" y="425">8.0 mm HEX</text>
+    <text class="dim-sub" x="817" y="438">(ALLEN KEY)</text>
+  </g>
+
+  <!-- Notes Strip -->
+  <text class="note-txt" x="108" y="534">NOTES: 1. THIRD ANGLE PROJECTION. 2. ALL DIMENSIONS IN MM (INCHES IN PARENTHESES). 3. GRADE 12.9 ALLOY STEEL; HEAD HEIGHT = 10.0 MM (ISO 4762 M10 STD).</text>
+
+  <!-- Bottom Spec Table -->
+  <rect class="border" x="30" y="565" width="1040" height="190"/>
+  <rect class="tbl-hdr" x="31" y="566" width="1038" height="32"/>
+  <line class="thin" x1="30" y1="598" x2="1070" y2="598"/>
+  <line class="thin" x1="30" y1="637" x2="1070" y2="637"/>
+  <line class="thin" x1="30" y1="676" x2="1070" y2="676"/>
+  <line class="thin" x1="30" y1="715" x2="1070" y2="715"/>
+
+  <line class="thin" x1="210" y1="565" x2="210" y2="755"/>
+  <line class="thin" x1="420" y1="565" x2="420" y2="755"/>
+  <line class="thin" x1="630" y1="565" x2="630" y2="755"/>
+
+  <text class="tbl-th" x="42" y="587">Feature</text>
+  <text class="tbl-th" x="222" y="587">Metric (mm)</text>
+  <text class="tbl-th" x="432" y="587">Imperial (in)</text>
+  <text class="tbl-th" x="642" y="587">Notes</text>
+
+  <!-- Row 1 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="622">Head Outer Diameter</text>
+  <text class="tbl-td" x="222" y="622">16.03 mm</text>
+  <text class="tbl-td" x="432" y="622">0.631 in</text>
+  <text class="tbl-td" x="642" y="622">Grade 12.9 Cylindrical Socket Cap Head (ISO 4762 M10 nominal 16.0 mm)</text>
+
+  <!-- Row 2 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="661">Head Thickness (Height)</text>
+  <text class="tbl-td" x="222" y="661">10.00 mm (Ref)</text>
+  <text class="tbl-td" x="432" y="661">0.394 in (Ref)</text>
+  <text class="tbl-td" x="642" y="661">Standard ISO 4762 M10 head thickness; takes 8.0 mm Allen wrench</text>
+
+  <!-- Row 3 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="700">Threaded Section</text>
+  <text class="tbl-td" x="222" y="700">42.00 mm length × Ø 9.84 mm major</text>
+  <text class="tbl-td" x="432" y="700">1.654 in length × Ø 0.3875 in major</text>
+  <text class="tbl-td" x="642" y="700">M10 × 1.5 coarse metric thread (measured major Ø 0.3875 in)</text>
+
+  <!-- Row 4 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="739">Unthreaded Tapered Tip</text>
+  <text class="tbl-td" x="222" y="739">7.50 mm length (Ø 8.20 mm → Ø 5.60 mm)</text>
+  <text class="tbl-td" x="432" y="739">0.295 in length (Ø 0.323 in → Ø 0.220 in)</text>
+  <text class="tbl-td" x="642" y="739">Smooth bell-shaped taper at end of shaft (total under-head length: 49.5 mm)</text>
+</svg>

@@ -1,0 +1,157 @@
+<svg xmlns="http://w3.org" viewBox="0 0 1100 850" width="100%" height="100%">
+  <style>
+    .bg { fill: #ffffff; }
+    .border { fill: none; stroke: #222222; stroke-width: 1.5; }
+    .thin { fill: none; stroke: #444444; stroke-width: 1; }
+    .centerline { fill: none; stroke: #d32f2f; stroke-width: 0.9; stroke-dasharray: 8,3,2,3; }
+    .hidden { fill: none; stroke: #555555; stroke-width: 1.1; stroke-dasharray: 4,3; }
+    .part { fill: #eef2f5; stroke: #111111; stroke-width: 1.8; stroke-linejoin: round; }
+    .dim-line { fill: none; stroke: #222222; stroke-width: 1; }
+    .title { font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: bold; fill: #111111; }
+    .subtitle { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #444444; }
+    .label-sm { font-family: Arial, Helvetica, sans-serif; font-size: 9px; font-weight: bold; fill: #555555; }
+    .val-md { font-family: Arial, Helvetica, sans-serif; font-size: 11.5px; font-weight: bold; fill: #111111; }
+    .view-hdr { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #333333; text-anchor: middle; }
+    .dim-txt { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #111111; text-anchor: middle; }
+    .dim-sub { font-family: Arial, Helvetica, sans-serif; font-size: 9.5px; fill: #444444; text-anchor: middle; }
+    .note-txt { font-family: Arial, Helvetica, sans-serif; font-size: 9.5px; fill: #333333; }
+    .tbl-hdr { fill: #f1f3f5; }
+    .tbl-th { font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: bold; fill: #111111; }
+    .tbl-td { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #222222; }
+  </style>
+
+  <!-- Background -->
+  <rect class="bg" width="1100" height="850"/>
+
+  <!-- Top Header Block -->
+  <rect class="border" x="30" y="25" width="1040" height="65"/>
+  <line class="thin" x1="585" y1="25" x2="585" y2="90"/>
+  <line class="thin" x1="755" y1="25" x2="755" y2="90"/>
+  <line class="thin" x1="915" y1="25" x2="915" y2="90"/>
+
+  <text class="title" x="45" y="52">MACHINE SCREW HEX NUT — #10-24 UNC (ASME B18.6.3)</text>
+  <text class="subtitle" x="45" y="73">Standard Coarse-Thread Hex Nut (3/8 in Wrench Size / 9.53 mm Across Flats × 3.18 mm Thick)</text>
+
+  <text class="label-sm" x="597" y="45">THREAD SPEC</text>
+  <text class="val-md" x="597" y="68">#10-24 UNC - 2B</text>
+
+  <text class="label-sm" x="767" y="45">WRENCH / DRIVE</text>
+  <text class="val-md" x="767" y="68">3/8 in (9.53 mm)</text>
+
+  <text class="label-sm" x="927" y="45">UNITS</text>
+  <text class="val-md" x="927" y="68">in (mm)</text>
+
+  <!-- Main Drawing Frame -->
+  <rect class="border" x="95" y="105" width="910" height="440"/>
+  <line class="thin" x1="550" y1="105" x2="550" y2="515"/>
+  <line class="thin" x1="95" y1="515" x2="1005" y2="515"/>
+
+  <text class="view-hdr" x="322" y="130">SIDE PROFILE (3-FACE VIEW)</text>
+  <text class="view-hdr" x="777" y="130">TOP / FACE VIEW</text>
+
+  <!-- SIDE PROFILE VIEW (Across Corners 11.00mm -> 166px height, Thickness 3.18mm -> 48px width) -->
+  <g id="side-view">
+    <!-- Outer Hex Side Profile with Chamfered Corners -->
+    <polygon class="part" points="298,238 303,232 341,232 346,238 346,392 341,398 303,398 298,392"/>
+    <!-- Hex Ridge Lines (3-face side projection) -->
+    <line class="thin" x1="298" y1="273.5" x2="346" y2="273.5"/>
+    <line class="thin" x1="298" y1="356.5" x2="346" y2="356.5"/>
+
+    <!-- Hidden Internal Thread Major & Minor Bore Lines (Ø 4.83mm major -> 73px, Ø 3.78mm minor -> 57px) -->
+    <line class="hidden" x1="298" y1="278.5" x2="346" y2="278.5"/>
+    <line class="hidden" x1="298" y1="351.5" x2="346" y2="351.5"/>
+    <line class="hidden" x1="298" y1="286.5" x2="346" y2="286.5"/>
+    <line class="hidden" x1="298" y1="343.5" x2="346" y2="343.5"/>
+
+    <!-- Centerline -->
+    <line class="centerline" x1="260" y1="315" x2="385" y2="315"/>
+
+    <!-- Top Thickness Dimension: 1/8 in (3.18 mm) -->
+    <line class="dim-line" x1="298" y1="228" x2="298" y2="185"/>
+    <line class="dim-line" x1="346" y1="228" x2="346" y2="185"/>
+    <line class="dim-line" x1="298" y1="195" x2="346" y2="195"/>
+    <text class="dim-txt" x="322" y="186">0.125 in (1/8")</text>
+    <text class="dim-sub" x="322" y="210">3.18 mm THICK</text>
+
+    <!-- Left Across-Corners Dimension: 0.433 in (11.00 mm) -->
+    <line class="dim-line" x1="294" y1="232" x2="225" y2="232"/>
+    <line class="dim-line" x1="294" y1="398" x2="225" y2="398"/>
+    <line class="dim-line" x1="235" y1="232" x2="235" y2="398"/>
+    <text class="dim-txt" x="175" y="310">Ø 0.433 in</text>
+    <text class="dim-sub" x="175" y="324">(11.00 mm CORNERS)</text>
+
+    <!-- Bottom Thread Callout -->
+    <text class="dim-txt" x="322" y="432">#10-24 UNC - 2B INTERNAL THREAD</text>
+    <text class="dim-sub" x="322" y="446">Major Ø 0.190 in (4.83 mm) | Minor Ø 0.149 in (3.78 mm)</text>
+  </g>
+
+  <!-- TOP / FACE VIEW (Across Flats 9.53mm -> 144px flat-to-flat) -->
+  <g id="top-view">
+    <!-- Outer Hexagon (flat-to-flat = 144px -> radius = 83.1px) -->
+    <polygon class="part" points="777,231.9 849,273.5 849,356.5 777,398.1 705,356.5 705,273.5"/>
+    <!-- Chamfer Circle -->
+    <circle class="thin" cx="777" cy="315" r="72"/>
+    <!-- Internal Thread Major Circle (dashed) & Minor Bore Circle (solid) -->
+    <circle class="hidden" cx="777" cy="315" r="36.5"/>
+    <circle fill="#ffffff" stroke="#111111" stroke-width="1.6" cx="777" cy="315" r="28.5"/>
+
+    <!-- Centerlines -->
+    <line class="centerline" x1="675" y1="315" x2="880" y2="315"/>
+    <line class="centerline" x1="777" y1="215" x2="777" y2="415"/>
+
+    <!-- Across Flats Dimension: 3/8 in (9.53 mm) -->
+    <line class="dim-line" x1="705" y1="268" x2="705" y2="185"/>
+    <line class="dim-line" x1="849" y1="268" x2="849" y2="185"/>
+    <line class="dim-line" x1="705" y1="195" x2="849" y2="195"/>
+    <text class="dim-txt" x="777" y="186">3/8 in (0.3750 in)</text>
+    <text class="dim-sub" x="777" y="210">9.53 mm ACROSS FLATS</text>
+
+    <!-- Bore Callout -->
+    <text class="dim-txt" x="777" y="432">Ø 0.190 in (4.83 mm) MAJOR</text>
+    <text class="dim-sub" x="777" y="446">Ø 0.149 in (3.78 mm) MINOR BORE</text>
+  </g>
+
+  <!-- Notes Strip -->
+  <text class="note-txt" x="108" y="534">NOTES: 1. THIRD ANGLE PROJECTION. 2. STANDARD ASME B18.6.3 MACHINE SCREW HEX NUT DIMENSIONS (INCHES &amp; MM). 3. DOUBLE-CHAMFERED FACES.</text>
+
+  <!-- Bottom Spec Table -->
+  <rect class="border" x="30" y="565" width="1040" height="190"/>
+  <rect class="tbl-hdr" x="31" y="566" width="1038" height="32"/>
+  <line class="thin" x1="30" y1="598" x2="1070" y2="598"/>
+  <line class="thin" x1="30" y1="637" x2="1070" y2="637"/>
+  <line class="thin" x1="30" y1="676" x2="1070" y2="676"/>
+  <line class="thin" x1="30" y1="715" x2="1070" y2="715"/>
+
+  <line class="thin" x1="220" y1="565" x2="220" y2="755"/>
+  <line class="thin" x1="430" y1="565" x2="430" y2="755"/>
+  <line class="thin" x1="640" y1="565" x2="640" y2="755"/>
+
+  <text class="tbl-th" x="42" y="587">Feature</text>
+  <text class="tbl-th" x="232" y="587">Imperial (ASME Std)</text>
+  <text class="tbl-th" x="442" y="587">Metric (mm)</text>
+  <text class="tbl-th" x="652" y="587">Notes</text>
+
+  <!-- Row 1 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="622">Width Across Flats</text>
+  <text class="tbl-td" x="232" y="622">3/8 in (0.3750 in)</text>
+  <text class="tbl-td" x="442" y="622">9.53 mm</text>
+  <text class="tbl-td" x="652" y="622">Standard ASME B18.6.3 hex wrench size (flat-to-flat)</text>
+
+  <!-- Row 2 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="661">Width Across Corners</text>
+  <text class="tbl-td" x="232" y="661">0.433 in</text>
+  <text class="tbl-td" x="442" y="661">11.00 mm</text>
+  <text class="tbl-td" x="652" y="661">Point-to-point hex diameter with 30° chamfered bearing faces</text>
+
+  <!-- Row 3 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="700">Nut Thickness (Height)</text>
+  <text class="tbl-td" x="232" y="700">1/8 in (0.1250 in)</text>
+  <text class="tbl-td" x="442" y="700">3.18 mm</text>
+  <text class="tbl-td" x="652" y="700">Standard machine screw hex nut thickness (~3.0 full thread turns)</text>
+
+  <!-- Row 4 -->
+  <text class="tbl-td" font-weight="bold" x="42" y="739">Internal Thread Spec</text>
+  <text class="tbl-td" x="232" y="739">#10-24 UNC - 2B</text>
+  <text class="tbl-td" x="442" y="739">Ø 4.83 mm × 1.06 mm pitch</text>
+  <text class="tbl-td" x="652" y="739">Unified National Coarse internal thread (Ø 3.78 mm / 0.1490 in minor bore)</text>
+</svg>
