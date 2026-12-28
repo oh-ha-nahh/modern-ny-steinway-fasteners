@@ -25,8 +25,8 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 - **Pozidriv vs. Phillips:** Never use a standard Phillips bit on a Pozidriv screw head. Look closely at the screw head under good light: **Pozidriv** has four smaller diagonal tick marks positioned between the main cross slots, whereas **Phillips** has only the main cross slots.
 - **SAE vs. Metric Hex Keys:** Always match the exact metric or inch hex key to the socket so you do not round out internal corners or socket walls from a sloppy fit.
 
+![Phillips vs. Pozidriv Screw Head Comparison](./images/pozi_vs_phillips.svg?v=2)
 
-<img src="./images/pozi_vs_phillips.svg" width="650" alt="Phillips vs. Pozidriv Screw Head Comparison">
 
 ---
 
