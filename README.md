@@ -125,3 +125,26 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 
 
+### 📐 2D / 3D Engineering Blueprints & Models (#6–#13)
+
+*Click any blueprint thumbnail to open **full-screen** in your browser, or click **3D Model** to inspect the threaded `.stl` mesh (drag to rotate, scroll to zoom).*
+
+| **#6** · `#8-32 × 0.421"` ([3D Model](./models/8-32_x_0.421_Screw_model.stl)) | **#7** · `M5 × 0.8 × 9.75 mm` ([3D Model](./models/M5x0.8_x_9.75_Screw_model.stl)) |
+| :---: | :---: |
+| <a href="https://githubusercontent.com"><img src="./drawings/8-32_x_0.421_Screw_drawing.svg" width="420" alt="#8-32 Blueprint"></a> | <a href="https://githubusercontent.com"><img src="./drawings/M5x0.8_x_9.75_Screw_drawing.svg" width="420" alt="M5x0.8 Blueprint"></a> |
+
+| **#8** · `#10-24 UNC` Hex Nut ([3D Model](./models/10-24_UNC_HexNut_model.stl)) | **#9** · `1/4-28 UNF` Hex Nut ([3D Model](./models/1-4-28_UNF_HexNut_model.stl)) |
+| :---: | :---: |
+| <a href="https://githubusercontent.com"><img src="./drawings/10-24_UNC_HexNut_drawing.svg" width="420" alt="10-24 Hex Nut Blueprint"></a> | <a href="https://githubusercontent.com"><img src="./drawings/1-4-28_UNF_HexNut_drawing.svg" width="420" alt="1/4-28 Hex Nut Blueprint"></a> |
+
+| **#10** · `M6 × 1.0 × 15.2 mm` Set Screw ([3D Model](./models/M6x1.0_x_15.2_ConePointSetScrew_model.stl)) | **#11** · `5/16-18 × 2.00"` Slotted ([3D Model](./models/5-16-18_x_2in_SlottedMachineScrew_model.stl)) |
+| :---: | :---: |
+| <a href="https://githubusercontent.com"><img src="./drawings/M6x1.0_x_15.2_ConePointSetScrew_drawing.svg" width="420" alt="M6x1.0 Set Screw Blueprint"></a> | <a href="https://githubusercontent.com"><img src="./drawings/5-16-18_x_2in_SlottedMachineScrew_drawing.svg" width="420" alt="5/16-18 Slotted Screw Blueprint"></a> |
+
+| **#12** · `M10 × 1.5 × 49.5 mm` Cap Screw ([3D Model](./models/M10x1.5_x_49.5_CapScrew_model.stl)) | **#13** · `#12 × 3"` Wood Screw ([3D Model](./models/No12_x_3in_PhillipsWoodScrew_model.stl)) |
+| :---: | :---: |
+| <a href="https://githubusercontent.com"><img src="./drawings/M10x1.5_x_49.5_CapScrew_drawing.svg" width="420" alt="M10x1.5 Cap Screw Blueprint"></a> | <a href="https://githubusercontent.com"><img src="./drawings/No12_x_3in_PhillipsWoodScrew_drawing.svg" width="420" alt="No. 12 Wood Screw Blueprint"></a> |
+
+
+
+
