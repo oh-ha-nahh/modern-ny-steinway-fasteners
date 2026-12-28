@@ -1,1 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, maximum-scale=2">
+    <link rel="stylesheet" type="text/css" media="screen" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    <title>{{ page.title | default: site.title }}</title>
+    <style>
+      html, body {
+        background-color: #0d1117 !important;
+        color: #c9d1d9 !important;
+        margin: 0;
+        padding: 0;
+      }
+      .top-nav {
+        background: #161b22;
+        border-bottom: 1px solid #30363d;
+        padding: 10px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+      .top-nav-brand {
+        color: #e6edf3;
+        font-weight: 600;
+        font-size: 14px;
+        text-decoration: none;
+        letter-spacing: 0.3px;
+      }
+      .top-nav-brand:hover {
+        color: #58a6ff;
+        text-decoration: none;
+      }
+      .nav-dropdown {
+        position: relative;
+        display: inline-block;
+      }
+      .nav-dropbtn {
+        background: #21262d;
+        color: #e6edf3;
+        border: 1px solid #363b42;
+        border-radius: 6px;
+        padding: 6px 12px;
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .nav-dropbtn:hover {
+        background: #30363d;
+        border-color: #8b949e;
+      }
+      .nav-dropdown-content {
+        display: none;
+        position: absolute;
+        right: 0;
+        top: 100%;
+        margin-top: 6px;
+        background: #161b22;
+        border: 1px solid #30363d;
+        border-radius: 8px;
+        min-width: 230px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+        z-index: 1001;
+        overflow: hidden;
+      }
+      .nav-dropdown.open .nav-dropdown-content {
+        display: block;
+      }
+      .nav-dropdown-content a {
+        color: #c9d1d9;
+        padding: 10px 14px;
+        text-decoration: none;
+        display: block;
+        font-size: 13px;
+        border-bottom: 1px solid #21262d;
+      }
+      .nav-dropdown-content a:last-child {
+        border-bottom: none;
+      }
+      .nav-dropdown-content a:hover {
+        background: #21262d;
+        color: #58a6ff;
+      }
+      .nav-section-label {
+        padding: 6px 14px;
+        font-size: 11px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        color: #8b949e;
+        background: #0d1117;
+        border-bottom: 1px solid #21262d;
+      }
+      #header_wrap {
+        display: none !important;
+      }
+      #main_content_wrap {
+        background: #0d1117 !important;
+        border-top: none !important;
+      }
+      #main_content {
+        max-width: 980px;
+        padding-top: 24px;
+        color: #c9d1d9 !important;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        color: #f0f6fc !important;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        background: #161b22 !important;
+      }
+      th {
+        background: #21262d !important;
+        color: #f0f6fc !important;
+        border: 1px solid #30363d !important;
+      }
+      td {
+        background: #161b22 !important;
+        border: 1px solid #30363d !important;
+        color: #c9d1d9 !important;
+      }
+      code, pre {
+        background: #161b22 !important;
+        color: #e6edf3 !important;
+        border: 1px solid #30363d !important;
+      }
+      blockquote {
+        border-left: 3px solid #30363d !important;
+        color: #8b949e !important;
+      }
+      a {
+        color: #58a6ff !important;
+      }
+      #footer_wrap {
+        background: #161b22 !important;
+        border-top: 1px solid #30363d !important;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="top-nav">
+      <a class="top-nav-brand" href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/">
+        🎹 oh-ha-nahh · RPT Bench Notes
+      </a>
+      <div class="nav-dropdown" id="navMenu">
+        <button class="nav-dropbtn" onclick="document.getElementById('navMenu').classList.toggle('open')">
+          ☰ Menu ▾
+        </button>
+        <div class="nav-dropdown-content">
+          <div class="nav-section-label">Navigation</div>
+          <a href="https://oh-ha-nahh.github.io/">🏠 Main Profile Page</a>
+          <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/">🔩 NY Steinway Fastener Guide</a>
+          <a href="https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners/discussions">💬 Hardware Sightings (Discussions)</a>
+          <div class="nav-section-label">GitHub</div>
+          <a href="https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners">📁 Fastener CAD & Source Files</a>
+        </div>
+      </div>
+    </nav>
 
+    <div id="main_content_wrap" class="outer">
+      <section id="main_content" class="inner">
+        {{ content }}
+      </section>
+    </div>
+
+    <div id="footer_wrap" class="outer">
+      <footer class="inner">
+        <p class="copyright">Maintained by <a href="https://oh-ha-nahh.github.io/">oh-ha-nahh (RPT)</a></p>
+      </footer>
+    </div>
+
+    <script>
+      document.addEventListener('click', function(e) {
+        const menu = document.getElementById('navMenu');
+        if (menu && !menu.contains(e.target)) {
+          menu.classList.remove('open');
+        }
+      });
+    </script>
+  </body>
+</html>
