@@ -79,7 +79,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 *Click any blueprint thumbnail below to view full-size, click **3D Model** to inspect the threaded `.stl` mesh, or click **↑ Chart** to jump back to that row.*
 
-| <a id="cad-6"></a>**#6** · `#8-32 × 0.421"` ([3D Model](./models/8-32_x_0.421_Screw_model.stl) · [↑ Chart](#ref-6)) | <a id="cad-7"></a>**#7** · `M5 × 0.8 × 9.75 mm` ([3D Model](www.3dviewer.net/#model=/models/M5x0.8_x_9.75_Screw_model.stl) · [↑ Chart](#ref-7)) |
+| <a id="cad-6"></a>**#6** · `#8-32 × 0.421"` ([3D Model](./models/8-32_x_0.421_Screw_model.stl) · [↑ Chart](#ref-6)) | <a id="cad-7"></a>**#7** · `M5 × 0.8 × 9.75 mm` ([3D Model](./models/M5x0.8_x_9.75_Screw_model.stl) · [↑ Chart](#ref-7)) |
 | :---: | :---: |
 | <a href="./drawings/8-32_x_0.421_Screw_drawing.svg"><img src="./drawings/8-32_x_0.421_Screw_drawing.svg" width="420" alt="#8-32 Blueprint"></a> | <a href="./drawings/M5x0.8_x_9.75_Screw_drawing.svg"><img src="./drawings/M5x0.8_x_9.75_Screw_drawing.svg" width="420" alt="M5x0.8 Blueprint"></a> |
 
