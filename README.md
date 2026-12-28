@@ -99,25 +99,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 ## 🛠 Additional Tools Needed for Modern NY Steinway Grands
 
-*Click any `[#ref]` link below to jump back to that fastener's photo and specs.*
 
-### Phase 1 (8mm Hex Leg/Lyre Bolts + Action-Mounted Sostenuto)
-- **Metric `8mm` hex key** ([#12](#ref-12)) — [McMaster 7389A27](https://mcmaster.com) with a 1/4" hex bit driver if torque is enough to tighten/loosen them reasonably; otherwise get [McMaster 6958A17](https://mcmaster.com)
-
-### Phase 2 (8mm Hex Leg/Lyre Bolts + Case-Mounted Sostenuto)
-- **Pozidriv `PZ2` screwdriver** ([#1](#ref-1)–[#5](#ref-1)) — [Wera 05009317001](https://amazon.com)
-- **Imperial (SAE) `9/64"` hex bit** ([#6](#ref-6)) — [McMaster 8526A65](https://mcmaster.com)
-- **Metric `4mm` hex bit** ([#7](#ref-7)) — [McMaster 7389A24](https://mcmaster.com)
-- **Metric `3mm` long-reach hex screwdriver** ([#10](#ref-10)) — [Wera 05023110001](https://amazon.com)
-- **Metric `8mm` hex bit** ([#12](#ref-12)) — See **Phase 1**
-- **Open-end `3/8"` wrenches** — standard (x1) + thin-walled (x1) ([#8](#ref-8)) — [Capri thin 3/8x7/16](https://amazon.com) + adjustable wrench
-- **Open-end `7/16"` wrenches** — standard (x2) ([#9](#ref-9)) — *tool combination above covers this as well*
-- **Slotted screwdriver** ([#11](#ref-11))
-- **Phillips `PH3` bit/screwdriver** ([#13](#ref-13))
-
----
-
-## 🗓️ Weekly Bench Notes & Updates
 
 
 ### Phase 1 (8mm Hex Leg/Lyre Bolts + Action-Mounted Sostenuto)
@@ -131,6 +113,5 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 - **Metric `8mm` hex bit** ([#12](#ref-12)) — See **Phase 1**
 - **Open-end `3/8"` wrenches** — standard (x1) + thin-walled (x1) ([#8](#ref-8)) — [Amazon search `Capri thin wrench 3/8 x 7/16`](https://www.amazon.com/s?k=Capri+thin+wrench+3%2F8+x+7%2F16) + adjustable wrench
 - **Open-end `7/16"` wrenches** — standard (x2) ([#9](#ref-9)) — *tool combination above covers this as well*
-- **Slotted screwdriver** ([#11](#ref-11))
 - **Phillips `PH3` bit/screwdriver** ([#13](#ref-13))
 
