@@ -17,7 +17,7 @@
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
         line-height: 1.6;
       }
-      a[id], [id^="ref-"], [id^="cad-"] {
+      a[id], [id^="ref-"], [id^="cad-"], th[id], td[id] {
         scroll-margin-top: 64px;
       }
       .top-nav {
@@ -224,6 +224,21 @@
         if (menu && !menu.contains(e.target)) {
           menu.classList.remove('open');
         }
+      });
+
+      document.addEventListener('DOMContentLoaded', function() {
+        const headers = document.querySelectorAll('#main_content th');
+        headers.forEach(function(th) {
+          const text = th.textContent.trim();
+          const cadMatch = text.match(/^#(\d+)\s*·/);
+          if (cadMatch && !document.getElementById('cad-' + cadMatch[1])) {
+            th.id = 'cad-' + cadMatch[1];
+          }
+          const refMatch = text.match(/^#(\d+)\b/);
+          if (refMatch && !cadMatch && !document.getElementById('ref-' + refMatch[1])) {
+            th.id = 'ref-' + refMatch[1];
+          }
+        });
       });
     </script>
   </body>
