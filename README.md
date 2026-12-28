@@ -58,7 +58,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| <a id="ref-10"></a>**#10** | [Keyblock adjustment (Bass / Treble)](./images/Ref10.png) | [`M6 × 1.0 × 15.2 mm` Cone Set Screw (Metric)](#cad-10) | **3mm Metric** long-reach hex driver | Headless ISO 4027 cone-point socket set screw |
+| <a id="ref-10"></a>**#10** | [Keyblock adjustment (Bass / Treble)](./images/Ref10.png) | [`M6 × 1.0 × 15.2 mm` Cone Set Screw (Metric)](#cad-10) | **3mm Metric** long-reach hex driver | Headless ISO 4027 cone-point socket set screw(~60 mm recess + ~10 mm keyslip screw protrusion = ≥70 mm shank ideal) |
 | <a id="ref-11"></a>**#11** | Keyblock mounting bolts | [`5/16-18 × 2.00"` Slotted Machine Screw + Washer (SAE)](#cad-11) | **Slotted** screwdriver | Domed slotted fillister head with oversized flat washer |
 
 ### Legs and Lyre
