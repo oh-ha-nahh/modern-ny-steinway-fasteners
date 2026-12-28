@@ -120,13 +120,30 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 ## 🗓️ Weekly Bench Notes & Updates
 
 
+## 🛠 Additional Tools Needed for Modern NY Steinway Grands
+
+*Click any `[#ref]` link below to jump back to that fastener's photo and specs.*
+
+### ⚡ Quick Cart Order (McMaster-Carr)
+Copy and paste these part numbers into McMaster-Carr's **Order** pad (top navigation bar) to add all specialty bits and drivers to your cart at once:
+```text
+7389A27
+9708N116
+8526A65
+7389A24
+```
+*(Optional: Add `6958A17` if you prefer an L-key for the 8mm leg/lyre bolts, or browse McMaster's [3mm Hex Drivers](https://www.mcmaster.com/products/hex-drivers/drive-size~3-mm/) and [Thin Wrenches](https://www.mcmaster.com/products/thin-wrenches/) for the remaining items.)*
+
+### Phase 1 (8mm Hex Leg/Lyre Bolts + Action-Mounted Sostenuto)
+- **Metric `8mm` hex key** ([#12](#ref-12)) — [McMaster 7389A27](https://mcmaster.com) with a 1/4" hex bit driver if torque is enough to tighten/loosen them reasonably; otherwise get [McMaster 6958A17](https://mcmaster.com)
+
 ### Phase 2 (8mm Hex Leg/Lyre Bolts + Case-Mounted Sostenuto)
-- **Pozidriv `PZ2` screwdriver** ([#1](#ref-1)–[#5](#ref-5)) — [Wera 05009317001](https://amazon.com)
+- **Pozidriv `PZ2` screwdriver (8" / 200mm shank)** ([#1](#ref-1)–[#5](#ref-5)) — [McMaster 9708N116](https://www.mcmaster.com/product/9708N116/) *(Wera Kraftform Plus `PZ2`)* or [Amazon search `Wera 05009317001`](https://amazon.com)
 - **Imperial (SAE) `9/64"` hex bit** ([#6](#ref-6)) — [McMaster 8526A65](https://mcmaster.com)
 - **Metric `4mm` hex bit** ([#7](#ref-7)) — [McMaster 7389A24](https://mcmaster.com)
-- **Metric `3mm` long-reach hex screwdriver** ([#10](#ref-10)) — [Wera 05023110001](https://amazon.com)
+- **Metric `3mm` long-reach hex screwdriver** ([#10](#ref-10)) — [McMaster 3mm Hex Drivers](https://www.mcmaster.com/products/hex-drivers/drive-size~3-mm/) or [Amazon search `Wera 05023110001`](https://amazon.com)
 - **Metric `8mm` hex bit** ([#12](#ref-12)) — See **Phase 1**
-- **Open-end `3/8"` wrenches** — standard (x1) + thin-walled (x1) ([#8](#ref-8)) — [Capri thin 3/8x7/16](https://amazon.com) + adjustable wrench
+- **Open-end `3/8"` wrenches** — standard (x1) + thin-walled (x1) ([#8](#ref-8)) — [McMaster Thin Wrenches](https://www.mcmaster.com/products/thin-wrenches/) or [Amazon search `Capri thin 3/8 x 7/16`](https://amazon.com) + adjustable wrench
 - **Open-end `7/16"` wrenches** — standard (x2) ([#9](#ref-9)) — *tool combination above covers this as well*
 - **Slotted screwdriver** ([#11](#ref-11))
 - **Phillips `PH3` bit/screwdriver** ([#13](#ref-13))
