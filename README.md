@@ -1,6 +1,3 @@
-
-
-
 # Close Enough?: Modern NY Steinway Fasteners
 
 Screw maps, fastener specs, and bench notes for recent-production New York Steinway & Sons grand pianos by **oh-ha-nahh**—written from real bench work by someone still learning every day.
@@ -108,4 +105,3 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 ## 💬 Contribute a Screw Measurement
 
 Have a verified thread gauge reading, caliper length, or PH/PZ/Allen revision note for a recent NY Steinway grand? Drop it in the [**Discussions**](https://github.com) tab!
-
