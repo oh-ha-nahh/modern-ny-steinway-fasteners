@@ -1,3 +1,6 @@
+
+
+
 # Close Enough?: Modern NY Steinway Fasteners
 
 Screw maps, fastener specs, and bench notes for recent-production New York Steinway & Sons grand pianos by **oh-ha-nahh**—written from real bench work by someone still learning every day.
@@ -50,7 +53,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 | Ref # | Location | Spec | Tool | 2D / 3D CAD | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | <a id="ref-6"></a>[**#6**](./images/Ref6.png) | Sostenuto rail to the mounting brackets | `#8-32 × 0.421"` + Washer (SAE) | **9/64" SAE** hex bit | [2D Blueprint](./drawings/8-32_x_0.421_drawing.svg) · [3D Model](./models/8-32_x_0.421.stl) | ASME B18.3 socket cap screw with oversized flat washer |
-| <a id="ref-7"></a>[**#7**](./images/Ref7.png) | Sostenuto foot bracket adjustment bolts (into cast iron plate) | `M5 × 0.8 × 9.75 mm` + Lock Washer (Metric) | **4mm Metric** hex bit | [2D Blueprint](./drawings/M5x0.8_x_9.75_drawing.svg) · [3D Model](./models/M5x0.8_x_9.stl) | Mounting & regulation. Service manual calls for 5/32", but **4mm** is the exact metric fit (avoids rounding) |
+| <a id="ref-7"></a>[**#7**](./images/Ref7.png) | Sostenuto foot bracket adjustment bolts (underside of cast iron plate) | `M5 × 0.8 × 9.75 mm` + Lock Washer (Metric) | **4mm Metric** hex bit | [2D Blueprint](./drawings/M5x0.8_x_9.75_drawing.svg) · [3D Model](./models/M5x0.8_x_9.stl) | Mounting & regulation. Service manual calls for 5/32", but **4mm** is the exact metric fit (avoids rounding) |
 | <a id="ref-8"></a>[**#8**](./images/Ref8.9.png) | Upper linkage locknut & turnbuckle | `#10-24 UNC` Hex Nut (SAE) | **3/8" SAE** open-end (std + thin) | [2D Blueprint](./drawings/10-24_UNC_HexNut_drawing.svg) · [3D Model](./models/10-24_UNC_HexNut.stl) | Up/down adjustment flats (*Ref #8 pic points to adjustment nut; upper thin nut is locknut*) |
 | <a id="ref-9"></a>[**#9**](./images/Ref8.9.png) | Lower linkage locknut & lift rod | `1/4-28 UNF` Hex Nut (SAE) | **7/16" SAE** open-end (x2) | [2D Blueprint](./drawings/1-4-28_UNF_HexNut_drawing.svg) · [3D Model](./models/1-4-28_UNF_HexNut.stl) | Rotational adjustment flats (*upper nut is locknut*) |
 
@@ -58,14 +61,14 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 | Ref # | Location | Spec | Tool | 2D / 3D CAD | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| <a id="ref-10"></a>[**#10**](./images/Ref10.png) | Keyblock Adjustment (Bass / Treble) | `M6 × 1.0 × 15.2 mm` Cone Set Screw (Metric) | **3mm Metric** long-reach hex driver | [2D Blueprint](./drawings/M6x1.0_x_15.2_drawing.svg) · [3D Model](./models/M6x1.0_x_15.2.stl) | Headless ISO 4027 cone-point socket set screw |
-| <a id="ref-11"></a>**#11** | Keyblock mounting bolts | `5/16-18 × 2.00"` + Washer (SAE) | **Slotted** screwdriver | [2D Blueprint](./drawings/5-16-18_x_2in_drawing.svg) · [3D Model](./models/5-16-18_x_50.8mm.stl) | Domed slotted fillister screw with oversized flat washer |
+| <a id="ref-10"></a>[**#10**](./images/Ref10.png) | Keyblock adjustment (Bass / Treble) | `M6 × 1.0 × 15.2 mm` Cone Set Screw (Metric) | **3mm Metric** long-reach hex driver | [2D Blueprint](./drawings/M6x1.0_x_15.2_drawing.svg) · [3D Model](./models/M6x1.0_x_15.2.stl) | Headless ISO 4027 cone-point socket set screw |
+| <a id="ref-11"></a>**#11** | Keyblock mounting bolts | `5/16-18 × 2.00"` Slotted Machine Screw + Washer (SAE) | **Slotted** screwdriver | [2D Blueprint](./drawings/5-16-18_x_2in_drawing.svg) · [3D Model](./models/5-16-18_x_50.8mm.stl) | Domed slotted fillister head with oversized flat washer |
 
 ### Legs and Lyre
 
 | Ref # | Location | Spec | Tool | 2D / 3D CAD | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| <a id="ref-12"></a>**#12** | Legs and Lyre bolt | `M10 × 1.5 × 49.5 mm` Custom Cap Screw (Metric) | **8mm Metric** hex key | [2D Blueprint](./drawings/M10x1.5_x_49.5_drawing.svg) · [3D Model](./models/M10x1.5_x_49.5.stl) | Service manual lists either 5/16" or 8mm, but **8mm** is the exact metric fit (avoids rounding). **Grade 12.9 Black Oxide** bolt with 7.5 mm bell-tapered tip |
+| <a id="ref-12"></a>**#12** | Legs and Lyre bolts | `M10 × 1.5 × 49.5 mm` Custom Cap Screw (Metric) | **8mm Metric** hex key | [2D Blueprint](./drawings/M10x1.5_x_49.5_drawing.svg) · [3D Model](./models/M10x1.5_x_49.5.stl) | Service manual lists either 5/16" or 8mm, but **8mm** is the exact metric fit (avoids rounding). **Grade 12.9 Black Oxide** bolt with 7.5 mm bell-tapered tip |
 
 ### Underlever & Action Hardware *(Unconfirmed Transition)*
 
@@ -90,6 +93,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 - **Metric `8mm` hex bit** ([#12](#ref-12)) — See **Phase 1**
 - **Open-end `3/8"` wrenches** — standard (x1) + thin-walled (x1) ([#8](#ref-8)) — [Capri thin 3/8x7/16](https://amazon.com) + adjustable wrench
 - **Open-end `7/16"` wrenches** — standard (x2) ([#9](#ref-9)) — *tool combination above covers this as well*
+- **Slotted screwdriver** ([#11](#ref-11))
 - **Phillips `PH3` bit/screwdriver** ([#13](#ref-13))
 
 ---
@@ -97,10 +101,11 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 ## 🗓️ Weekly Bench Notes & Updates
 
 - **2026-12-18:** Initialized `modern-ny-steinway-fasteners` fastener archive for recent-production New York Steinway & Sons grand pianos.
-- **2026-12-28:** Added dimensioned 2D `.svg` engineering blueprints (`./drawings/`) and threaded 3D `.stl` CAD models (`./models/`) for `#6`–`#13`, added Keyblock mounting screw (`#11`), and reordered the guide so the Fastener & Screw Chart precedes the Additional Tools list.
+- **2026-12-28:** Added dimensioned 2D `.svg` engineering blueprints (`./drawings/`) and threaded 3D `.stl` CAD models (`./models/`) for `#6`–`#13`, added Keyblock mounting bolts (`#11`), and reordered the guide so the Fastener & Screw Chart precedes the Additional Tools list.
 
 ---
 
 ## 💬 Contribute a Screw Measurement
 
 Have a verified thread gauge reading, caliper length, or PH/PZ/Allen revision note for a recent NY Steinway grand? Drop it in the [**Discussions**](https://github.com) tab!
+
