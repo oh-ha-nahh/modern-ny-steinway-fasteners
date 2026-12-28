@@ -3,66 +3,99 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>3D Fastener Viewer — Modern NY Steinway Fasteners</title>
+  <title>3D Fastener Viewer · Modern NY Steinway</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background: #121417;
-      color: #f1f5f9;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0d1117;
+      color: #c9d1d9;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       overflow: hidden;
       height: 100vh;
       display: flex;
       flex-direction: column;
     }
-    header {
-      padding: 12px 18px;
-      background: #1a1d23;
-      border-bottom: 1px solid #2d333b;
+    .top-nav {
+      background: #161b22;
+      border-bottom: 1px solid #30363d;
+      padding: 8px 16px;
       display: flex;
+      align-items: center;
       justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
       gap: 10px;
-      z-index: 10;
-    }
-    .title-group h1 {
-      font-size: 16px;
-      font-weight: 600;
-      color: #ffffff;
-    }
-    .title-group p {
-      font-size: 12px;
-      color: #94a3b8;
-      margin-top: 2px;
-    }
-    .controls {
-      display: flex;
-      gap: 8px;
       flex-wrap: wrap;
-      align-items: center;
+      z-index: 100;
     }
-    select, button, a.btn, label.btn {
-      background: #2b313a;
-      color: #f8fafc;
-      border: 1px solid #444c56;
-      padding: 7px 12px;
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .top-nav-brand {
+      color: #e6edf3;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .top-nav-brand:hover { color: #58a6ff; }
+    select, button, .btn-link {
+      background: #21262d;
+      color: #e6edf3;
+      border: 1px solid #363b42;
       border-radius: 6px;
-      font-size: 13px;
+      padding: 5px 10px;
+      font-size: 12px;
       cursor: pointer;
       text-decoration: none;
-      transition: background 0.15s;
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      gap: 5px;
     }
-    select:hover, button:hover, a.btn:hover, label.btn:hover { background: #373e47; }
+    select:hover, button:hover, .btn-link:hover {
+      background: #30363d;
+      border-color: #8b949e;
+    }
     button.active {
-      background: #2563eb;
-      border-color: #3b82f6;
+      background: #1f6feb;
+      border-color: #388bfd;
       color: #ffffff;
     }
-    #file-input { display: none; }
+    .nav-dropdown { position: relative; display: inline-block; }
+    .nav-dropdown-content {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: 100%;
+      margin-top: 6px;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      min-width: 240px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+      z-index: 200;
+      overflow: hidden;
+    }
+    .nav-dropdown.open .nav-dropdown-content { display: block; }
+    .nav-dropdown-content a {
+      color: #c9d1d9;
+      padding: 10px 14px;
+      text-decoration: none;
+      display: block;
+      font-size: 13px;
+      border-bottom: 1px solid #21262d;
+    }
+    .nav-dropdown-content a:last-child { border-bottom: none; }
+    .nav-dropdown-content a:hover { background: #21262d; color: #58a6ff; }
+    .nav-section-label {
+      padding: 6px 14px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #8b949e;
+      background: #0d1117;
+      border-bottom: 1px solid #21262d;
+    }
     #canvas-container {
       flex: 1;
       position: relative;
@@ -74,254 +107,270 @@
       top: 50%;
       left: 50%;
       transform: translate(-50%, -50%);
-      background: rgba(26, 29, 35, 0.94);
-      padding: 18px 24px;
-      border-radius: 10px;
+      background: rgba(22, 27, 34, 0.92);
       border: 1px solid #30363d;
-      font-size: 14px;
-      color: #e2e8f0;
+      padding: 14px 20px;
+      border-radius: 8px;
+      font-size: 13px;
       text-align: center;
-      max-width: 90%;
-      line-height: 1.5;
-    }
-    #status code {
-      background: #0d1117;
-      padding: 2px 6px;
-      border-radius: 4px;
-      font-size: 12px;
-      color: #79c0ff;
+      pointer-events: none;
     }
     .hint {
       position: absolute;
-      bottom: 14px;
+      bottom: 12px;
       left: 50%;
       transform: translateX(-50%);
-      background: rgba(18, 20, 23, 0.8);
-      padding: 6px 14px;
+      background: rgba(22, 27, 34, 0.8);
+      border: 1px solid #30363d;
+      padding: 5px 12px;
       border-radius: 20px;
-      font-size: 12px;
-      color: #94a3b8;
+      font-size: 11px;
+      color: #8b949e;
       pointer-events: none;
       white-space: nowrap;
     }
   </style>
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="nav-left">
+      <a class="top-nav-brand" href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/">← Fastener Guide</a>
+      <select id="partSelect" title="Select Fastener">
+        <option value="models/8-32_x_0.421_Screw_model.stl">#6 · #8-32 × 0.421" Socket Cap + Washer</option>
+        <option value="models/M5x0.8_x_9.75_Screw_model.stl">#7 · M5 × 0.8 × 9.75 mm Socket Cap</option>
+        <option value="models/10-24_UNC_HexNut_model.stl">#8 · #10-24 UNC Hex Nut</option>
+        <option value="models/1-4-28_UNF_HexNut_model.stl">#9 · 1/4-28 UNF Hex Nut</option>
+        <option value="models/M6x1.0_x_15.2_ConePointSetScrew_model.stl">#10 · M6 × 1.0 × 15.2 mm Cone Set Screw</option>
+        <option value="models/5-16-18_x_2in_SlottedMachineScrew_model.stl">#11 · 5/16-18 × 2.00" Slotted Screw</option>
+        <option value="models/M10x1.5_x_49.5_CapScrew_model.stl">#12 · M10 × 1.5 × 49.5 mm Leg/Lyre Bolt</option>
+        <option value="models/No12_x_3in_PhillipsWoodScrew_model.stl">#13 · #12 × 3" Flat Head Wood Screw</option>
+      </select>
+      <button id="spinBtn" class="active">⏸ Pause Spin</button>
+      <button id="resetBtn">⟲ Reset View</button>
+      <button id="wireBtn">Wireframe</button>
+      <a id="downloadBtn" class="btn-link" href="#" download>⬇ .STL</a>
+      <button id="openLocalBtn">📂 Local .STL</button>
+      <input type="file" id="fileInput" accept=".stl" style="display:none" />
+    </div>
+
+    <div class="nav-dropdown" id="navMenu">
+      <button onclick="document.getElementById('navMenu').classList.toggle('open')">☰ Menu ▾</button>
+      <div class="nav-dropdown-content">
+        <div class="nav-section-label">Navigation</div>
+        <a href="https://oh-ha-nahh.github.io/oh-ha-nahh/">🏠 Main Profile Page</a>
+        <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/">🔩 NY Steinway Fastener Guide</a>
+        <a href="https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners/discussions">💬 Hardware Sightings (Discussions)</a>
+        <div class="nav-section-label">GitHub</div>
+        <a href="https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners">📁 Fastener CAD & Source Files</a>
+      </div>
+    </div>
+  </nav>
+
+  <div id="canvas-container">
+    <div id="status">Loading 3D model...</div>
+    <div class="hint">Drag to rotate · Scroll to zoom · Drop any .STL file to preview</div>
+  </div>
+
   <script type="importmap">
     {
       "imports": {
-        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
-        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
       }
     }
   </script>
-</head>
-<body>
-  <header>
-    <div class="title-group">
-      <h1 id="part-title">Fastener 3D Turntable</h1>
-      <p>Modern NY Steinway Fasteners · Auto-Tumbling 360° Preview</p>
-    </div>
-    <div class="controls">
-      <select id="part-select" title="Switch Fastener">
-        <option value="models/8-32_x_0.421_Screw_model.stl">#6 · #8-32 × 0.421" Screw</option>
-        <option value="models/M5x0.8_x_9.75_Screw_model.stl">#7 · M5 × 0.8 × 9.75 mm Screw</option>
-        <option value="models/10-24_UNC_HexNut_model.stl">#8 · #10-24 UNC Hex Nut</option>
-        <option value="models/1-4-28_UNF_HexNut_model.stl">#9 · 1/4-28 UNF Hex Nut</option>
-        <option value="models/M6x1.0_x_15.2_ConePointSetScrew_model.stl">#10 · M6 × 1.0 × 15.2 mm Set Screw</option>
-        <option value="models/5-16-18_x_2in_SlottedMachineScrew_model.stl">#11 · 5/16-18 × 2.00" Slotted</option>
-        <option value="models/M10x1.5_x_49.5_CapScrew_model.stl" selected>#12 · M10 × 1.5 × 49.5 mm Cap Screw</option>
-        <option value="models/No12_x_3in_PhillipsWoodScrew_model.stl">#13 · #12 × 3" Wood Screw</option>
-      </select>
-      <label class="btn" for="file-input" title="Open a local .stl file from your computer">📂 Open Local .STL</label>
-      <input type="file" id="file-input" accept=".stl" />
-      <button id="btn-rotate" class="active">⏸ Pause Spin</button>
-      <button id="btn-wireframe">Wireframe</button>
-      <button id="btn-reset">⟲ Reset View</button>
-      <a id="btn-download" class="btn" href="#" download>⬇ Download .STL</a>
-    </div>
-  </header>
-
-  <div id="canvas-container">
-    <div id="status">Loading 3D mesh...</div>
-    <div class="hint">Auto-tumbling · Drag to inspect · Scroll to zoom · Or drop any .stl file</div>
-  </div>
 
   <script type="module">
     import * as THREE from 'three';
     import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
     import { STLLoader } from 'three/addons/loaders/STLLoader.js';
 
-    const GITHUB_RAW_BASE = "https://raw.githubusercontent.com/oh-ha-nahh/modern-ny-steinway-fasteners/main/";
-    const params = new URLSearchParams(window.location.search);
-    const initialModel = params.get('model') || 'models/M10x1.5_x_49.5_CapScrew_model.stl';
-
-    const selectEl = document.getElementById('part-select');
-    const titleEl = document.getElementById('part-title');
-    const downloadEl = document.getElementById('btn-download');
-    const statusEl = document.getElementById('status');
     const container = document.getElementById('canvas-container');
-    const fileInput = document.getElementById('file-input');
-
-    if ([...selectEl.options].some(o => o.value === initialModel)) {
-      selectEl.value = initialModel;
-    }
+    const statusEl = document.getElementById('status');
+    const partSelect = document.getElementById('partSelect');
+    const spinBtn = document.getElementById('spinBtn');
+    const resetBtn = document.getElementById('resetBtn');
+    const wireBtn = document.getElementById('wireBtn');
+    const downloadBtn = document.getElementById('downloadBtn');
+    const openLocalBtn = document.getElementById('openLocalBtn');
+    const fileInput = document.getElementById('fileInput');
 
     const scene = new THREE.Scene();
-    scene.background = new THREE.Color(0x121417);
+    scene.background = new THREE.Color(0x0d1117);
 
     const camera = new THREE.PerspectiveCamera(40, container.clientWidth / container.clientHeight, 0.1, 1000);
     const renderer = new THREE.WebGLRenderer({ antialias: true });
     renderer.setSize(container.clientWidth, container.clientHeight);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.15;
     container.appendChild(renderer.domElement);
-
-    scene.add(new THREE.AmbientLight(0xffffff, 0.6));
-    const keyLight = new THREE.DirectionalLight(0xffffff, 1.3);
-    keyLight.position.set(5, 10, 7);
-    scene.add(keyLight);
-
-    const fillLight = new THREE.DirectionalLight(0xffffff, 0.55);
-    fillLight.position.set(-5, -8, 4);
-    scene.add(fillLight);
-
-    const rimLight = new THREE.DirectionalLight(0x93c5fd, 0.7);
-    rimLight.position.set(-6, 4, -6);
-    scene.add(rimLight);
 
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.enableDamping = true;
     controls.dampingFactor = 0.06;
     controls.enablePan = false;
-    controls.autoRotate = false;
 
-    let isSpinning = true;
-    let isUserInteracting = false;
+    // Studio Lighting
+    scene.add(new THREE.AmbientLight(0xffffff, 0.65));
+    const keyLight = new THREE.DirectionalLight(0xffffff, 1.8);
+    keyLight.position.set(5, 8, 7);
+    scene.add(keyLight);
+
+    const fillLight = new THREE.DirectionalLight(0x88b4ff, 0.9);
+    fillLight.position.set(-6, -3, 5);
+    scene.add(fillLight);
+
+    const rimLight = new THREE.DirectionalLight(0xffffff, 1.1);
+    rimLight.position.set(0, 5, -8);
+    scene.add(rimLight);
+
+    const pivot = new THREE.Group();
+    scene.add(pivot);
+
     let currentMesh = null;
-    let currentMaterial = null;
-    let initialCamPos = new THREE.Vector3();
-    let clock = new THREE.Clock();
-    const loader = new STLLoader();
+    let autoSpin = true;
+    let isDragging = false;
+    let wireframe = false;
+    let defaultCamDist = 35;
 
-    controls.addEventListener('start', () => { isUserInteracting = true; });
-    controls.addEventListener('end', () => { isUserInteracting = false; });
+    controls.addEventListener('start', () => { isDragging = true; });
+    controls.addEventListener('end', () => { isDragging = false; });
 
-    function renderGeometry(geometry) {
+    const material = new THREE.MeshStandardMaterial({
+      color: 0xb8c0c8,
+      metalness: 0.72,
+      roughness: 0.28,
+      wireframe: false
+    });
+
+    function clearModel() {
       if (currentMesh) {
-        scene.remove(currentMesh);
+        pivot.remove(currentMesh);
         currentMesh.geometry.dispose();
-        currentMaterial.dispose();
+        currentMesh = null;
       }
+    }
 
+    function displayGeometry(geometry) {
+      clearModel();
       geometry.computeVertexNormals();
-      geometry.center();
-
       geometry.computeBoundingBox();
+
+      const box = geometry.boundingBox;
+      const center = new THREE.Vector3();
+      box.getCenter(center);
+      geometry.translate(-center.x, -center.y, -center.z);
+
       const size = new THREE.Vector3();
-      geometry.boundingBox.getSize(size);
-      if (size.x > size.y && size.x >= size.z) {
-        geometry.rotateZ(Math.PI / 2);
-      } else if (size.z > size.y && size.z > size.x) {
-        geometry.rotateX(Math.PI / 2);
+      box.getSize(size);
+      const maxDim = Math.max(size.x, size.y, size.z);
+      const scale = 20 / maxDim;
+
+      const mesh = new THREE.Mesh(geometry, material);
+      mesh.scale.setScalar(scale);
+
+      // Stand vertical if longest axis is Z
+      if (size.z >= size.x && size.z >= size.y) {
+        mesh.rotation.x = -Math.PI / 2;
       }
 
-      geometry.computeBoundingBox();
-      geometry.boundingBox.getSize(size);
-      const maxDim = Math.max(size.x, size.y, size.z);
+      pivot.rotation.set(0.25, 0, 0.15);
+      pivot.add(mesh);
+      currentMesh = mesh;
 
-      currentMaterial = new THREE.MeshStandardMaterial({
-        color: 0xcbd5e1,
-        metalness: 0.45,
-        roughness: 0.35
-      });
-
-      currentMesh = new THREE.Mesh(geometry, currentMaterial);
-      scene.add(currentMesh);
-
-      const dist = maxDim * 2.15;
-      initialCamPos.set(0, 0, dist);
-      camera.position.copy(initialCamPos);
-      camera.near = maxDim * 0.01;
-      camera.far = maxDim * 50;
-      camera.updateProjectionMatrix();
-
-      controls.minDistance = maxDim * 0.75;
-      controls.maxDistance = maxDim * 5.0;
+      defaultCamDist = 36;
+      controls.minDistance = 12;
+      controls.maxDistance = 85;
+      camera.position.set(0, 8, defaultCamDist);
       controls.target.set(0, 0, 0);
       controls.update();
 
       statusEl.style.display = 'none';
     }
 
-    function loadSTL(modelPath) {
+    const loader = new STLLoader();
+
+    function loadModelUrl(modelPath) {
+      statusEl.textContent = 'Loading 3D model...';
       statusEl.style.display = 'block';
-      statusEl.textContent = 'Loading 3D mesh...';
+      downloadBtn.href = modelPath;
+      downloadBtn.setAttribute('download', modelPath.split('/').pop());
 
-      const selectedOption = [...selectEl.options].find(o => o.value === modelPath);
-      titleEl.textContent = selectedOption ? selectedOption.textContent : modelPath.split('/').pop();
-
-      const isLocalFile = window.location.protocol === 'file:';
-      const fetchUrl = (isLocalFile && !modelPath.startsWith('http'))
-        ? GITHUB_RAW_BASE + modelPath
-        : modelPath;
-
-      downloadEl.href = fetchUrl;
+      const isFileProto = window.location.protocol === 'file:';
+      const urlToFetch = isFileProto
+        ? `https://raw.githubusercontent.com/oh-ha-nahh/modern-ny-steinway-fasteners/main/${modelPath}`
+        : `${modelPath}?v=${Date.now()}`;
 
       loader.load(
-        fetchUrl,
-        (geometry) => renderGeometry(geometry),
+        urlToFetch,
+        (geom) => displayGeometry(geom),
         undefined,
-        (err) => {
-          statusEl.innerHTML = `
-            <strong>Could not load 3D model automatically.</strong><br>
-            <span style="color:#94a3b8; font-size:13px;">
-              Your repo may be private, on a <code>master</code> branch, or blocked by local file security.<br>
-              Click <strong>📂 Open Local .STL</strong> in the top bar (or drag &amp; drop an <code>.stl</code> file here) to preview it offline!
-            </span>
-          `;
-          console.error(err);
+        () => {
+          statusEl.innerHTML = 'Could not load 3D model.<br><small>Try dragging & dropping a local .STL file here.</small>';
         }
       );
     }
 
-    // Local file picker & drag-and-drop support
-    function handleLocalFile(file) {
-      if (!file) return;
-      titleEl.textContent = file.name.replace('_model.stl', '').replace(/_/g, ' ');
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        const geometry = loader.parse(e.target.result);
-        renderGeometry(geometry);
-      };
-      reader.readAsArrayBuffer(file);
+    // Read ?model= query parameter
+    const params = new URLSearchParams(window.location.search);
+    const initialModel = params.get('model') || 'models/8-32_x_0.421_Screw_model.stl';
+    if ([...partSelect.options].some(o => o.value === initialModel)) {
+      partSelect.value = initialModel;
     }
+    loadModelUrl(initialModel);
 
-    fileInput.addEventListener('change', (e) => handleLocalFile(e.target.files[0]));
-    container.addEventListener('dragover', (e) => e.preventDefault());
-    container.addEventListener('drop', (e) => {
-      e.preventDefault();
-      if (e.dataTransfer.files.length) handleLocalFile(e.dataTransfer.files[0]);
+    partSelect.addEventListener('change', () => {
+      const val = partSelect.value;
+      const newUrl = `${window.location.pathname}?model=${encodeURIComponent(val)}`;
+      window.history.replaceState({}, '', newUrl);
+      loadModelUrl(val);
     });
 
-    selectEl.addEventListener('change', (e) => loadSTL(e.target.value));
-
-    const btnRotate = document.getElementById('btn-rotate');
-    btnRotate.addEventListener('click', () => {
-      isSpinning = !isSpinning;
-      btnRotate.textContent = isSpinning ? '⏸ Pause Spin' : '▶ Auto-Spin';
-      btnRotate.classList.toggle('active', isSpinning);
+    spinBtn.addEventListener('click', () => {
+      autoSpin = !autoSpin;
+      spinBtn.textContent = autoSpin ? '⏸ Pause Spin' : '▶ Auto-Spin';
+      spinBtn.classList.toggle('active', autoSpin);
     });
 
-    const btnWireframe = document.getElementById('btn-wireframe');
-    btnWireframe.addEventListener('click', () => {
-      if (!currentMaterial) return;
-      currentMaterial.wireframe = !currentMaterial.wireframe;
-      btnWireframe.classList.toggle('active', currentMaterial.wireframe);
-    });
-
-    document.getElementById('btn-reset').addEventListener('click', () => {
-      if (currentMesh) currentMesh.rotation.set(0, 0, 0);
-      camera.position.copy(initialCamPos);
+    resetBtn.addEventListener('click', () => {
+      pivot.rotation.set(0.25, 0, 0.15);
+      camera.position.set(0, 8, defaultCamDist);
       controls.target.set(0, 0, 0);
       controls.update();
+    });
+
+    wireBtn.addEventListener('click', () => {
+      wireframe = !wireframe;
+      material.wireframe = wireframe;
+      wireBtn.classList.toggle('active', wireframe);
+    });
+
+    openLocalBtn.addEventListener('click', () => fileInput.click());
+    fileInput.addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => displayGeometry(loader.parse(ev.target.result));
+      reader.readAsArrayBuffer(file);
+    });
+
+    // Drag & Drop support
+    window.addEventListener('dragover', (e) => e.preventDefault());
+    window.addEventListener('drop', (e) => {
+      e.preventDefault();
+      const file = e.dataTransfer.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => displayGeometry(loader.parse(ev.target.result));
+      reader.readAsArrayBuffer(file);
+    });
+
+    document.addEventListener('click', (e) => {
+      const menu = document.getElementById('navMenu');
+      if (menu && !menu.contains(e.target)) {
+        menu.classList.remove('open');
+      }
     });
 
     window.addEventListener('resize', () => {
@@ -332,19 +381,14 @@
 
     function animate() {
       requestAnimationFrame(animate);
-      const delta = clock.getDelta();
-
-      if (currentMesh && isSpinning && !isUserInteracting) {
-        currentMesh.rotation.y += delta * 0.65;
-        currentMesh.rotation.x += delta * 0.35;
-        currentMesh.rotation.z += delta * 0.15;
+      if (autoSpin && !isDragging && currentMesh) {
+        pivot.rotation.y += 0.008;
+        pivot.rotation.x += 0.0035;
+        pivot.rotation.z += 0.002;
       }
-
       controls.update();
       renderer.render(scene, camera);
     }
-
-    loadSTL(initialModel);
     animate();
   </script>
 </body>
