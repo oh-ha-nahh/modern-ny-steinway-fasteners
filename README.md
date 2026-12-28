@@ -74,9 +74,9 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 | <a id="ref-13"></a>**#13** | Underlever mounts | `#12 × 3"` (`0.264 × 2.963"`) Flat Head Wood Screw (SAE) | **PH3** (#3 Phillips) | [2D Blueprint](./drawings/No12_x_3in_PhillipsWoodScrew_drawing.svg) · [3D Model](./models/No12_x_3in_PhillipsWoodScrew_model.stl) | Observed on case-mounted sostenuto grands; earlier action-mounted sostenuto builds still use classic slotted screws |
 
 
-<details>
-<summary>📐 <strong>Click to Expand 2D Blueprint Thumbnails (#6–#13)</strong></summary>
-<br>
+### 📐 2D / 3D Engineering Blueprints & Models (#6–#13)
+
+*Click any blueprint thumbnail below to view full-size, or click **3D Model** to inspect the threaded `.stl` mesh.*
 
 | **#6** · `#8-32 × 0.421"` ([3D Model](./models/8-32_x_0.421_Screw_model.stl)) | **#7** · `M5 × 0.8 × 9.75 mm` ([3D Model](./models/M5x0.8_x_9.75_Screw_model.stl)) |
 | :---: | :---: |
@@ -93,9 +93,6 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 | **#12** · `M10 × 1.5 × 49.5 mm` Cap Screw ([3D Model](./models/M10x1.5_x_49.5_CapScrew_model.stl)) | **#13** · `#12 × 3"` Wood Screw ([3D Model](./models/No12_x_3in_PhillipsWoodScrew_model.stl)) |
 | :---: | :---: |
 | <a href="./drawings/M10x1.5_x_49.5_CapScrew_drawing.svg"><img src="./drawings/M10x1.5_x_49.5_CapScrew_drawing.svg" width="420" alt="M10x1.5 Cap Screw Blueprint"></a> | <a href="./drawings/No12_x_3in_PhillipsWoodScrew_drawing.svg"><img src="./drawings/No12_x_3in_PhillipsWoodScrew_drawing.svg" width="420" alt="No. 12 Wood Screw Blueprint"></a> |
-
-</details>
-
 
 ---
 
