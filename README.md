@@ -31,7 +31,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 ## 🎹 Fastener & Screw Chart
 
-> **Note:** This chart maps **only the additional and changed fasteners** introduced on modern New York Steinway grands—standard legacy screws carried over unchanged from classic models are omitted. Scroll down to [**2D / 3D Engineering Blueprints & Models**](#-2d--3d-engineering-blueprints--models-613) for dimensioned drawings and interactive 3D meshes.
+> **Note:** This chart maps **only the additional and changed fasteners** introduced on modern New York Steinway grands—standard legacy screws carried over unchanged from classic models are omitted. Click any linked **Location** (`#1`–`#10`) to view the bench photo, or scroll down to [**2D / 3D Engineering Blueprints & Models**](#-2d--3d-engineering-blueprints--models-613) for dimensioned drawings and interactive 3D meshes.
 
 ### The Pozidriv (PZ) Spots
 
@@ -39,26 +39,26 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| <a id="ref-1"></a>[**#1**](./images/Ref1.png) | Action stack screws | `PZ2` | Pozidriv `PZ2` screwdriver | 200mm shank screwdriver is recommended |
-| <a id="ref-2"></a>[**#2**](./images/Ref2.3.4.png) | Key frame rest block screws | `PZ2` | `PZ2` | |
-| <a id="ref-3"></a>[**#3**](./images/Ref2.3.4.png) | Una corda return spring screws | `PZ2` | `PZ2` | |
-| <a id="ref-4"></a>[**#4**](./images/Ref2.3.4.png) | Damper tray mounting block screws | `PZ2` | `PZ2` | |
-| <a id="ref-5"></a>[**#5**](./images/Ref5.png) | Fallboard brackets to keyblock screws | `PZ2` | `PZ2` | |
+| <a id="ref-1"></a>**#1** | [Action stack screws](./images/Ref1.png) | `PZ2` | Pozidriv `PZ2` screwdriver | 200mm shank screwdriver is recommended |
+| <a id="ref-2"></a>**#2** | [Key frame rest block screws](./images/Ref2.3.4.png) | `PZ2` | `PZ2` | |
+| <a id="ref-3"></a>**#3** | [Una corda return spring screws](./images/Ref2.3.4.png) | `PZ2` | `PZ2` | |
+| <a id="ref-4"></a>**#4** | [Damper tray mounting block screws](./images/Ref2.3.4.png) | `PZ2` | `PZ2` | |
+| <a id="ref-5"></a>**#5** | [Fallboard brackets to keyblock screws](./images/Ref5.png) | `PZ2` | `PZ2` | |
 
 ### Sostenuto & Linkage Hardware
 
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| <a id="ref-6"></a>[**#6**](./images/Ref6.png) | Sostenuto rail to the mounting brackets | `#8-32 × 0.421"` + Washer (SAE) | **9/64" SAE** hex bit | ASME B18.3 socket cap screw with oversized flat washer |
-| <a id="ref-7"></a>[**#7**](./images/Ref7.png) | Sostenuto foot bracket adjustment bolts (underside of cast iron plate) | `M5 × 0.8 × 9.75 mm` + Lock Washer (Metric) | **4mm Metric** hex bit | Mounting & regulation. Service manual calls for 5/32", but **4mm** is the exact metric fit (avoids rounding) |
-| <a id="ref-8"></a>[**#8**](./images/Ref8.9.png) | Upper linkage locknut & turnbuckle | `#10-24 UNC` Hex Nut (SAE) | **3/8" SAE** open-end (std + thin) | Up/down adjustment flats (*Ref #8 pic points to adjustment nut; upper thin nut is locknut*) |
-| <a id="ref-9"></a>[**#9**](./images/Ref8.9.png) | Lower linkage locknut & lift rod | `1/4-28 UNF` Hex Nut (SAE) | **7/16" SAE** open-end (x2) | Rotational adjustment flats (*upper nut is locknut*) |
+| <a id="ref-6"></a>**#6** | [Sostenuto rail to the mounting brackets](./images/Ref6.png) | `#8-32 × 0.421"` + Washer (SAE) | **9/64" SAE** hex bit | ASME B18.3 socket cap screw with oversized flat washer |
+| <a id="ref-7"></a>**#7** | [Sostenuto foot bracket adjustment bolts (underside of cast iron plate)](./images/Ref7.png) | `M5 × 0.8 × 9.75 mm` + Lock Washer (Metric) | **4mm Metric** hex bit | Mounting & regulation. Service manual calls for 5/32", but **4mm** is the exact metric fit (avoids rounding) |
+| <a id="ref-8"></a>**#8** | [Upper linkage locknut & turnbuckle](./images/Ref8.9.png) | `#10-24 UNC` Hex Nut (SAE) | **3/8" SAE** open-end (std + thin) | Up/down adjustment flats (*Ref #8 pic points to adjustment nut; upper thin nut is locknut*) |
+| <a id="ref-9"></a>**#9** | [Lower linkage locknut & lift rod](./images/Ref8.9.png) | `1/4-28 UNF` Hex Nut (SAE) | **7/16" SAE** open-end (x2) | Rotational adjustment flats (*upper nut is locknut*) |
 
 ### Keyblock Bolts and Adjustment Screws
 
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| <a id="ref-10"></a>[**#10**](./images/Ref10.png) | Keyblock adjustment (Bass / Treble) | `M6 × 1.0 × 15.2 mm` Cone Set Screw (Metric) | **3mm Metric** long-reach hex driver | Headless ISO 4027 cone-point socket set screw |
+| <a id="ref-10"></a>**#10** | [Keyblock adjustment (Bass / Treble)](./images/Ref10.png) | `M6 × 1.0 × 15.2 mm` Cone Set Screw (Metric) | **3mm Metric** long-reach hex driver | Headless ISO 4027 cone-point socket set screw |
 | <a id="ref-11"></a>**#11** | Keyblock mounting bolts | `5/16-18 × 2.00"` Slotted Machine Screw + Washer (SAE) | **Slotted** screwdriver | Domed slotted fillister head with oversized flat washer |
 
 ### Legs and Lyre
@@ -120,4 +120,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 ## 🗓️ Weekly Bench Notes & Updates
 
 - **2026-12-18:** Initialized `modern-ny-steinway-fasteners` fastener archive for recent-production New York Steinway & Sons grand pianos.
+
+
+
 
