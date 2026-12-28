@@ -119,3 +119,16 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 ## 🗓️ Weekly Bench Notes & Updates
 
+
+### Phase 2 (8mm Hex Leg/Lyre Bolts + Case-Mounted Sostenuto)
+- **Pozidriv `PZ2` screwdriver** ([#1](#ref-1)–[#5](#ref-5)) — [Wera 05009317001](https://amazon.com)
+- **Imperial (SAE) `9/64"` hex bit** ([#6](#ref-6)) — [McMaster 8526A65](https://mcmaster.com)
+- **Metric `4mm` hex bit** ([#7](#ref-7)) — [McMaster 7389A24](https://mcmaster.com)
+- **Metric `3mm` long-reach hex screwdriver** ([#10](#ref-10)) — [Wera 05023110001](https://amazon.com)
+- **Metric `8mm` hex bit** ([#12](#ref-12)) — See **Phase 1**
+- **Open-end `3/8"` wrenches** — standard (x1) + thin-walled (x1) ([#8](#ref-8)) — [Capri thin 3/8x7/16](https://amazon.com) + adjustable wrench
+- **Open-end `7/16"` wrenches** — standard (x2) ([#9](#ref-9)) — *tool combination above covers this as well*
+- **Slotted screwdriver** ([#11](#ref-11))
+- **Phillips `PH3` bit/screwdriver** ([#13](#ref-13))
+
+
