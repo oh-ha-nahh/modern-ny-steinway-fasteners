@@ -54,7 +54,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 | <a id="ref-8"></a>[**#8**](./images/Ref8.9.png) | Upper linkage locknut & turnbuckle | `#10-24 UNC` Hex Nut (SAE) | **3/8" SAE** open-end (std + thin) | [2D Blueprint](./drawings/10-24_UNC_HexNut_drawing.svg) · [3D Model](./models/10-24_UNC_HexNut.stl) | Up/down adjustment flats (*Ref #8 pic points to adjustment nut; upper thin nut is locknut*) |
 | <a id="ref-9"></a>[**#9**](./images/Ref8.9.png) | Lower linkage locknut & lift rod | `1/4-28 UNF` Hex Nut (SAE) | **7/16" SAE** open-end (x2) | [2D Blueprint](./drawings/1-4-28_UNF_HexNut_drawing.svg) · [3D Model](./models/1-4-28_UNF_HexNut.stl) | Rotational adjustment flats (*upper nut is locknut*) |
 
-### Keyblock Screws and Adjustment Screws
+### Keyblock Bolts and Adjustment Screws
 
 | Ref # | Location | Spec | Tool | 2D / 3D CAD | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
