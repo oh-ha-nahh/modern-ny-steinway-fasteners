@@ -1,4 +1,4 @@
-## Close Enough?: Modern NY Steinway Fasteners
+# Close Enough?: Modern NY Steinway Fasteners
 
 Screw maps, fastener specs, and bench notes for recent-production New York Steinway & Sons grand pianos by **oh-ha-nahh**—written from real bench work by someone still learning every day.
 
