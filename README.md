@@ -110,16 +110,16 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
     <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/1-4-28_UNF_HexNut_model.stl"><img src="./drawings/1-4-28_UNF_HexNut_drawing.svg" width="420" alt="1/4-28 Hex Nut Blueprint - Click for 3D Model"></a></td>
   </tr>
   <tr>
-    <th width="50%" align="center"><a id="cad-10"></a><strong>#10</strong> · <code>M6 × 1.0 × 15.2 mm</code> Set Screw · <em>Click image for 3D</em> (<a href="#ref-10">↑ Chart</a>)</th>
-    <th width="50%" align="center"><a id="cad-11"></a><strong>#11</strong> · <code>5/16-18 × 2.00"</code> Slotted · <em>Click image for 3D</em> (<a href="#ref-11">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-10"></a><strong>#10</strong> · <code>M6 × 1.0 × 15.2 mm</code> Screw · <em>Click image for 3D</em><br> (<a href="#ref-10">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-11"></a><strong>#11</strong> · <code>5/16-18 × 2.00"</code> Slotted · <em>Click image for 3D</em><br> (<a href="#ref-11">↑ Chart</a>)</th>
   </tr>
   <tr>
     <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/M6x1.0_x_15.2_ConePointSetScrew_model.stl"><img src="./drawings/M6x1.0_x_15.2_ConePointSetScrew_drawing.svg" width="420" alt="M6x1.0 Set Screw Blueprint - Click for 3D Model"></a></td>
     <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/5-16-18_x_2in_SlottedMachineScrew_model.stl"><img src="./drawings/5-16-18_x_2in_SlottedMachineScrew_drawing.svg" width="420" alt="5/16-18 Slotted Screw Blueprint - Click for 3D Model"></a></td>
   </tr>
   <tr>
-    <th width="50%" align="center"><a id="cad-12"></a><strong>#12</strong> · <code>M10 × 1.5 × 49.5 mm</code> Cap Screw · <em>Click image for 3D</em> (<a href="#ref-12">↑ Chart</a>)</th>
-    <th width="50%" align="center"><a id="cad-13"></a><strong>#13</strong> · <code>#12 × 3"</code> Wood Screw · <em>Click image for 3D</em> (<a href="#ref-13">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-12"></a><strong>#12</strong> · <code>M10 × 1.5 × 49.5 mm</code> Screw · <em>Click image for 3D</em><br> (<a href="#ref-12">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-13"></a><strong>#13</strong> · <code>#12 × 3"</code> Wood Screw · <em>Click image for 3D</em><br> (<a href="#ref-13">↑ Chart</a>)</th>
   </tr>
   <tr>
     <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/M10x1.5_x_49.5_CapScrew_model.stl"><img src="./drawings/M10x1.5_x_49.5_CapScrew_drawing.svg" width="420" alt="M10x1.5 Cap Screw Blueprint - Click for 3D Model"></a></td>
