@@ -4,7 +4,7 @@ Screw maps, fastener specs, and bench notes for recent-production New York Stein
 
 > **Scope:** Covers two hardware eras:
 > - **Phase 1 (8mm hex leg/lyre bolts + action-mounted sostenuto):** Replaced wedge legs with **8mm hex leg/lyre bolts** ([#12](#ref-12)) while keeping legacy screws elsewhere.
-> - **Phase 2 (8mm hex leg/lyre bolts + case-mounted sostenuto):** Kept the **8mm leg/lyre bolts** and added up to **5 Pozidriv (`PZ2`) spots** ([#1–#5](#ref-1)) plus mixed **SAE/metric hex hardware** ([#6–#10](#ref-6)). *(Transition year unconfirmed—share sightings in [Discussions](https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners/discussions)
+> - **Phase 2 (8mm hex leg/lyre bolts + case-mounted sostenuto):** Kept the **8mm leg/lyre bolts** and added up to **5 Pozidriv (`PZ2`) spots** ([#1–#5](#ref-1)) plus mixed **SAE/metric hex hardware** ([#6–#10](#ref-6)). *(Transition year unconfirmed—share sightings in [Discussions](https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners/discussions))
 >
 > **Disclaimer:** Unofficial community technician bench documentation—not affiliated with Steinway & Sons.
 >
@@ -14,7 +14,7 @@ Screw maps, fastener specs, and bench notes for recent-production New York Stein
 
 ## 📝 Background & Bench Notes
 
-Classic New York Steinways kept toolkits simple: a few different sizes of slotted drivers for traditional flat-head screws, plus a standard Phillips for the little fallboard spring bit on the case, and that like. When Steinway began updating their hardware—starting around 2012 with the hex leg/lyre bolts and later expanding with the case-mounted sostenuto—I kept running into conflicting advice on whether to carry metric or SAE Allen keys.
+Classic New York Steinways kept toolkits simple: a few different sizes of slotted drivers for traditional flat-head screws, plus a standard Phillips for the little fallboard spring bit on the case, and the like. When Steinway began updating their hardware—starting around 2012 with the hex leg/lyre bolts and later expanding with the case-mounted sostenuto—I kept running into conflicting advice on whether to carry metric or SAE Allen keys.
 
 Around the same time, I picked up machining as a novice and started cutting threads, which naturally got me paying closer attention to major diameters, thread pitches, and drive standards. I finally broke out my trusty Mitutoyo calipers and thread gauges to measure and log the unfamiliar fasteners on recent-production pianos myself.
 
@@ -43,7 +43,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 ## 🎹 Fastener & Screw Chart
 
-> **Note:** This chart maps **only the additional and changed fasteners** introduced on modern New York Steinway grands—standard legacy screws carried over unchanged from classic models are omitted. Click any linked **Location** (`#1`–`#10`) for the bench photo, or click any linked **Spec** (`#6`–`#13`) to jump straight to its **2D Blueprint thumbnail & 3D Model** below.
+> **Note:** This chart maps **only the additional and changed fasteners** introduced on modern New York Steinway grands—standard legacy screws carried over unchanged from classic models are omitted. Click any linked **Location** (`#1`–`#10`) for the bench photo, or click any linked **Spec** (`#6`–`#13`) to jump straight to its **2D Blueprint & interactive 3D Model** below.
 
 ### The Pozidriv (PZ) Spots
 
@@ -57,7 +57,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 | <a id="ref-4"></a>**#4** | [Damper tray mounting block screws](./images/Ref2.3.4.png) | `PZ2` | `PZ2` | |
 | <a id="ref-5"></a>**#5** | [Fallboard brackets to keyblock screws](./images/Ref5.png) | `PZ2` | `PZ2` | |
 
-## Sostenuto & Linkage Hardware
+### Sostenuto & Linkage Hardware
 
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
@@ -66,14 +66,14 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 | <a id="ref-8"></a>**#8** | [Upper linkage locknut & turnbuckle](./images/Ref8.9.png) | [`#10-24 UNC` Hex Nut (SAE)](#cad-8) | **3/8" SAE** open-end (std + thin) | Up/down adjustment flats (*Ref #8 pic points to adjustment nut; upper thin nut is locknut*) |
 | <a id="ref-9"></a>**#9** | [Lower linkage locknut & lift rod](./images/Ref8.9.png) | [`1/4-28 UNF` Hex Nut (SAE)](#cad-9) | **7/16" SAE** open-end (x2) | Rotational adjustment flats (*upper nut is locknut*) |
 
-## Keyblock Bolts and Adjustment Screws
+### Keyblock Bolts and Adjustment Screws
 
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | <a id="ref-10"></a>**#10** | [Keyblock adjustment (Bass / Treble)](./images/Ref10.png) | [`M6 × 1.0 × 15.2 mm` Cone Set Screw (Metric)](#cad-10) | **3mm Metric** long-reach hex driver | Headless ISO 4027 cone-point socket set screw(~60 mm recess + ~10 mm keyslip screw protrusion = ≥70 mm shank ideal) |
 | <a id="ref-11"></a>**#11** | Keyblock mounting bolts | [`5/16-18 × 2.00"` Slotted Machine Screw + Washer (SAE)](#cad-11) | **Slotted** screwdriver | Domed slotted fillister head with oversized flat washer |
 
-## Legs and Lyre
+### Legs and Lyre
 
 | Ref # | Location | Spec | Tool | Notes |
 | :--- | :--- | :--- | :--- | :--- |
@@ -110,16 +110,16 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
     <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/1-4-28_UNF_HexNut_model.stl"><img src="./drawings/1-4-28_UNF_HexNut_drawing.svg" width="420" alt="1/4-28 Hex Nut Blueprint - Click for 3D Model"></a></td>
   </tr>
   <tr>
-    <th width="50%" align="center"><a id="cad-10"></a><strong>#10</strong> · <code>M6 × 1.0 × 15.2 mm</code> Screw · <em>Click image for 3D</em><br> (<a href="#ref-10">↑ Chart</a>)</th>
-    <th width="50%" align="center"><a id="cad-11"></a><strong>#11</strong> · <code>5/16-18 × 2.00"</code> Slotted · <em>Click image for 3D</em><br> (<a href="#ref-11">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-10"></a><strong>#10</strong> · <code>M6 × 1.0 × 15.2 mm</code> Screw · <em>Click image for 3D</em><br>(<a href="#ref-10">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-11"></a><strong>#11</strong> · <code>5/16-18 × 2.00"</code> Slotted · <em>Click image for 3D</em><br>(<a href="#ref-11">↑ Chart</a>)</th>
   </tr>
   <tr>
     <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/M6x1.0_x_15.2_ConePointSetScrew_model.stl"><img src="./drawings/M6x1.0_x_15.2_ConePointSetScrew_drawing.svg" width="420" alt="M6x1.0 Set Screw Blueprint - Click for 3D Model"></a></td>
     <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/5-16-18_x_2in_SlottedMachineScrew_model.stl"><img src="./drawings/5-16-18_x_2in_SlottedMachineScrew_drawing.svg" width="420" alt="5/16-18 Slotted Screw Blueprint - Click for 3D Model"></a></td>
   </tr>
   <tr>
-    <th width="50%" align="center"><a id="cad-12"></a><strong>#12</strong> · <code>M10 × 1.5 × 49.5 mm</code> Screw · <em>Click image for 3D</em><br> (<a href="#ref-12">↑ Chart</a>)</th>
-    <th width="50%" align="center"><a id="cad-13"></a><strong>#13</strong> · <code>#12 × 3"</code> Wood Screw · <em>Click image for 3D</em><br> (<a href="#ref-13">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-12"></a><strong>#12</strong> · <code>M10 × 1.5 × 49.5 mm</code> Screw · <em>Click image for 3D</em><br>(<a href="#ref-12">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-13"></a><strong>#13</strong> · <code>#12 × 3"</code> Wood Screw · <em>Click image for 3D</em><br>(<a href="#ref-13">↑ Chart</a>)</th>
   </tr>
   <tr>
     <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/M10x1.5_x_49.5_CapScrew_model.stl"><img src="./drawings/M10x1.5_x_49.5_CapScrew_drawing.svg" width="420" alt="M10x1.5 Cap Screw Blueprint - Click for 3D Model"></a></td>
