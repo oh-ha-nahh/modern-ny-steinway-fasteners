@@ -114,24 +114,42 @@ Around the same time, I picked up machining as a novice and started cutting thre
 > [!TIP]
 > **👆 Click any blueprint image below to open the interactive 3D model** (rotate, zoom, and inspect the threads in your browser). Click **↑ Chart** to jump back up to the fastener table.
 
-| <a id="cad-6"></a>**#6** · `#8-32 × 0.421"` · *Click image for 3D* ([↑ Chart](#ref-6)) | <a id="cad-7"></a>**#7** · `M5 × 0.8 × 9.75 mm` · *Click image for 3D* ([↑ Chart](#ref-7)) |
-| :---: | :---: |
-| <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/8-32_x_0.421_Screw_model.stl"><img src="./drawings/8-32_x_0.421_Screw_drawing.svg" width="420" alt="#8-32 Blueprint - Click for 3D Model"></a> | <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/M5x0.8_x_9.75_Screw_model.stl"><img src="./drawings/M5x0.8_x_9.75_Screw_drawing.svg" width="420" alt="M5x0.8 Blueprint - Click for 3D Model"></a> |
-
-| <a id="cad-8"></a>**#8** · `#10-24 UNC` Hex Nut · *Click image for 3D* ([↑ Chart](#ref-8)) | <a id="cad-9"></a>**#9** · `1/4-28 UNF` Hex Nut · *Click image for 3D* ([↑ Chart](#ref-9)) |
-| :---: | :---: |
-| <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/10-24_UNC_HexNut_model.stl"><img src="./drawings/10-24_UNC_HexNut_drawing.svg" width="420" alt="10-24 Hex Nut Blueprint - Click for 3D Model"></a> | <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/1-4-28_UNF_HexNut_model.stl"><img src="./drawings/1-4-28_UNF_HexNut_drawing.svg" width="420" alt="1/4-28 Hex Nut Blueprint - Click for 3D Model"></a> |
-
-| <a id="cad-10"></a>**#10** · `M6 × 1.0 × 15.2 mm` Set Screw · *Click image for 3D* ([↑ Chart](#ref-10)) | <a id="cad-11"></a>**#11** · `5/16-18 × 2.00"` Slotted · *Click image for 3D* ([↑ Chart](#ref-11)) |
-| :---: | :---: |
-| <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/M6x1.0_x_15.2_ConePointSetScrew_model.stl"><img src="./drawings/M6x1.0_x_15.2_ConePointSetScrew_drawing.svg" width="420" alt="M6x1.0 Set Screw Blueprint - Click for 3D Model"></a> | <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/5-16-18_x_2in_SlottedMachineScrew_model.stl"><img src="./drawings/5-16-18_x_2in_SlottedMachineScrew_drawing.svg" width="420" alt="5/16-18 Slotted Screw Blueprint - Click for 3D Model"></a> |
-
-| <a id="cad-12"></a>**#12** · `M10 × 1.5 × 49.5 mm` Cap Screw · *Click image for 3D* ([↑ Chart](#ref-12)) | <a id="cad-13"></a>**#13** · `#12 × 3"` Wood Screw · *Click image for 3D* ([↑ Chart](#ref-13)) |
-| :---: | :---: |
-| <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/M10x1.5_x_49.5_CapScrew_model.stl"><img src="./drawings/M10x1.5_x_49.5_CapScrew_drawing.svg" width="420" alt="M10x1.5 Cap Screw Blueprint - Click for 3D Model"></a> | <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/No12_x_3in_PhillipsWoodScrew_model.stl"><img src="./drawings/No12_x_3in_PhillipsWoodScrew_drawing.svg" width="420" alt="No. 12 Wood Screw Blueprint - Click for 3D Model"></a> |
+<table>
+  <tr>
+    <th width="50%" align="center"><a id="cad-6"></a><strong>#6</strong> · <code>#8-32 × 0.421"</code> · <em>Click image for 3D</em> (<a href="#ref-6">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-7"></a><strong>#7</strong> · <code>M5 × 0.8 × 9.75 mm</code> · <em>Click image for 3D</em> (<a href="#ref-7">↑ Chart</a>)</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/8-32_x_0.421_Screw_model.stl"><img src="./drawings/8-32_x_0.421_Screw_drawing.svg" width="420" alt="#8-32 Blueprint - Click for 3D Model"></a></td>
+    <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/M5x0.8_x_9.75_Screw_model.stl"><img src="./drawings/M5x0.8_x_9.75_Screw_drawing.svg" width="420" alt="M5x0.8 Blueprint - Click for 3D Model"></a></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center"><a id="cad-8"></a><strong>#8</strong> · <code>#10-24 UNC</code> Hex Nut · <em>Click image for 3D</em> (<a href="#ref-8">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-9"></a><strong>#9</strong> · <code>1/4-28 UNF</code> Hex Nut · <em>Click image for 3D</em> (<a href="#ref-9">↑ Chart</a>)</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/10-24_UNC_HexNut_model.stl"><img src="./drawings/10-24_UNC_HexNut_drawing.svg" width="420" alt="10-24 Hex Nut Blueprint - Click for 3D Model"></a></td>
+    <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/1-4-28_UNF_HexNut_model.stl"><img src="./drawings/1-4-28_UNF_HexNut_drawing.svg" width="420" alt="1/4-28 Hex Nut Blueprint - Click for 3D Model"></a></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center"><a id="cad-10"></a><strong>#10</strong> · <code>M6 × 1.0 × 15.2 mm</code> Set Screw · <em>Click image for 3D</em> (<a href="#ref-10">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-11"></a><strong>#11</strong> · <code>5/16-18 × 2.00"</code> Slotted · <em>Click image for 3D</em> (<a href="#ref-11">↑ Chart</a>)</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/M6x1.0_x_15.2_ConePointSetScrew_model.stl"><img src="./drawings/M6x1.0_x_15.2_ConePointSetScrew_drawing.svg" width="420" alt="M6x1.0 Set Screw Blueprint - Click for 3D Model"></a></td>
+    <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/5-16-18_x_2in_SlottedMachineScrew_model.stl"><img src="./drawings/5-16-18_x_2in_SlottedMachineScrew_drawing.svg" width="420" alt="5/16-18 Slotted Screw Blueprint - Click for 3D Model"></a></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center"><a id="cad-12"></a><strong>#12</strong> · <code>M10 × 1.5 × 49.5 mm</code> Cap Screw · <em>Click image for 3D</em> (<a href="#ref-12">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-13"></a><strong>#13</strong> · <code>#12 × 3"</code> Wood Screw · <em>Click image for 3D</em> (<a href="#ref-13">↑ Chart</a>)</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/M10x1.5_x_49.5_CapScrew_model.stl"><img src="./drawings/M10x1.5_x_49.5_CapScrew_drawing.svg" width="420" alt="M10x1.5 Cap Screw Blueprint - Click for 3D Model"></a></td>
+    <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/No12_x_3in_PhillipsWoodScrew_model.stl"><img src="./drawings/No12_x_3in_PhillipsWoodScrew_drawing.svg" width="420" alt="No. 12 Wood Screw Blueprint - Click for 3D Model"></a></td>
+  </tr>
+</table>
 
 ---
-
 
 ## 🛠 Additional Tools Needed for Modern NY Steinway Grands
 
