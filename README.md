@@ -25,7 +25,9 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 - **Pozidriv vs. Phillips:** Pozidriv (PZ) vs. Phillips (PH): These drives are not interchangeable—always use a PZ driver on Pozidriv screws and a PH driver on Phillips screws. Under good light, Pozidriv shows four faint diagonal tick marks between the main cross slots, whereas Phillips has only the main cross slots.
 - **SAE vs. Metric Hex Keys:** Always match the exact metric or inch hex key to the socket so you do not round out internal corners or socket walls from a sloppy fit.
 
-![Phillips vs. Pozidriv Screw Head Comparison](./images/ph_vs_pz.svg?v=2)
+| **Phillips (`PH`) vs. Pozidriv (`PZ`)** ([3D Model](YOUR_VIEWER_URL_HERE/viewer.html?model=models/Pozidriv_Identification.stl)) |
+| :---: |
+| <a href="YOUR_VIEWER_URL_HERE/viewer.html?model=models/Pozidriv_Identification.stl"><img src="./images/ph_vs_pz.svg?v=2" alt="Phillips vs. Pozidriv Screw Head Comparison"></a> |
 
 ---
 
