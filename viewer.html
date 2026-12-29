@@ -312,6 +312,7 @@ const LOCK_COLOR = new THREE.Color(0x22c55e);
       statusEl.style.display = 'block';
       downloadBtn.href = modelPath;
       downloadBtn.setAttribute('download', modelPath.split('/').pop());
+      updateBenchBarVisibility(modelPath);
 
       const isFileProto = window.location.protocol === 'file:';
       const urlToFetch = isFileProto
@@ -372,7 +373,7 @@ const LOCK_COLOR = new THREE.Color(0x22c55e);
     });
 
     // Drag & Drop support
-    window.addEventListener('dragover', (e) => e.preventDefault());
+           window.addEventListener('dragover', (e) => e.preventDefault());
     window.addEventListener('drop', (e) => {
       e.preventDefault();
       const file = e.dataTransfer.files[0];
@@ -388,115 +389,109 @@ const LOCK_COLOR = new THREE.Color(0x22c55e);
         menu.classList.remove('open');
       }
     });
-
-    window.addEventListener('resize', () => {
+window.addEventListener('resize', () => {
       camera.aspect = container.clientWidth / container.clientHeight;
       camera.updateProjectionMatrix();
       renderer.setSize(container.clientWidth, container.clientHeight);
     });
 
-          renderer.setSize(container.clientWidth, container.clientHeight);
+    const bar = document.createElement('div');
+    bar.id = 'pz-bench-bar';
+    bar.innerHTML = `
+      <div style="font-size:12px; color:#a1a1aa; letter-spacing:0.5px;">BENCH TEST: PICK YOUR DRIVER</div>
+      <div class="btn-row">
+        <button id="btn-ph2">⚠️ Test with PH2 (Phillips)</button>
+        <button id="btn-pz2">✅ Test with PZ2 (Pozidriv)</button>
+      </div>
+      <div id="pz-status">Tip: Look for the 4 faint diagonal tick marks between the slots.</div>
+    `;
+    document.body.appendChild(bar);
+    updateBenchBarVisibility(initialModel);
+
+    function playTone(isStrip) {
+      try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = isStrip ? 'sawtooth' : 'triangle';
+        osc.frequency.setValueAtTime(isStrip ? 420 : 880, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(isStrip ? 110 : 1320, ctx.currentTime + (isStrip ? 0.35 : 0.12));
+        gain.gain.setValueAtTime(0.15, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + (isStrip ? 0.35 : 0.12));
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + (isStrip ? 0.35 : 0.12));
+      } catch (e) {}
+    }
+
+    const pzStatus = document.getElementById('pz-status');
+
+    document.getElementById('btn-ph2').addEventListener('click', () => {
+      document.body.classList.remove('shake-screen');
+      void document.body.offsetWidth;
+      document.body.classList.add('shake-screen');
+      playTone(true);
+      camOutBurst = 0.45;
+      material.color.copy(STRIP_COLOR);
+      pzStatus.style.color = '#f87171';
+      pzStatus.textContent = '💥 CAM-OUT! Head stripped — "Close enough" just cost you 20 minutes.';
+    });
+
+    document.getElementById('btn-pz2').addEventListener('click', () => {
+      playTone(false);
+      camOutBurst = 0;
+      material.color.copy(LOCK_COLOR);
+      pzStatus.style.color = '#4ade80';
+      pzStatus.textContent = '🔒 CLEAN FIT! Ribs engaged — zero cam-out, torque locked in.';
     });
 
     function animate() {
       requestAnimationFrame(animate);
-if (currentMesh) {
-  if (camOutBurst > 0.002) {
-    pivot.rotation.y += camOutBurst;
-    pivot.rotation.z += Math.sin(camOutBurst * 40) * 0.06;
-    camOutBurst *= 0.92;
-  } else if (autoSpin && !isDragging) {
-    pivot.rotation.y += 0.008;
-    pivot.rotation.x += 0.0035;
-    pivot.rotation.z += 0.002;
-  }
-  material.color.lerp(BASE_COLOR, 0.025);
-}
-
+      if (currentMesh) {
+        if (camOutBurst > 0.002) {
+          pivot.rotation.y += camOutBurst;
+          pivot.rotation.z += Math.sin(camOutBurst * 40) * 0.06;
+          camOutBurst *= 0.92;
+        } else if (autoSpin && !isDragging) {
+          pivot.rotation.y += 0.008;
+          pivot.rotation.x += 0.0035;
+          pivot.rotation.z += 0.002;
+        }
+        material.color.lerp(BASE_COLOR, 0.025);
+      }
       controls.update();
       renderer.render(scene, camera);
     }
     animate();
   </script>
+
   <style>
-  @keyframes camOutShake {
-    0%, 100% { transform: translate(0, 0) rotate(0deg); }
-    15% { transform: translate(-8px, 4px) rotate(-1.5deg); }
-    30% { transform: translate(8px, -4px) rotate(1.5deg); }
-    45% { transform: translate(-6px, -3px) rotate(-1deg); }
-    60% { transform: translate(6px, 3px) rotate(1deg); }
-    75% { transform: translate(-3px, 2px) rotate(-0.5deg); }
-  }
-   .shake-screen { animation: camOutShake 0.45s ease-in-out; }
-  #pz-bench-bar {
-    position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
-    background: rgba(24, 24, 27, 0.92); color: #fff; padding: 12px 18px;
-    border-radius: 12px; font-family: system-ui, sans-serif; z-index: 9999;
-    display: none; flex-direction: column; align-items: center; gap: 10px;
-    box-shadow: 0 8px 24px rgba(0,0,0,0.4); border: 1px solid #3f3f46;
-  }
-  #pz-bench-bar .btn-row { display: flex; gap: 10px; }
-  #pz-bench-bar button {
-    border: none; padding: 8px 14px; border-radius: 8px; font-weight: 600;
-    cursor: pointer; font-size: 13px; transition: transform 0.1s;
-  }
-  #pz-bench-bar button:active { transform: scale(0.96); }
-  #btn-ph2 { background: #dc2626; color: #fff; }
-  #btn-pz2 { background: #16a34a; color: #fff; }
-  #pz-status { font-size: 13px; font-weight: 500; text-align: center; min-height: 18px; }
-</style>
-
-<script>
-(function() {
-  const params = new URLSearchParams(window.location.search);
-  const model = params.get('model') || '';
-  if (!model.includes('Pozidriv_Identification.stl')) return;
-
-  const bar = document.createElement('div');
-  bar.id = 'pz-bench-bar';
-  bar.innerHTML = `
-    <div style="font-size:12px; color:#a1a1aa; letter-spacing:0.5px;">BENCH TEST: PICK YOUR DRIVER</div>
-    <div class="btn-row">
-      <button id="btn-ph2">⚠️ Test with PH2 (Phillips)</button>
-      <button id="btn-pz2">✅ Test with PZ2 (Pozidriv)</button>
-    </div>
-    <div id="pz-status">Tip: Look for the 4 faint diagonal tick marks between the slots.</div>
-  `;
-  document.body.appendChild(bar);
-
-  function playTone(isStrip) {
-    try {
-      const ctx = new (window.AudioContext || window.webkitAudioContext)();
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = isStrip ? 'sawtooth' : 'triangle';
-      osc.frequency.setValueAtTime(isStrip ? 420 : 880, ctx.currentTime);
-      osc.frequency.exponentialRampToValueAtTime(isStrip ? 110 : 1320, ctx.currentTime + (isStrip ? 0.35 : 0.12));
-      gain.gain.setValueAtTime(0.15, ctx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + (isStrip ? 0.35 : 0.12));
-      osc.connect(gain); gain.connect(ctx.destination);
-      osc.start(); osc.stop(ctx.currentTime + (isStrip ? 0.35 : 0.12));
-    } catch (e) {}
-  }
-
-  const status = document.getElementById('pz-status');
-
-  document.getElementById('btn-ph2').addEventListener('click', () => {
-    document.body.classList.remove('shake-screen');
-    void document.body.offsetWidth;
-    document.body.classList.add('shake-screen');
-    playTone(true);
-    status.style.color = '#f87171';
-    status.textContent = '💥 CAM-OUT! Head stripped — "Close enough" just cost you 20 minutes.';
-  });
-
-  document.getElementById('btn-pz2').addEventListener('click', () => {
-    playTone(false);
-    status.style.color = '#4ade80';
-    status.textContent = '🔒 CLEAN FIT! Ribs engaged — zero cam-out, torque locked in.';
-  });
-})();
-</script>
-
+    @keyframes camOutShake {
+      0%, 100% { transform: translate(0, 0) rotate(0deg); }
+      15% { transform: translate(-8px, 4px) rotate(-1.5deg); }
+      30% { transform: translate(8px, -4px) rotate(1.5deg); }
+      45% { transform: translate(-6px, -3px) rotate(-1deg); }
+      60% { transform: translate(6px, 3px) rotate(1deg); }
+      75% { transform: translate(-3px, 2px) rotate(-0.5deg); }
+    }
+    .shake-screen { animation: camOutShake 0.45s ease-in-out; }
+    #pz-bench-bar {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+      background: rgba(24, 24, 27, 0.92); color: #fff; padding: 12px 18px;
+      border-radius: 12px; font-family: system-ui, sans-serif; z-index: 9999;
+      display: none; flex-direction: column; align-items: center; gap: 10px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.4); border: 1px solid #3f3f46;
+    }
+    #pz-bench-bar .btn-row { display: flex; gap: 10px; }
+    #pz-bench-bar button {
+      border: none; padding: 8px 14px; border-radius: 8px; font-weight: 600;
+      cursor: pointer; font-size: 13px; transition: transform 0.1s;
+    }
+    #pz-bench-bar button:active { transform: scale(0.96); }
+    #btn-ph2 { background: #dc2626; color: #fff; }
+    #btn-pz2 { background: #16a34a; color: #fff; }
+    #pz-status { font-size: 13px; font-weight: 500; text-align: center; min-height: 18px; }
+  </style>
 </body>
 </html>
