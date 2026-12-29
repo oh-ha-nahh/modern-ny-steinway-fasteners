@@ -20,12 +20,22 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 ---
 
+### 📝 Background & Bench Notes
+
+Classic New York Steinways kept toolkits simple: a few different sizes of slotted drivers for traditional flat-head screws, plus a standard Phillips for the little fallboard spring bit on the case, and that like. When Steinway began updating their hardware—starting around 2012 with the hex leg/lyre bolts and later expanding with the case-mounted sostenuto—I kept running into conflicting advice on whether to carry metric or SAE Allen keys.
+
+Around the same time, I picked up machining as a novice and started cutting threads, which naturally got me paying closer attention to major diameters, thread pitches, and drive standards. I finally broke out my trusty Mitutoyo calipers and thread gauges to measure and log the unfamiliar fasteners on recent-production pianos myself.
+
+**A quick caveat:** Treat these specs as field notes rather than factory gospel. The New York factory can change hardware specs on a whim or use up leftover fasteners on a Wednesday afternoon. I did my best to sample recent builds accurately, but I can make mistakes—I'm still learning and don't pretend to be perfect. If you spot conflicting hardware or different specs in the wild, drop a note in the [Discussions](https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners/discussions) so we can compare notes. Without further ado, here is what's on the bench:
+
+---
+
 ## ⚠️ Before You Turn a Wrench
 
 - **Pozidriv vs. Phillips:** Pozidriv (PZ) vs. Phillips (PH): These drives are not interchangeable—always use a PZ driver on Pozidriv screws and a PH driver on Phillips screws. Under good light, Pozidriv shows four faint diagonal tick marks between the main cross slots, whereas Phillips has only the main cross slots.
 - **SAE vs. Metric Hex Keys:** Always match the exact metric or inch hex key to the socket so you do not round out internal corners or socket walls from a sloppy fit.
 
-| **Phillips (`PH`) vs. Pozidriv (`PZ`)** ([3D Model](https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/Pozidriv_Identification.stl)) |
+| **Phillips (`PH`) vs. Pozidriv (`PZ`)** |
 | :---: |
 | <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/Pozidriv_Identification.stl"><img src="./images/ph_vs_pz.svg?v=2" alt="Phillips vs. Pozidriv Screw Head Comparison"></a> |
 
