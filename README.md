@@ -129,23 +129,19 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 ---
 
+
 ## 🛠 Additional Tools Needed for Modern NY Steinway Grands
 
+Depending on how you pack your tool roll, you can either build out a modular **1/4" hex bit kit (Option A)** or carry **dedicated standalone drivers and wrenches (Option B)**.
 
+> **Phase 1 Note:** If you are only servicing a **Phase 1** piano (8mm hex leg/lyre bolts + action-mounted sostenuto), you only need the **`8mm` metric hex** entry below. **Phase 2** pianos (case-mounted sostenuto) require the full list.
 
-
-### Phase 1 (8mm Hex Leg/Lyre Bolts + Action-Mounted Sostenuto)
-- **Metric `8mm` hex key** ([#12](#ref-12)) — [McMaster 7389A27](https://www.mcmaster.com/7389A27) with a 1/4" hex bit driver if torque is enough to tighten/loosen them reasonably; otherwise get [McMaster 6958A17](https://www.mcmaster.com/6958A17)
-
-### Phase 2 (8mm Hex Leg/Lyre Bolts + Case-Mounted Sostenuto)
-- **Pozidriv `PZ2` screwdriver (8" / 200mm shank)** ([#1](#ref-1)–[#5](#ref-5)) — [McMaster 9708N116](https://www.mcmaster.com/9708N116) *(Wera Kraftform Plus `PZ2`)* or [Amazon search `Wera 05009317001`](https://www.amazon.com/s?k=Wera+05009317001)
-- **Imperial (SAE) `9/64"` hex bit** ([#6](#ref-6)) — [McMaster 8526A65](https://www.mcmaster.com/8526A65)
-- **Metric `4mm` hex bit** ([#7](#ref-7)) — [McMaster 7389A24](https://www.mcmaster.com/7389A24)
-- **Metric `3mm` long-reach hex screwdriver** ([#10](#ref-10)) — [Amazon search `Wera 05023110001`](https://www.amazon.com/s?k=Wera+05023110001)
-- **Metric `8mm` hex bit** ([#12](#ref-12)) — See **Phase 1**
-- **Open-end `3/8"` wrenches** — standard (x1) + thin-walled (x1) ([#8](#ref-8)) — [Amazon search `Capri thin wrench 3/8 x 7/16`](https://www.amazon.com/s?k=Capri+thin+wrench+3%2F8+x+7%2F16) + adjustable wrench
-- **Open-end `7/16"` wrenches** — standard (x2) ([#9](#ref-9)) — *tool combination above covers this as well*
-- **Phillips `PH3` bit/screwdriver** ([#13](#ref-13))
-
-
----
+| Size / Drive | Used On | Option A: 1/4" Hex Bit System | Option B: Standalone Tool |
+| :--- | :--- | :--- | :--- |
+| **Pozidriv `PZ2`** | [#1](#ref-1)–[#5](#ref-5) *(Action, keyframe, fallboard)* | Standard `PZ2` 1/4" insert bit *(note: short holders may not reach deep action screws, and **PZ2 bits wedge tightly into the screw recess**—often pulling free from magnetic/non-locking bit holders)* | **8" (200mm) shank screwdriver** *(Recommended for #1)* — [McMaster 9708N116](https://www.mcmaster.com/9708N116) *(Wera)* or [Amazon (`Wera 05009317001`)](https://www.amazon.com/s?k=Wera+05009317001) |
+| **`9/64"` SAE Hex** | [#6](#ref-6) *(Sostenuto rail)* | [McMaster 8526A65](https://www.mcmaster.com/8526A65) | L-key (4-1/8" OAL) — [McMaster 7122A45](https://www.mcmaster.com/7122A45) |
+| **`4mm` Metric Hex** | [#7](#ref-7) *(Sostenuto foot bracket)* | [McMaster 7389A24](https://www.mcmaster.com/7389A24) | L-key (4-7/16" OAL) — [McMaster 6958A14](https://www.mcmaster.com/6958A14) |
+| **`3mm` Metric Hex** | [#10](#ref-10) *(Keyblock adjustment)* | *Not recommended (recess is ~60 mm deep)* | **Long-reach L-key (5-3/16" OAL)** — [McMaster 9766N47](https://www.mcmaster.com/9766N47) *(or [Wera `05023110001` hex driver](https://www.amazon.com/s?k=Wera+05023110001))* |
+| **`8mm` Metric Hex** *(Phase 1 & 2)* | [#12](#ref-12) *(Legs & Lyre)* | [McMaster 7389A27](https://www.mcmaster.com/7389A27) *(if your 1/4" driver handles the torque)* | Heavy-duty L-key (6-5/16" OAL) — [McMaster 6958A17](https://www.mcmaster.com/6958A17) |
+| **`3/8"` & `7/16"` SAE Open-End** | [#8](#ref-8), [#9](#ref-9) *(Sostenuto linkage nuts)* | *N/A (Open-end wrenches required)* | **1x thin-walled** + **1x standard** `3/8" × 7/16"` wrench (or 1x thin + adjustable) — [Amazon (`Capri 3/8 x 7/16 thin`)](https://www.amazon.com/s?k=Capri+thin+wrench+3%2F8+x+7%2F16) |
+| **Phillips `PH3`** | [#13](#ref-13) *(Underlever mounts)* | Standard `PH3` 1/4" insert bit | Standard `#3` Phillips screwdriver |
