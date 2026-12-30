@@ -244,6 +244,11 @@
     <script>
       document.addEventListener('DOMContentLoaded', () => {
         document.querySelectorAll('details').forEach((details) => {
+             // Convert escaped <summary> text inside Markdown tables into a real <summary>
+          const match = details.innerHTML.match(/^\s*&lt;summary&gt;([\s\S]*?)&lt;\/summary&gt;/i);
+          if (match) {
+            details.innerHTML = details.innerHTML.replace(match[0], `<summary>${match[1]}</summary>`);
+          }
           details.addEventListener('toggle', () => {
             if (!details.open || details.dataset.viewerInjected) return;
             const link = details.querySelector('a[href*="viewer.html?model="]');
