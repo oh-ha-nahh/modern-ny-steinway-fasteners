@@ -134,8 +134,6 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 Depending on how you pack your tool roll, you can either build out a modular **1/4" hex bit kit (Option A)** or carry **dedicated standalone drivers/L-keys (Option B)**, plus open-end wrenches for the sostenuto linkage nuts.
 
 > **Phase 1 Note:** If you are only servicing a **Phase 1** piano (8mm hex leg/lyre bolts + action-mounted sostenuto), you only need the **`8mm` metric hex** entry below. **Phase 2** pianos (case-mounted sostenuto) require the full list.
-
-<div class="tools-wrap">
   
 | Size / Drive | Used On | Option A: 1/4" Hex Bit System | Option B: Standalone Tool |
 | :--- | :--- | :--- | :--- |
@@ -146,5 +144,4 @@ Depending on how you pack your tool roll, you can either build out a modular **1
 | **`8mm` Metric Hex** *(Phase 1 & 2)* | [#12](#ref-12) *(Legs & Lyre)* | [McMaster 7389A27](https://www.mcmaster.com/7389A27) *(if your 1/4" driver handles the torque)* | Heavy-duty L-key (6-5/16" OAL) — [McMaster 6958A17](https://www.mcmaster.com/6958A17) |
 | **`3/8"` & `7/16"` SAE Open-End** | [#8](#ref-8), [#9](#ref-9) *(Sostenuto linkage nuts)* | *N/A (Open-end wrenches required)* | **1x thin-walled** + **1x standard** `3/8" × 7/16"` wrench (or 1x thin + adjustable) — [Amazon (`Capri 3/8 x 7/16 thin`)](https://www.amazon.com/s?k=Capri+thin+wrench+3%2F8+x+7%2F16) |
 | **Phillips `PH3`** | [#13](#ref-13) *(Underlever mounts)* | Standard `PH3` 1/4" insert bit — [McMaster 5750A43](https://www.mcmaster.com/5750A43) | Standard `#3` Phillips screwdriver |
-</div>
 
