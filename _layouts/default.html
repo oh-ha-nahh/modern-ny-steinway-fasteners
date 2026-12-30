@@ -121,7 +121,7 @@
         width: 100%;
         background: #161b22 !important;
         margin: 16px 0;
-        display: block;
+        display: table;
         overflow-x: auto;
       }
       th {
@@ -224,6 +224,32 @@
         if (menu && !menu.contains(e.target)) {
           menu.classList.remove('open');
         }
+      });
+    </script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('details').forEach((details) => {
+          details.addEventListener('toggle', () => {
+            if (!details.open || details.dataset.viewerInjected) return;
+            const link = details.querySelector('a[href*="viewer.html?model="]');
+            if (!link) return;
+
+            details.dataset.viewerInjected = '1';
+            const embedUrl = link.href + (link.href.includes('?') ? '&' : '?') + 'embed=1';
+
+            const iframe = document.createElement('iframe');
+            iframe.src = embedUrl;
+            iframe.width = '100%';
+            iframe.height = '280';
+            iframe.loading = 'lazy';
+            iframe.title = 'Interactive 3D Fastener Model';
+            iframe.style.cssText = 'border:1px solid #d0d7de; border-radius:8px; margin-top:8px; display:block;';
+
+            const sub = link.closest('sub') || link;
+            sub.parentNode.insertBefore(iframe, sub);
+            sub.parentNode.insertBefore(document.createElement('br'), sub);
+          });
+        });
       });
     </script>
   </body>
