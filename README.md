@@ -16,9 +16,9 @@ Screw maps, fastener specs, and bench notes for recent-production New York Stein
 
 Classic New York Steinways kept toolkits simple: a few different sizes of slotted drivers for traditional flat-head screws, plus a standard Phillips for the little fallboard spring bit on the case, and the like. When Steinway began updating their hardware starting around 2012 with the hex leg/lyre bolts and later expanding with the case-mounted sostenuto, I kept running into conflicting advice on whether to carry metric or SAE Allen keys.
 
-Recently, alongside woodturning on my lathe, I started adding metal fabrication, brazing, and thread cutting to my custom tool making hobby. Working with metal naturally got me paying closer attention to major diameters, thread pitches, and drive standards, so I finally broke out my calipers and thread gauges to measure and log the unfamiliar fasteners on recent production Steinway myself.
+Recently, alongside woodturning on my lathe, I started adding metal fabrication, brazing, and thread cutting to my custom tool making hobby. Working with metal naturally got me paying closer attention to major diameters, thread pitches, and drive standards, so I finally broke out my calipers and thread gauges to measure and log the unfamiliar fasteners on recent production Steinways myself.
 
-**A quick caveat:** Treat these specs as field notes rather than factory gospel. The New York factory can change hardware specs on a whim or use up leftover fasteners on a Wednesday afternoon(just kidding, lol). I did my best to sample recent builds accurately, but if you spot conflicting hardware or different specs in the wild, drop a note in the [Discussions](https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners/discussions) so we can compare notes. Without further ado, here is what's on the bench!:
+**A quick caveat:** Treat these specs as field notes rather than factory gospel. The New York factory can change hardware specs on a whim or use up leftover fasteners on a Wednesday afternoon (just kidding, lol). I did my best to sample recent builds accurately, but if you spot conflicting hardware or different specs in the wild, drop a note in the [Discussions](https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners/discussions) so we can compare notes. Without further ado, here is what's on the bench!:
 
 ---
 
