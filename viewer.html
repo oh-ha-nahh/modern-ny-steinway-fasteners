@@ -154,6 +154,9 @@
       font-size: 10px;
       padding: 4px 10px;
     }
+    html.embed-mode #fsBtn {
+  display: inline-flex !important;
+}
   </style>
 </head>
 <body>
@@ -174,6 +177,7 @@
       <button id="spinBtn" class="active">⏸ Pause Spin</button>
       <button id="resetBtn">⟲ Reset View</button>
       <button id="wireBtn">Wireframe</button>
+      <button id="fsBtn" style="display:none;">⛶ Full Screen</button>
       <a id="downloadBtn" class="btn-link" href="#" download>⬇ .STL</a>
       <button id="openLocalBtn">📂 Local .STL</button>
       <input type="file" id="fileInput" accept=".stl" style="display:none" />
@@ -385,7 +389,19 @@ const LOCK_COLOR = new THREE.Color(0x22c55e);
       wireframe = !wireframe;
       material.wireframe = wireframe;
       wireBtn.classList.toggle('active', wireframe);
+      
     });
+    const fsBtn = document.getElementById('fsBtn');
+fsBtn.addEventListener('click', () => {
+  const el = document.documentElement;
+  if (el.requestFullscreen) {
+    document.fullscreenElement ? document.exitFullscreen() : el.requestFullscreen();
+  } else if (el.webkitRequestFullscreen) {
+    el.webkitRequestFullscreen();
+  } else {
+    window.open(window.location.href.replace('&embed=1', ''), '_blank');
+  }
+});
 
     openLocalBtn.addEventListener('click', () => fileInput.click());
     fileInput.addEventListener('change', (e) => {
