@@ -105,7 +105,6 @@
       <text x="0" y="0" class="label-bold">Key Characteristics:</text>
       <text x="0" y="20" class="label-text">• Beveled/angled internal corners</text>
       <text x="0" y="38" class="label-text">• Curved flank profile tapers toward tip</text>
-      <text x="0" y="56" class="label-text">• Designed to cam-out under high torque</text>
     </g>
   </g>
 
@@ -175,7 +174,7 @@
       <text x="0" y="0" class="label-bold">Key Characteristics:</text>
       <text x="0" y="20" class="label-text">• Four extra 45° ribs between main wings</text>
       <text x="0" y="38" class="label-text">• Straight, parallel main driving walls</text>
-      <text x="0" y="56" class="label-text">• Higher torque transfer; no cam-out</text>
+      <text x="0" y="56" class="label-text">• Higher torque transfer with Pozidriv driver</text>
     </g>
   </g>
 </svg>
