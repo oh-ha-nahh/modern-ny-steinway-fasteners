@@ -131,6 +131,30 @@
       transition: bottom 0.2s ease;
     }
   </style>
+    <script>
+    if (new URLSearchParams(window.location.search).get('embed') === '1') {
+      document.documentElement.classList.add('embed-mode');
+    }
+  </script>
+  <style>
+    /* Clean embedded iframe mode (?embed=1) */
+    html.embed-mode .top-nav-brand,
+    html.embed-mode #partSelect,
+    html.embed-mode #downloadBtn,
+    html.embed-mode #openLocalBtn,
+    html.embed-mode #navMenu {
+      display: none !important;
+    }
+    html.embed-mode .top-nav {
+      padding: 6px 10px;
+      background: rgba(22, 27, 34, 0.85);
+      justify-content: center;
+    }
+    html.embed-mode .hint {
+      font-size: 10px;
+      padding: 4px 10px;
+    }
+  </style>
 </head>
 <body>
   <nav class="top-nav">
