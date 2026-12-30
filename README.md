@@ -87,55 +87,6 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 ---
 
-## 🎹 Fastener & Screw Chart
-
-> **Note:** Maps **only additional and changed fasteners** on modern NY Steinway grands—standard legacy screws carried over unchanged are omitted. Tap **Location** for the bench photo, or tap **Spec** (`#6`–`#13`) to jump to its **2D Blueprint & 3D Model**.
-
-<details open>
-<summary><strong>The Pozidriv (PZ) Spots (#1–#5)</strong> — <em>4 faint diagonal ticks; do not use PH2</em></summary>
-
-- <a id="ref-1"></a>**#1** · [Action stack screws](./images/Ref1.png) — `PZ2` driver *(200mm shank recommended)*
-- <a id="ref-2"></a>**#2** · [Key frame rest block screws](./images/Ref2.3.4.png) — `PZ2` driver
-- <a id="ref-3"></a>**#3** · [Una corda return spring screws](./images/Ref2.3.4.png) — `PZ2` driver
-- <a id="ref-4"></a>**#4** · [Damper tray mounting block screws](./images/Ref2.3.4.png) — `PZ2` driver
-- <a id="ref-5"></a>**#5** · [Fallboard brackets to keyblock screws](./images/Ref5.png) — `PZ2` driver
-
-</details>
-
-<details open>
-<summary><strong>Sostenuto & Linkage Hardware (#6–#9)</strong></summary>
-
-- <a id="ref-6"></a>**#6** · [Sostenuto rail to mounting brackets](./images/Ref6.png) — [`#8-32 × 0.421"` + Washer (SAE)](#cad-6) · **9/64" SAE** hex bit *(ASME B18.3 socket cap screw + oversized flat washer)*
-- <a id="ref-7"></a>**#7** · [Sostenuto foot bracket adjustment bolts (under cast iron plate)](./images/Ref7.png) — [`M5 × 0.8 × 9.75 mm` + Lock Washer (Metric)](#cad-7) · **4mm Metric** hex bit *(Mounting & regulation; manual says 5/32", but **4mm** is exact metric fit)*
-- <a id="ref-8"></a>**#8** · [Upper linkage locknut & turnbuckle](./images/Ref8.9.png) — [`#10-24 UNC` Hex Nut (SAE)](#cad-8) · **3/8" SAE** open-end (std + thin) *(Up/down adjustment flats; #8 pic points to adjustment nut, upper thin nut is locknut)*
-- <a id="ref-9"></a>**#9** · [Lower linkage locknut & lift rod](./images/Ref8.9.png) — [`1/4-28 UNF` Hex Nut (SAE)](#cad-9) · **7/16" SAE** open-end (×2) *(Rotational adjustment flats; upper nut is locknut)*
-
-</details>
-
-<details open>
-<summary><strong>Keyblock Bolts and Adjustment Screws (#10–#11)</strong></summary>
-
-- <a id="ref-10"></a>**#10** · [Keyblock adjustment (Bass / Treble)](./images/Ref10.png) — [`M6 × 1.0 × 15.2 mm` Cone Set Screw (Metric)](#cad-10) · **3mm Metric** long-reach hex *(Headless ISO 4027 cone-point set screw; ~60 mm recess + ~10 mm keyslip protrusion = ≥70 mm shank ideal)*
-- <a id="ref-11"></a>**#11** · Keyblock mounting bolts — [`5/16-18 × 2.00"` Slotted Machine Screw + Washer (SAE)](#cad-11) · **Slotted** screwdriver *(Domed slotted fillister head + oversized flat washer)*
-
-</details>
-
-<details open>
-<summary><strong>Legs and Lyre (#12)</strong></summary>
-
-- <a id="ref-12"></a>**#12** · Legs and Lyre bolts — [`M10 × 1.5 × 49.5 mm` Custom Cap Screw (Metric)](#cad-12) · **8mm Metric** hex key *(Manual lists 5/16" or 8mm; **8mm** is exact metric fit. Grade 12.9 Black Oxide, 7.5 mm bell-tapered tip)*
-
-</details>
-
-<details open>
-<summary><strong>Underlever & Action Hardware (#13)</strong> — <em>Unconfirmed Transition</em></summary>
-
-- <a id="ref-13"></a>**#13** · Underlever mounts — [`#12 × 3"` (`0.264 × 2.963"`) Flat Head Wood Screw (SAE)](#cad-13) · **PH3** (#3 Phillips) *(Case-mounted sostenuto grands; earlier action-mounted sostenuto builds still use classic slotted screws)*
-
-</details>
-
----
-
 ## 📐 2D / 3D Engineering Blueprints & Models (#6–#13)
 
 > [!TIP]
@@ -143,16 +94,16 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 <table>
   <tr>
-    <th width="50%" align="center"><a id="cad-6"></a><strong>#6</strong> · <code>#8-32 × 0.421"</code> · <em>Click image for 3D</em> (<a href="#ref-6">↑ Chart</a>)</th>
-    <th width="50%" align="center"><a id="cad-7"></a><strong>#7</strong> · <code>M5 × 0.8 × 9.75 mm</code> · <em>Click image for 3D</em> (<a href="#ref-7">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-6"></a><strong>#6</strong> · <code>#8-32 × 0.421"</code> · <em>Click image for 3D</em><br>(<a href="#ref-6">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-7"></a><strong>#7</strong> · <code>M5 × 0.8 × 9.75 mm</code> · <em>Click image for 3D</em><br>(<a href="#ref-7">↑ Chart</a>)</th>
   </tr>
   <tr>
     <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/8-32_x_0.421_Screw_model.stl"><img src="./drawings/8-32_x_0.421_Screw_drawing.svg" width="420" alt="#8-32 Blueprint - Click for 3D Model"></a></td>
     <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/M5x0.8_x_9.75_Screw_model.stl"><img src="./drawings/M5x0.8_x_9.75_Screw_drawing.svg" width="420" alt="M5x0.8 Blueprint - Click for 3D Model"></a></td>
   </tr>
   <tr>
-    <th width="50%" align="center"><a id="cad-8"></a><strong>#8</strong> · <code>#10-24 UNC</code> Hex Nut · <em>Click image for 3D</em> (<a href="#ref-8">↑ Chart</a>)</th>
-    <th width="50%" align="center"><a id="cad-9"></a><strong>#9</strong> · <code>1/4-28 UNF</code> Hex Nut · <em>Click image for 3D</em> (<a href="#ref-9">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-8"></a><strong>#8</strong> · <code>#10-24 UNC</code> Hex Nut · <em>Click image for 3D</em><br>(<a href="#ref-8">↑ Chart</a>)</th>
+    <th width="50%" align="center"><a id="cad-9"></a><strong>#9</strong> · <code>1/4-28 UNF</code> Hex Nut · <em>Click image for 3D</em><br>(<a href="#ref-9">↑ Chart</a>)</th>
   </tr>
   <tr>
     <td align="center"><a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/10-24_UNC_HexNut_model.stl"><img src="./drawings/10-24_UNC_HexNut_drawing.svg" width="420" alt="10-24 Hex Nut Blueprint - Click for 3D Model"></a></td>
