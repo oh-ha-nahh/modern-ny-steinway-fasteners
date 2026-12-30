@@ -14,9 +14,9 @@ Screw maps, fastener specs, and bench notes for recent-production New York Stein
 
 ## 📝 Background & Bench Notes
 
-Classic New York Steinways kept toolkits simple: a few different sizes of slotted drivers for traditional flat-head screws, plus a standard Phillips for the little fallboard spring bit on the case, and the like. When Steinway began updating their hardware—starting around 2012 with the hex leg/lyre bolts and later expanding with the case-mounted sostenuto—I kept running into conflicting advice on whether to carry metric or SAE Allen keys.
+Classic New York Steinways kept toolkits simple: a few different sizes of slotted drivers for traditional flat-head screws, plus a standard Phillips for the little fallboard spring bit on the case, and the like. When Steinway began updating their hardware starting around 2012 with the hex leg/lyre bolts and later expanding with the case-mounted sostenuto, I kept running into conflicting advice on whether to carry metric or SAE Allen keys.
 
-Around the same time, I picked up machining as a novice and started cutting threads, which naturally got me paying closer attention to major diameters, thread pitches, and drive standards. I finally broke out my trusty Mitutoyo calipers and thread gauges to measure and log the unfamiliar fasteners on recent-production pianos myself.
+Around the same time, I picked up machining as a novice and started cutting threads, which naturally got me paying closer attention to major diameters, thread pitches, and drive standards. I finally broke out my trusty Mitsutoyo calipers and thread gauges to measure and log the unfamiliar fasteners on recent-production pianos myself.
 
 **A quick caveat:** Treat these specs as field notes rather than factory gospel. The New York factory can change hardware specs on a whim or use up leftover fasteners on a Wednesday afternoon. I did my best to sample recent builds accurately, but I can make mistakes—I'm still learning and don't pretend to be perfect. If you spot conflicting hardware or different specs in the wild, drop a note in the [Discussions](https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners/discussions) so we can compare notes. Without further ado, here is what's on the bench:
 
