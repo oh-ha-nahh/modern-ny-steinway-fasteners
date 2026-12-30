@@ -138,14 +138,19 @@
         padding: 10px 12px;
         vertical-align: middle;
       }
-      td small {
-        display: block;
+      td sub {
+        display: inline-block;
+        position: static !important;
+        vertical-align: baseline !important;
         font-size: 0.82em;
         line-height: 1.4;
-        margin: 4px 0 10px 0;
+        margin: 4px 0 8px 0;
         color: #8b949e;
       }
-      td small + br {
+      td sub + br {
+        display: none;
+      }
+
         display: none;
       }
       td img {
