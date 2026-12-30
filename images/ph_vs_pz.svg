@@ -138,8 +138,10 @@
       <text x="-132" y="138" class="callout-red">Auxiliary</text>
       <text x="-132" y="152" class="callout-red">45° rib</text>
 
-      <text x="20" y="84" class="callout-red">Straight</text>
-      <text x="20" y="98" class="callout-red">parallel flank</text>
+      <text x="48" y="84" class="callout-red">Straight</text>
+      <text x="48" y="98" class="callout-red">parallel flank</text>
+      <line x1="45" y1="88" x2="12" y2="88" class="leader-red" marker-end="url(#arrowRed)" />
+
 
       <!-- Section Line B-B -->
       <polyline class="sec-line" points="-56,162 56,162" />
