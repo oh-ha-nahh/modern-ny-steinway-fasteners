@@ -24,7 +24,7 @@ Recently, alongside woodturning on my lathe, I started adding metal fabrication,
 
 ## 🔧 Why "Close Enough?" Matters on Modern NY Steinways
 
-Working on a recent New York Steinway grand means navigating a hybrid hardware ecosystem: traditional American imperial (SAE) screws, European Pozidriv (PZ) recesses, and a mix of **SAE and metric** Allen/Hex socket bolts. Treating mixed standards or mismatched wrench fits as "close enough"—using a standard Phillips bit on a Pozidriv head, or reaching for the wrong SAE vs. metric hex key—quickly strips or rounds out fastener heads and creates headaches down the road.
+Working on a recent New York Steinway grand means navigating a hybrid hardware ecosystem: traditional American imperial (SAE) screws, European Pozidriv (PZ) recesses, and a mix of **SAE and metric** Allen/Hex socket bolts. Treating mixed standards or mismatched wrench fits as "close enough"—using a standard Phillips bit on a Pozidriv head, or reaching for the wrong SAE vs. metric hex key can strips or rounds out fastener heads and creates headaches down the road.
 
 This repository documents fastener dimensions, thread standards, drive types, 2D blueprints, and 3D models.
 
