@@ -37,7 +37,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 | **Phillips (`PH`) vs. Pozidriv (`PZ`)** |
 | :---: |
-| <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/Pozidriv_Identification.stl"><img src="./images/ph_vs_pz.svg?v=2" alt="Phillips vs. Pozidriv Screw Head Comparison"></a> |  <br><img src="./images/pz_spax_closeup.png" width="210" style="max-width:210px; width:100%;" alt="Close-up of SPAX Pozidriv PZ2 screw head showing 4 diagonal tick marks"><br><sub>Real bench example: SPAX PZ2 head showing the 4 faint diagonal tick marks between the main cross slots.</sub>
+| <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/Pozidriv_Identification.stl"><img src="./images/ph_vs_pz.svg?v=2" alt="Phillips vs. Pozidriv Screw Head Comparison"></a><br><img src="./images/pz_spax_closeup.png" width="210" style="max-width:210px; width:100%;" alt="Close-up of SPAX Pozidriv PZ2 screw head showing 4 diagonal tick marks"><br><sub>Real bench example: SPAX PZ2 head showing the 4 faint diagonal tick marks between the main cross slots.</sub>
 
 ---
 
