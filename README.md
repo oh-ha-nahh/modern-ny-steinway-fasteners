@@ -103,6 +103,14 @@ Depending on how you pack your tool roll, you can pair a modular 1/4" hex bit ki
 | **`3/8"` & `7/16"` SAE Open-End**<br><sub>Used on [#8](#ref-8), [#9](#ref-9) *(Sostenuto linkage nuts)*</sub> | 1x thin-walled + 1x standard `3/8" × 7/16"` wrench *(or adjustable wrench)* — [Amazon (Capri Thin)](https://amazon.com/s?k=capri+thin+wrench+3/8+7/16) + Adjustable wrench |
 | **Phillips `PH3`**<br><sub>Used on [#13](#ref-13) *(Underlever mounts)*</sub> | • 1/4" Bit: Standard `PH3` insert bit — [McMaster 5750A43](https://www.mcmaster.com/5750A43)<br>• Standalone: Standard `#3` Phillips screwdriver |
 
+---
+
+
+## 💭 Closing Thoughts
+
+So overall, once you get the full picture, it's really not that bad. Yes, Steinway mixed SAE and metric fasteners and threw Pozidriv into the mix, but you don't need to overhaul your entire kit to handle it. Personally, I just carry a standalone 200mm Pozidriv screwdriver, a long 3mm hex driver, a few L-keys, and a thin open-end wrench (since I already had an adjustable wrench and a #3 Phillips in my roll). It cost me a grand total of $35 or so!
+
+Now, Steinway's own manufacturer service guide says to "use 8mm or 5/16"" for the leg and lyre bolts, and plenty of US techs naturally reach for 5/16" since it's intuitively familiar and nearly identical in size. I personally prefer using the exact metric match, though hey, it's up to you! Just keep in mind that lower-quality hex keys are often made slightly undersized to begin with, which can round out a screw recess over time. Since a 5/16" key (7.94mm) is already a hair smaller than 8mm, and leg and lyre bolts actually take decent torque, I'd really stick with a high-quality 8mm for those.
 
 
 
