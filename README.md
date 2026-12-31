@@ -114,7 +114,7 @@ Now, the Steinway's own manufacturer service guide I've seen says to use 8mm or 
 
 ---
 
-Wait, There is more! 😉
+### Wait, There is more! 😉
 
 ---
 
