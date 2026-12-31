@@ -14,7 +14,7 @@ Screw maps, fastener specs, and bench notes for recent-production New York Stein
 
 ## 📝 Background & Bench Notes
 
-Classic New York Steinways kept toolkits simple: a few different sizes of slotted drivers for traditional flat-head screws, plus a standard Phillips for the little fallboard spring bit on the case, and the like. When Steinway began updating their hardware starting around 2012 with the hex leg/lyre bolts and later expanding with the case-mounted sostenuto, I kept running into conflicting advice on whether to carry metric or SAE Allen keys.
+Classic New York Steinways kept toolkits simple: a few different sizes of slotted drivers for traditional flat-head screws, plus a standard Phillips for the little fallboard spring bit on the case, and the like. When Steinway began updating their hardware starting around 2007 with the hex leg/lyre bolts and later expanding with the case-mounted sostenuto, I kept running into conflicting advice on whether to carry metric or SAE Allen keys.
 
 Recently, alongside woodturning on my lathe, I started adding metal fabrication, brazing, and thread cutting to my custom tool making hobby. Working with metal naturally got me paying closer attention to major diameters, thread pitches, and drive standards, so I finally broke out my calipers and thread gauges to measure and log the unfamiliar fasteners on recent production Steinways myself.
 
