@@ -124,6 +124,9 @@ If you service both American and Japanese pianos, you have probably heard endles
 
 The real catch is what sits on the shelf at Home Depot, Lowe's, Harbor Freight, or in random Amazon multi-packs. Most big-box and budget drivers are loosely ground to older US ASME specs (or no listed spec at all), so their tips tend to ride up or chew up shallow Japanese screw heads. Skip the hardware-store bargain bins and invest in a quality ISO 8764-1 driver from brands like **Vessel**, **Wiha**, or **Wera**. One good PH1/2/3 from those makers will cleanly handle every cross-head screw on both US and Japanese pianos (except Pozidriv, which still requires its own PZ driver).
 
+If you service American, Japanese, and European pianos, you have probably heard plenty of debate over US Phillips (ASME), international Phillips (ISO 8764-1 / DIN ISO 8764-1), and Japanese (JIS) screwdrivers. In day-to-day bench work, major cross-recess standards are closely aligned in core geometry, and high-quality drivers built to JIS or ISO 8764-1 from reputable makers will handle standard PH screws across American, Japanese, and European instruments without issue.
+
+The real catch is what sits on the shelf in bargain bins or generic multi-packs with sloppy tolerances, soft steel, or worn tips tend to ride up and chew up cross-head recesses—especially on softer piano hardware or tight spaces. Skip cheap, sloppily ground drivers and invest in well-made PH1, PH2, and PH3 drivers built to JIS or ISO 8764-1 from trusted brands like Vessel, Wera, or Wiha, paired with the right tip size and firm downward pressure.
 
 | **US Phillips (ASME) vs. ISO 8764-1 / Modern JIS** |
 | :---: |
