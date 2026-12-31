@@ -112,5 +112,13 @@ So overall, once you get the full picture, it's really not that bad. Yes, Steinw
 
 Now, the Steinway's own manufacturer service guide I've seen says to use 8mm or 5/16" for the leg and lyre bolts, and 5/32" for the Sostenuto foot bracket. We naturally reach for 5/16" and 5/32" since it's intuitively familiar and nearly identical in size. I personally prefer using the exact metric match, though hey, it's up to you! Just keep in mind that lower-quality hex keys are often made slightly undersized to begin with, which can round out a screw recess over time. Since a 5/16" key (7.94mm) is already a hair smaller than 8mm, and leg and lyre bolts actually take decent torque, I'd really stick with a high-quality 8mm for those. And I will definitely stick with using a PZ2 screwdriver for the Pozidriv screws!
 
+---
+
+### 😉 Wait, I'm not done yet! 📚 Addendum: A Quick Note on Phillips (`ASME` vs `ISO 8764-1`) & `JIS`
+
+If you service both American and Japanese pianos, you have probably heard endless debate about US Phillips (ASME), International Phillips (ISO 8764-1), and Japanese (JIS) screwdrivers. Here is the short version: Japan officially harmonized the old JIS standard into ISO 8764-1 back in 2008, meaning modern ISO 8764-1 and modern Japanese drivers share the same precision tip geometry. That geometry hits the sweet spot at the bench, seating deeply into vintage and modern Yamaha or Kawai screws without bottoming out while still driving US Steinway ASME Phillips screws with zero slop.
+
+The real catch is what sits on the shelf at Home Depot, Lowe's, Harbor Freight, or in random Amazon multi-packs. Most big-box and budget drivers are loosely ground to older US ASME specs (or no listed spec at all), so their tips tend to ride up or chew up shallow Japanese screw heads. Skip the hardware-store bargain bins and invest in a quality ISO 8764-1 driver from brands like Vessel, Wiha, or Wera. One good PH1 and PH2 from those makers will cleanly handle every cross-head screw on both US and Japanese pianos (except Pozidriv, which still requires its own PZ driver).
+
 
 
