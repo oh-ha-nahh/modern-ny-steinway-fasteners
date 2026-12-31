@@ -4,7 +4,7 @@ Screw maps, fastener specs, and bench notes for recent-production New York Stein
 
 > **Scope:** Covers two hardware eras:
 > - **Phase 1 (8mm hex leg/lyre bolts + action-mounted sostenuto):** Replaced wedge legs with **8mm hex leg/lyre bolts** ([#12](#ref-12)) while keeping legacy screws elsewhere.
-> - **Phase 2 (8mm hex leg/lyre bolts + case-mounted sostenuto):** Kept the **8mm leg/lyre bolts** and added up to **5 Pozidriv (`PZ2`) spots** ([#1–#5](#ref-1)) plus mixed **SAE/metric hex hardware** ([#6–#10](#ref-6)). *(Transition year unconfirmed—share sightings in [Discussions](https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners/discussions))
+> - **Phase 2 (8mm hex leg/lyre bolts + case-mounted sostenuto + recessed hex screws on keyblocks):** Kept the **8mm leg/lyre bolts** and added up to **5 Pozidriv (`PZ2`) spots** ([#1–#5](#ref-1)) plus mixed **SAE/metric hex hardware** ([#6–#10](#ref-6)). *(Transition year or additional phases unconfirmed, share sightings in [Discussions](https://github.com/oh-ha-nahh/modern-ny-steinway-fasteners/discussions))
 >
 > **Disclaimer:** Unofficial community technician bench documentation—not affiliated with Steinway & Sons.
 >
