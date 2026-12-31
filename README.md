@@ -114,7 +114,11 @@ Now, the Steinway's own manufacturer service guide I've seen says to use 8mm or 
 
 ---
 
-### 😉 Wait, There is more! 📚 Addendum: A Quick Note on Phillips (ASME vs ISO 8764-1) & JIS
+## Wait, There is more! 😉
+
+---
+
+## 📚 Addendum: A Quick Note on Phillips (ASME vs ISO 8764-1) & JIS
 
 If you service both American and Japanese pianos, you have probably heard endless debate about US Phillips (ASME), International Phillips (ISO 8764-1), and Japanese (JIS) screwdrivers. Here is the short version: Japan officially harmonized the old JIS standard into ISO 8764-1 back in 2008, meaning modern ISO 8764-1 and modern Japanese drivers share the same precision tip geometry. That geometry hits the sweet spot at the bench, seating deeply into vintage and modern Yamaha or Kawai screws without bottoming out while still driving US Steinway ASME Phillips screws with zero slop.
 
