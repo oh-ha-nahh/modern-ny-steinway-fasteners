@@ -89,7 +89,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 ## 🛠 Additional Tools Needed for Modern NY Steinway Grands
 
-Depending on how you pack your tool roll, you can either build out a modular **1/4" hex bit kit (Option A)** or carry **dedicated standalone drivers/L-keys (Option B)**, plus open-end wrenches for the sostenuto linkage nuts.
+Depending on how you pack your tool roll, you can pair a modular 1/4" hex bit kit with a few standalone drivers/L-keys, or carry all standalone tools, plus open-end wrenches for the sostenuto linkage nuts.
 
 > **Phase 1 Note:** If you are only servicing a **Phase 1** piano (8mm hex leg/lyre bolts + action-mounted sostenuto), you only need the **`8mm` metric hex** entry below. **Phase 2** pianos (case-mounted sostenuto) require the full list.
 
