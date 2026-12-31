@@ -42,7 +42,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 | **Phillips (`PH`) vs. Pozidriv (`PZ`)** |
 | :---: |
-| <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/Pozidriv_Identification.stl"><img src="./images/ph_vs_pz.svg?v=2" alt="Phillips vs. Pozidriv Screw Head Comparison"></a><br><img src="./images/pz_bench_examples.svg?v=2" alt="Real bench examples of Pozidriv PZ2 screw heads"> |
+| <a href="https://oh-ha-nahh.github.io/modern-ny-steinway-fasteners/viewer.html?model=models/Pozidriv_Identification.stl"><img src="./images/ph_vs_pz.svg?v=2" alt="Phillips vs. Pozidriv Screw Head Comparison"><br><img src="./images/pz_bench_examples.svg?v=2" alt="Real bench examples of Pozidriv PZ2 screw heads"></a> |
 
 ---
 
