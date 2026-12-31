@@ -255,6 +255,10 @@
     </script>
     <script>
       document.addEventListener('DOMContentLoaded', () => {
+         document.querySelectorAll('a[href*="/discussions"]').forEach((a) => {
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+        });
         document.querySelectorAll('details').forEach((details) => {
              // Convert escaped <summary> text inside Markdown tables into a real <summary>
           const match = details.innerHTML.match(/^\s*&lt;summary&gt;([\s\S]*?)&lt;\/summary&gt;/i);
