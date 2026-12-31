@@ -55,7 +55,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 | <a id="ref-2"></a>**#2** · [Key frame rest block screws](./images/Ref2.3.4.png) | `PZ2`<br>🔧 **Pozidriv `PZ2`** |
 | <a id="ref-3"></a>**#3** · [Una corda return spring screws](./images/Ref2.3.4.png) | `PZ2`<br>🔧 **Pozidriv `PZ2`** |
 | <a id="ref-4"></a>**#4** · [Damper tray mounting block screws](./images/Ref2.3.4.png) | `PZ2`<br>🔧 **Pozidriv `PZ2`** |
-| <a id="ref-5"></a>**#5** · [Fallboard brackets to keyblock screws](./images/Ref5.png) | `PZ2`<br>🔧 **Pozidriv `PZ2`** |
+| <a id="ref-5"></a>**#5** · [Fallboard mount bracket (on keyblock) screws](./images/Ref5.png) | `PZ2`<br>🔧 **Pozidriv `PZ2`** |
 
 ### Sostenuto & Linkage Hardware
 
