@@ -122,7 +122,7 @@ Now, the Steinway's own manufacturer service guide I've seen says to use 8mm or 
 
 You have probably heard plenty of debate over US Phillips (ASME), international Phillips (ISO 8764 1 / DIN ISO 8764 1), and Japanese (JIS) screwdrivers. In day to day bench work, major cross recess standards are closely aligned in core geometry, and high quality drivers and bits built to JIS or ISO 8764 1 from reputable makers handle standard PH screws across instruments without issue.
 
-Stay away from poor quality generic multi packs and invest in well made PH1, PH2, and PH3 drivers and bits from trusted brands like Vessel, Wera, or Wiha. Match the right tip size with firm downward pressure, and you are good to go. Honestly, switching to Vessel screwdrivers felt like a game changer.
+Stay away from poor quality generic multi packs and invest in well made PH1, PH2, and PH3 drivers and bits from trusted brands like Vessel, Wera, or Wiha. Match the right tip size and you are good to go. Honestly, switching to Vessel screwdrivers felt like a game changer.
 
 
 
