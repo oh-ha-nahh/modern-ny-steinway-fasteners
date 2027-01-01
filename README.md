@@ -122,6 +122,6 @@ Now, the Steinway's own manufacturer service guide I've seen says to use 8mm or 
 
 You have probably heard plenty of debate over US Phillips (ASME), international Phillips (ISO 8764-1 / DIN ISO 8764-1), and Japanese (JIS) screwdrivers. Major cross recess standards are closely aligned in core geometry, and **high-quality** drivers and bits built to JIS or ISO 8764-1 from reputable makers handle standard PH screws across instruments without issue.
 
-Stay away from generic multi-packs and drivers that wear out quickly, especially when working on someone else's pianos. Invest in well-made drivers and bits from high-quality brands like **Vessel**, **Wiha**, or **Wera**. At a minimum, use an industrial suppliers like McMaster and MSC Industrial Supply so you don't fall into cheap tools with bad tolerances. Honestly, switching to Vessel screwdrivers felt like a game changer.
+Stay away from generic multi-packs and drivers that wear out quickly, especially when working on someone else's pianos. Invest in well-made drivers and bits from **reputable** brands like **Vessel**, **Wiha**, or **Wera**. At a minimum, use industrial suppliers like McMaster and MSC Industrial Supply so you don't fall into cheap tools with bad tolerances. Honestly, switching to Vessel screwdrivers felt like a game changer.
 
 
