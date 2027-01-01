@@ -43,7 +43,7 @@ This repository documents fastener dimensions, thread standards, drive types, 2D
 
 ## 🎹 Fastener & Screw Chart
 
-> **Note:** This chart maps **only the additional and changed fasteners** introduced on modern New York Steinway grands—standard legacy screws carried over unchanged from classic models are omitted. Tap any linked **Location** for the bench photo, or expand **📐 Blueprint & Live 3D Model ** inside `#6`–`#13` to inspect the 2D drawing and spin the 3D model without leaving your spot.
+> **Note:** This chart maps **only the additional and changed fasteners** introduced on modern New York Steinway grands—standard legacy screws carried over unchanged from classic models are omitted. Tap any linked **Location** for the bench photo, or expand **📐 *Blueprint & Live 3D Model*** inside `#6`–`#13` to inspect the 2D drawing and spin the 3D model without leaving your spot.
 
 ### The Pozidriv (PZ) Spots
 
