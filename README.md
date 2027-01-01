@@ -118,7 +118,7 @@ Now, the Steinway's own manufacturer service guide I've seen says to use 8mm or 
 
 ---
 
-## 📚 Addendum: About Phillips and Overall Tool Standards, Tolerances, and Trusted Brands
+## 📚 Addendum: About Phillips & Overall Tool Standards, Tolerances, and Trusted Brands
 
 You have probably heard plenty of debate over US Phillips (ASME), international Phillips (ISO 8764-1 / DIN ISO 8764-1), and Japanese (JIS) screwdrivers. Major cross recess standards are closely aligned in core geometry, and **high-quality** drivers and bits built to JIS or ISO 8764-1 from reputable makers handle standard PH screws across instruments without issue.
 
