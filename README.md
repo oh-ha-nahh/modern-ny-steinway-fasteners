@@ -24,7 +24,7 @@ Recently, I started adding metal fabrication, brazing, and thread cutting to my 
 
 ## 🔧 Why "Close Enough?" Matters on Modern NY Steinways
 
-Working on a recent New York Steinway grand means navigating a hybrid hardware ecosystem: traditional American imperial (SAE) screws, European Pozidriv (PZ) recesses, and a mix of **SAE and metric** Allen/Hex socket bolts. Treating mixed standards or mismatched wrench fits as "close enough"—using a standard Phillips bit on a Pozidriv head, or reaching for the wrong SAE vs. metric hex key can strips or rounds out fastener heads and creates headaches down the road.
+Working on a recent New York Steinway grand means navigating a hybrid hardware ecosystem: traditional American imperial (SAE) screws, European Pozidriv (PZ) recesses, and a mix of **SAE and metric** Allen/Hex socket bolts. Treating mixed standards or mismatched wrench fits as "close enough"—using a standard Phillips bit on a Pozidriv head, or reaching for the wrong SAE vs. metric hex key can strip or rounds out fastener heads and creates headaches down the road.
 
 This repository documents fastener dimensions, thread standards, drive types, 2D blueprints, and 3D models.
 
@@ -120,7 +120,7 @@ Now, the Steinway's own manufacturer service guide I've seen says to use 8mm or 
 
 ## 📚 Addendum: About Phillips & Overall Tool Standards, Tolerances, and Trusted Brands
 
-You have probably heard plenty of debate over US Phillips (ASME), international Phillips (ISO 8764-1 / DIN ISO 8764-1), and Japanese (JIS) screwdrivers. Major cross recess standards are closely aligned in core geometry, and **high-quality** drivers and bits built to JIS or ISO 8764-1 handle standard PH screws across instruments without issue.
+You have probably heard plenty of debate over US Phillips (ASME), international Phillips (ISO 8764-1 / DIN ISO 8764-1), and Japanese (JIS B 4633) screwdrivers. Despite common myths about blunt versus pointed tips, these modern cross recess standards actually share nearly identical core geometry. Japan officially harmonized JIS with ISO in 1998, even though Japanese manufacturers still routinely supply brand new instruments (like Yamaha) with screws stamped with the traditional JIS dot. In practice, any precision machined driver or bit built to JIS or ISO 8764-1 fits both dotted JIS and standard PH screws across instruments cleanly without bottoming out.
 
 Stay away from generic multi-packs and drivers that wear out quickly, especially when working on someone else's pianos. Invest in well-made drivers and bits from **reputable** brands like **Vessel**, **Wiha**, or **Wera**. At a minimum, use industrial suppliers like McMaster and MSC Industrial Supply so you don't fall into cheap tools with bad tolerances. When I switched to Vessel screwdrivers, it felt like a game changer.
 
